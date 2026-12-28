@@ -1,0 +1,107 @@
+although|Zıtlık|C|-e rağmen, her ne kadar|Although it is small, the island has six languages.
+even though|Zıtlık|C|-e rağmen (güçlü)|Even though the drug is cheap, few patients can obtain it.
+though|Zıtlık|C|-e rağmen; (cümle sonunda) yine de|The theory, though elegant, proved to be wrong.
+while|Zıtlık|C|-iken; oysa|While some birds migrate, others stay all year.
+whereas|Zıtlık|C|oysa, iken|Whereas gold is soft, steel is extremely hard.
+much as|Zıtlık|C|her ne kadar ... -sa da|Much as I admire the author, this book is disappointing.
+however + sıfat/zarf|Zıtlık|C|ne kadar ... olursa olsun|However hard they tried, they could not open the tomb.
+no matter how/what|Zıtlık|C|ne kadar/ne ... olursa olsun|No matter what the cost is, the archive must be saved.
+despite|Zıtlık|N|-e rağmen|Despite its size, the whale is a graceful swimmer.
+in spite of|Zıtlık|N|-e rağmen|In spite of the storm, the ship set sail.
+for all|Zıtlık|N|-e rağmen|For all its faults, the system works.
+notwithstanding|Zıtlık|N|-e rağmen (resmî)|Notwithstanding the protests, the dam was built.
+regardless of|Zıtlık|N|-e bakılmaksızın|Everyone must be treated equally, regardless of age.
+irrespective of|Zıtlık|N|-e bakılmaksızın|The rules apply to all, irrespective of nationality.
+unlike|Zıtlık|N|-in aksine|Unlike most mammals, the platypus lays eggs.
+contrary to|Zıtlık|N|-in aksine|Contrary to popular belief, bats are not blind.
+however|Zıtlık|A|ancak, bununla birlikte|The plan was good; however, it was never carried out.
+nevertheless|Zıtlık|A|yine de|The risk is small; nevertheless, precautions are necessary.
+nonetheless|Zıtlık|A|yine de|The evidence is weak; nonetheless, the theory is popular.
+even so|Zıtlık|A|öyle olsa bile, yine de|It was expensive; even so, it sold out in a day.
+still|Zıtlık|A|yine de|The task was difficult. Still, they completed it on time.
+yet|Zıtlık|C|yine de, ama|The house is old, yet it is in perfect condition.
+by contrast|Zıtlık|A|buna karşılık|The north is wet; by contrast, the south is almost a desert.
+on the contrary|Zıtlık|A|tam tersine|It is not boring; on the contrary, it is fascinating.
+on the other hand|Zıtlık|A|öte yandan|The method is fast. On the other hand, it is less accurate.
+conversely|Zıtlık|A|tersine|Rich soil helps crops; conversely, poor soil limits them.
+because|Neden|C|çünkü, -dığı için|The project failed because it was badly planned.
+since|Neden|C|-dığı için; -den beri|Since the text is damaged, its meaning is unclear.
+as|Neden|C|-dığı için; -iken|As the river had frozen, trade came to a halt.
+now that|Neden|C|artık ... -dığına göre|Now that the genome has been mapped, research is faster.
+seeing that|Neden|C|-dığına göre|Seeing that nobody objects, we may begin.
+in that|Neden|C|şu bakımdan ki, -mesi bakımından|The study is unusual in that it lasted fifty years.
+inasmuch as|Neden|C|-dığı ölçüde, -dığı için|The law is weak inasmuch as it contains no penalties.
+because of|Neden|N|-den dolayı|The flight was cancelled because of fog.
+due to|Neden|N|-den dolayı|The delay was due to a technical fault.
+owing to|Neden|N|-den dolayı|Owing to the drought, food prices rose sharply.
+on account of|Neden|N|-den dolayı|The road was closed on account of heavy snow.
+thanks to|Neden|N|sayesinde|Thanks to vaccines, the disease has almost disappeared.
+as a result of|Neden|N|-in sonucunda|Thousands died as a result of the famine.
+in view of|Neden|N|göz önüne alındığında|In view of the risks, the trial was stopped.
+given|Neden|N|göz önüne alındığında|Given its age, the ship is in excellent condition.
+therefore|Sonuç|A|bu nedenle|The sample was small; therefore, the results are uncertain.
+thus|Sonuç|A|böylece, bu nedenle|The ice reflects sunlight and thus cools the planet.
+hence|Sonuç|A|bu nedenle|The lake is deep, hence its dark colour.
+consequently|Sonuç|A|sonuç olarak|The dam broke; consequently, the valley was flooded.
+as a result|Sonuç|A|sonuç olarak|The bees disappeared. As a result, the harvest failed.
+accordingly|Sonuç|A|buna göre, bu nedenle|Costs have risen; accordingly, prices will increase.
+so + sıfat/zarf + that|Sonuç|C|o kadar ... ki|The text is so faded that it cannot be read.
+such + isim + that|Sonuç|C|öyle bir ... ki|It was such a success that it was repeated.
+so that|Amaç|C|-sın diye|Speak slowly so that everyone can understand.
+in order that|Amaç|C|-sın diye (resmî)|The gates were locked in order that no one could leave.
+lest|Amaç|C|-mesin diye, olur da ... diye|They hid the gold lest it should be stolen.
+for fear that|Amaç|C|... korkusuyla|He kept silent for fear that he would be punished.
+in order to|Amaç|V|-mek için|Bees dance in order to share information.
+so as to|Amaç|V|-mek için|The roof was painted white so as to reflect the heat.
+with a view to|Amaç|N|-mek amacıyla (+Ving)|The land was bought with a view to building a school.
+if|Koşul|C|eğer|If the ice melts, sea levels will rise.
+unless|Koşul|C|-medikçe, -mezse|Unless it is protected, the species will vanish.
+provided that|Koşul|C|-mesi koşuluyla|You may enter provided that you have a ticket.
+as long as|Koşul|C|-dığı sürece|The wood does not rot as long as it stays wet.
+on condition that|Koşul|C|-mesi koşuluyla|The loan was given on condition that it be repaid.
+only if|Koşul|C|ancak ... -sa|The seeds germinate only if they are exposed to fire.
+in case|Koşul|C|olur da ... diye (önlem)|Take a map in case you get lost.
+suppose / supposing|Koşul|C|varsayalım ki|Suppose the Moon disappeared; what would happen?
+otherwise|Koşul|A|aksi hâlde|Store it in the dark; otherwise, it will lose its colour.
+in case of|Koşul|N|... durumunda|In case of fire, leave the building at once.
+in the event of|Koşul|N|... durumunda|In the event of a power cut, the generator starts.
+but for|Koşul|N|... olmasa(ydı)|But for his help, the book would not have been published.
+without|Koşul|N|-sız; olmasa|Without bees, many crops would disappear.
+when|Zaman|C|-dığında|When water freezes, it expands.
+as soon as|Zaman|C|-er -mez|As soon as the rain stops, the ants come out.
+once|Zaman|C|bir kez ... -ince|Once a habit is formed, it is hard to break.
+until|Zaman|C|-e kadar|The law remained in force until it was abolished in 1965.
+by the time|Zaman|C|-dığında (o zamana kadar)|By the time help arrived, the fire had spread.
+whenever|Zaman|C|her ne zaman|Whenever the wind changes, the dunes move.
+prior to|Zaman|N|-den önce|Prior to the invention of printing, books were rare.
+following|Zaman|N|-in ardından|Following the eruption, the island was evacuated.
+upon / on|Zaman|N|-er -mez (+Ving)|On hearing the news, the crowd cheered.
+meanwhile|Zaman|A|bu arada|The north was rebuilt; meanwhile, the south was forgotten.
+moreover|Ekleme|A|üstelik|The house is cheap; moreover, it is close to the station.
+furthermore|Ekleme|A|dahası|The drug is effective. Furthermore, it has no side effects.
+in addition|Ekleme|A|ayrıca|In addition, the study examined the effects of diet.
+besides|Ekleme|A|ayrıca, üstelik|I am too tired to go; besides, it is raining.
+in addition to|Ekleme|N|-e ek olarak|In addition to coal, the region produces iron.
+apart from|Ekleme|N|-in dışında; -e ek olarak|Apart from a few scholars, nobody reads the text.
+as well as|Ekleme|N|-in yanı sıra|The plant provides food as well as medicine.
+let alone|Ekleme|N|bırak ..., şöyle dursun|He cannot read, let alone write.
+likewise|Karşılaştırma|A|benzer şekilde|Dogs are social animals; likewise, wolves live in groups.
+similarly|Karşılaştırma|A|benzer şekilde|Tea contains caffeine. Similarly, cocoa contains a mild stimulant.
+just as|Karşılaştırma|C|tıpkı ... gibi|Just as muscles need exercise, so the brain needs practice.
+as if / as though|Karşılaştırma|C|sanki ... -mış gibi|The town looks as if time had stopped.
+like|Karşılaştırma|N|gibi|Like humans, elephants mourn their dead.
+as opposed to|Karşılaştırma|N|-in aksine, yerine|The study examined urban as opposed to rural areas.
+instead|Karşılaştırma|A|bunun yerine|They did not attack; instead, they waited.
+instead of|Karşılaştırma|N|-in yerine|Instead of building roads, the city planted trees.
+rather than|Karşılaştırma|N|-den ziyade|It is a social rather than a medical problem.
+for instance|Açıklama|A|örneğin|Some metals, for instance mercury, are liquid.
+in other words|Açıklama|A|başka bir deyişle|The species is endemic; in other words, it lives nowhere else.
+namely|Açıklama|A|yani, şöyle ki|Two cities, namely Paris and Rome, were chosen.
+that is|Açıklama|A|yani|The insect is nocturnal, that is, active at night.
+in fact|Açıklama|A|aslında, hatta|The task was hard; in fact, it was impossible.
+such as|Açıklama|N|gibi (örnek)|Metals such as copper conduct heat well.
+in terms of|Açıklama|N|bakımından|In terms of population, it is the smallest state.
+as for|Açıklama|N|-e gelince|As for the cost, no figures have been published.
+according to|Açıklama|N|-e göre|According to the report, exports have doubled.
+on behalf of|Açıklama|N|... adına|She accepted the prize on behalf of the whole team.
+by means of|Açıklama|N|... vasıtasıyla|Bats navigate by means of echoes.

@@ -1,0 +1,98 @@
+abundance|bolluk|plenty, wealth|The region is known for its abundance of wildlife.
+access|erişim|admission, entry|Access to clean water is a basic human right.
+advent|ortaya çıkış, gelme|arrival, emergence|The advent of the railway transformed rural life.
+aftermath|(felaket) sonrası, akıbet|consequences, wake|Disease spread in the aftermath of the flood.
+ailment|hafif/süregelen rahatsızlık|illness, complaint|The herb was used to treat common ailments.
+allegation|(kanıtsız) iddia|claim, accusation|The minister denied the allegations.
+ambiguity|belirsizlik, muğlaklık|vagueness, uncertainty|The ambiguity of the law led to many disputes.
+approach|yaklaşım|method, attitude|A new approach to urban planning is needed.
+assumption|varsayım|belief, premise|The model is based on a false assumption.
+barrier|engel|obstacle, hurdle|Language can be a barrier to good healthcare.
+bias|önyargı, yanlılık|prejudice, partiality|The sample was too small to exclude bias.
+breakthrough|çığır açan gelişme|advance, major discovery|The discovery was a breakthrough in cancer research.
+burden|yük|load, strain|Chronic illness places a heavy burden on families.
+catastrophe|felaket|disaster, calamity|The oil spill was an ecological catastrophe.
+collapse|çöküş|breakdown, fall|Drought contributed to the collapse of the empire.
+commitment|bağlılık, taahhüt|dedication, pledge|The agreement requires a long-term commitment.
+component|bileşen|element, part|Trust is an essential component of teamwork.
+conflict|çatışma|dispute, clash|The conflict lasted for more than a decade.
+consensus|görüş birliği|agreement|There is a scientific consensus on climate change.
+consequence|sonuç|result, outcome|The decision had serious consequences.
+constraint|kısıt, sınırlama|limitation, restriction|Financial constraints delayed the project.
+controversy|tartışma, ihtilaf|dispute, debate|The statue became the subject of controversy.
+convention|gelenek, sözleşme|custom; agreement|The novel breaks with literary convention.
+correlation|ilişki, bağıntı|connection, association|There is a correlation between sleep and memory.
+counterpart|muadil, karşılık|equivalent, opposite number|Rural schools have fewer teachers than their urban counterparts.
+criterion|ölçüt|standard, measure|Cost should not be the only criterion.
+decline|düşüş, gerileme|decrease, drop|The decline in insect numbers worries scientists.
+deficiency|eksiklik|lack, shortage|Iron deficiency is common among teenagers.
+demise|çöküş, son|end, downfall|Television did not lead to the demise of radio.
+deterrent|caydırıcı unsur|discouragement, disincentive|Heavy fines act as a deterrent.
+dilemma|ikilem|predicament|Doctors often face ethical dilemmas.
+discrepancy|tutarsızlık, uyuşmazlık|inconsistency, difference|There is a discrepancy between the two accounts.
+disposal|bertaraf etme; tasarruf|removal, getting rid of|The disposal of nuclear waste remains a problem.
+drawback|sakınca, dezavantaj|disadvantage, shortcoming|The main drawback of the method is its cost.
+emergence|ortaya çıkış|appearance, rise|The emergence of cities changed human diet.
+endeavour|çaba, girişim|effort, attempt|Science is a collective endeavour.
+evidence|kanıt|proof|There is no evidence that the diet works.
+exposure (to)|maruz kalma|contact|Prolonged exposure to noise damages hearing.
+extent|ölçü, derece|degree, scope|The full extent of the damage is still unknown.
+extinction|soyun tükenmesi|dying out, disappearance|Many amphibians are threatened with extinction.
+famine|kıtlık|starvation, hunger|The famine forced a million people to emigrate.
+feature|özellik|characteristic, trait|The dome is the building's most striking feature.
+fragment|parça, kırık|piece, bit|Only a few fragments of the poem have survived.
+framework|çerçeve|structure, system|The treaty provides a legal framework for cooperation.
+heritage|miras|legacy, inheritance|The bridge is part of the nation's heritage.
+hierarchy|hiyerarşi|ranking, order|Wolves live in groups with a strict hierarchy.
+hypothesis|varsayım, hipotez|theory, proposition|The experiment was designed to test the hypothesis.
+impact|etki|effect, influence|Tourism has a major impact on the coastline.
+implication|doğurgu, olası sonuç|consequence, significance|The ruling has implications for all employers.
+incentive|teşvik|motivation, encouragement|Tax incentives attracted foreign investors.
+inclination|eğilim|tendency, disposition|He showed little inclination to compromise.
+inequality|eşitsizlik|disparity, imbalance|Inequality has increased since the 1980s.
+influx|akın|inflow, flood|The city struggled to cope with the influx of tourists.
+ingenuity|yaratıcılık, ustalık|inventiveness, cleverness|The aqueduct is a monument to Roman ingenuity.
+insight|içgörü, kavrayış|understanding, perception|The letters offer an insight into his character.
+integrity|dürüstlük; bütünlük|honesty; wholeness|Nobody doubted the integrity of the judge.
+legacy|miras, bırakılan iz|heritage|The war left a legacy of mistrust.
+likelihood|olasılık|probability, chance|Smoking increases the likelihood of heart disease.
+means|araç, yol|method, way|Pigeons were once a reliable means of communication.
+merit|değer, meziyet|worth, advantage|Each proposal was judged on its merits.
+misconception|yanlış kanı|false belief, fallacy|It is a common misconception that bulls hate red.
+notion|kavram, fikir|idea, concept|The notion of childhood has changed over time.
+obstacle|engel|barrier, hindrance|Fear of failure is an obstacle to learning.
+offspring|yavru, döl|young, descendants|The female protects her offspring for two years.
+onset|başlangıç|beginning, start|The onset of the disease is usually sudden.
+outbreak|(salgın, savaş) patlak verme|eruption, epidemic|The outbreak was traced to a single market.
+outcome|sonuç|result, consequence|The outcome of the election surprised everyone.
+paradox|çelişki, paradoks|contradiction|It is a paradox that more roads create more traffic.
+phenomenon|olgu|occurrence, event|Light pollution is a modern phenomenon.
+precaution|önlem|safeguard, safety measure|As a precaution, the area was evacuated.
+precedent|emsal|earlier example, model|The decision set a legal precedent.
+prejudice|önyargı|bias, bigotry|Education helps to reduce prejudice.
+prerequisite|önkoşul|requirement, precondition|Trust is a prerequisite for cooperation.
+prevalence|yaygınlık|commonness, frequency|The prevalence of asthma has doubled.
+property|özellik; mülk|quality; possession|Silver has antibacterial properties.
+prospect|beklenti, olasılık|possibility, expectation|There is little prospect of an early agreement.
+proximity|yakınlık|closeness, nearness|The town grew because of its proximity to the port.
+pursuit|peşinde koşma, uğraş|quest, search|Many emigrated in pursuit of a better life.
+rationale|gerekçe, mantık|reason, reasoning|The rationale behind the decision was never explained.
+remedy|çare|cure, solution|There is no simple remedy for loneliness.
+remnant|kalıntı|remains, vestige|The wall is a remnant of the medieval city.
+resilience|dayanıklılık, toparlanma gücü|toughness, flexibility|Coral reefs have shown surprising resilience.
+revenue|gelir|income, earnings|Tourism is the island's main source of revenue.
+scarcity|kıtlık, azlık|shortage, lack|Water scarcity affects billions of people.
+scepticism|şüphecilik|doubt, disbelief|The announcement was met with scepticism.
+scope|kapsam|range, extent|The question is beyond the scope of this study.
+setback|aksilik, gerileme|reverse, problem|The project suffered a serious setback.
+shortage|kıtlık, eksiklik|lack, scarcity|There is a shortage of nurses in rural areas.
+shortcoming|kusur, eksik|weakness, flaw|The report lists the shortcomings of the system.
+stimulus|uyaran, uyarıcı|spur, incentive|The brain responds to a stimulus within milliseconds.
+surge|ani artış|sudden increase, rush|There was a surge in demand for bicycles.
+threshold|eşik|limit, verge|The temperature has crossed a dangerous threshold.
+trait|kişilik/kalıtsal özellik|characteristic, feature|Curiosity is a trait shared by many great scientists.
+transition|geçiş|shift, change|The transition to renewable energy will take decades.
+undertaking|girişim, üstlenilen iş|enterprise, venture|Building the canal was a huge undertaking.
+upheaval|köklü değişim, karışıklık|disruption, turmoil|The novel was written during a period of upheaval.
+verdict|karar, hüküm|judgement, decision|The jury took two days to reach a verdict.
+vulnerability|savunmasızlık, kırılganlık|weakness, susceptibility|The crisis exposed the vulnerability of global trade.

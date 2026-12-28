@@ -1,0 +1,136 @@
+abrupt|ani|sudden, unexpected|The meeting came to an abrupt end.
+abundant|bol|plentiful, ample|Fish were once abundant in these waters.
+accurate|doğru, kesin|precise, correct|Atomic clocks are extraordinarily accurate.
+adequate|yeterli|sufficient, enough|Many children do not get adequate sleep.
+adverse|olumsuz|harmful, unfavourable|The drug has no known adverse effects.
+affluent|varlıklı|wealthy, prosperous|The disease is more common in affluent societies.
+ambiguous|muğlak, çift anlamlı|unclear, vague|The ending of the film is deliberately ambiguous.
+ample|bol, yeterli|plenty of, sufficient|There is ample evidence to support the claim.
+apparent|açık, belli; görünüşteki|obvious; seeming|For no apparent reason, the birds left the island.
+arbitrary|keyfî, rastgele|random, subjective|The borders were drawn in an arbitrary way.
+authentic|özgün, gerçek|genuine, real|Experts disagree on whether the letter is authentic.
+beneficial|yararlı|advantageous, helpful|Moderate exercise is beneficial to everyone.
+coherent|tutarlı|consistent, logical|The essay lacks a coherent argument.
+compatible (with)|uyumlu|consistent, well suited|The results are compatible with the theory.
+comprehensive|kapsamlı|thorough, complete|It is the most comprehensive study to date.
+compulsory|zorunlu|mandatory, obligatory|Primary education is compulsory in most countries.
+conclusive|kesin, tartışmayı bitiren|definitive, decisive|There is no conclusive proof of life on Mars.
+consecutive|art arda|successive|It rained for ten consecutive days.
+considerable|kayda değer, hatırı sayılır|substantial, significant|The storm caused considerable damage.
+consistent (with)|tutarlı|steady, compatible|Her account is consistent with the evidence.
+contagious|bulaşıcı|infectious, catching|Yawning is known to be contagious.
+contemporary|çağdaş|modern, present-day|The museum exhibits contemporary art.
+controversial|tartışmalı|disputed, debatable|The author is known for his controversial views.
+conventional|geleneksel, alışılmış|traditional, customary|The house was built with conventional materials.
+credible|inandırıcı, güvenilir|believable, convincing|No credible witness has come forward.
+crucial|çok önemli|vital, essential|Bees play a crucial role in agriculture.
+cumulative|birikimli|accumulating, increasing|The cumulative effect of small changes can be huge.
+deliberate|kasıtlı|intentional, planned|The fire was a deliberate act.
+dense|yoğun, sık|thick, crowded|The ruins were hidden by dense vegetation.
+detrimental (to)|zararlı|harmful, damaging|Too much screen time is detrimental to sleep.
+disposable|tek kullanımlık|single-use|Disposable cups are difficult to recycle.
+distinct|ayrı, belirgin|different, separate|The two dialects are quite distinct from each other.
+diverse|çeşitli|varied, different|The city has a diverse population.
+dormant|uykuda, etkin olmayan|inactive|The volcano has been dormant for centuries.
+dubious|şüpheli|doubtful, questionable|The painting has a dubious history.
+durable|dayanıklı|long-lasting, tough|Roman concrete was remarkably durable.
+elaborate|ayrıntılı, özenli|detailed, complex|The birds build elaborate nests.
+eligible (for)|hak sahibi, uygun|entitled, qualified|Only residents are eligible for the programme.
+elusive|ele geçmesi zor|hard to find, evasive|A precise definition of intelligence remains elusive.
+eminent|seçkin, ünlü|distinguished, renowned|He was the most eminent physicist of his time.
+essential|temel, vazgeçilmez|vital, indispensable|Water is essential for life.
+evident|açık, belli|clear, obvious|It soon became evident that the plan had failed.
+excessive|aşırı|too much, immoderate|Excessive heat damages the crops.
+explicit|açık, net|clear, unambiguous|The contract makes no explicit mention of costs.
+exquisite|zarif, enfes|beautiful, delicate|The tomb contained exquisite gold jewellery.
+extensive|geniş, kapsamlı|wide, broad|The region has an extensive network of caves.
+feasible|uygulanabilir|practicable, possible|The plan is technically feasible but expensive.
+fertile|verimli|productive, rich|Volcanic soil is extremely fertile.
+fragile|kırılgan|delicate, easily broken|The ecosystem of the island is fragile.
+frequent|sık|common, repeated|Frequent travel affects the body clock.
+genuine|gerçek, içten|authentic, sincere|She showed a genuine interest in the subject.
+gradual|kademeli|slow, step-by-step|There has been a gradual rise in temperature.
+hazardous|tehlikeli|dangerous, risky|Hazardous waste must be stored safely.
+hereditary|kalıtsal|genetic, inherited|The condition is hereditary.
+hostile|düşmanca, elverişsiz|unfriendly, unfavourable|The desert is a hostile environment.
+identical (to)|birebir aynı|the same, indistinguishable|The copy is almost identical to the original.
+immense|çok büyük|huge, enormous|The library is of immense historical value.
+imminent|çok yakın, eli kulağında|approaching, impending|Scientists warned that an eruption was imminent.
+impartial|tarafsız|neutral, unbiased|A judge must remain impartial.
+implicit|örtük, üstü kapalı|implied, unspoken|There was an implicit criticism in his remarks.
+inadequate|yetersiz|insufficient|The hospital's equipment was inadequate.
+inherent|doğasında var olan|intrinsic, built-in|There are risks inherent in any operation.
+inevitable|kaçınılmaz|unavoidable|Some degree of error is inevitable.
+indigenous (to)|yerli|native|The plant is indigenous to the Andes.
+indispensable|vazgeçilmez|essential, vital|Computers have become indispensable to science.
+intricate|girift, karmaşık|complex, elaborate|The carpet has an intricate pattern.
+irreversible|geri döndürülemez|permanent|The damage to the reef may be irreversible.
+lucrative|kazançlı|profitable|Spices were a lucrative trade in the Middle Ages.
+marginal|çok küçük, önemsiz|slight, minor|The difference between the groups was marginal.
+mandatory|zorunlu|compulsory, obligatory|Wearing a helmet is mandatory on the site.
+negligible|göz ardı edilebilir|insignificant, tiny|The side effects are negligible.
+notable|dikkate değer|remarkable, noteworthy|With a few notable exceptions, birds can fly.
+notorious (for)|kötü şöhretli|infamous|The strait is notorious for its storms.
+novel|yeni, özgün|new, original|The team proposed a novel solution.
+obsolete|modası geçmiş, kullanım dışı|outdated, out of use|Typewriters are now virtually obsolete.
+ongoing|süregelen|continuing, in progress|The excavation is part of an ongoing project.
+outdated|çağdışı, eskimiş|old-fashioned, obsolete|The textbook contains outdated information.
+overwhelming|ezici, baş edilemez|very strong, irresistible|The evidence against him was overwhelming.
+partial|kısmi; taraflı|incomplete; biased|The operation was only a partial success.
+persistent|inatçı, süregelen|continuous, constant|A persistent cough should be examined.
+plausible|akla yatkın|believable, reasonable|It is the most plausible explanation so far.
+precarious|güvencesiz, pamuk ipliğine bağlı|insecure, unstable|Refugees live in precarious conditions.
+preliminary|ön, ilk|initial, introductory|Preliminary results are encouraging.
+prevalent|yaygın|widespread, common|The disease is prevalent in tropical areas.
+prior (to)|önceki, -den önce|previous, before|No prior knowledge of the subject is required.
+profound|derin, köklü|deep, far-reaching|The war had a profound effect on literature.
+prolific|üretken|productive|She was one of the most prolific writers of her age.
+prominent|önde gelen, belirgin|leading, noticeable|He came from a prominent family.
+prone (to)|yatkın, eğilimli|liable, susceptible|The region is prone to earthquakes.
+rational|akılcı|logical, reasonable|People do not always make rational choices.
+reluctant (to)|isteksiz|unwilling, hesitant|Banks are reluctant to lend to small firms.
+remote|uzak, ücra|distant, isolated|The tribe lives in a remote valley.
+rigorous|titiz, sıkı|strict, thorough|New drugs undergo rigorous testing.
+robust|sağlam|strong, sturdy|The findings have proved to be robust.
+rudimentary|ilkel, temel düzeyde|basic, primitive|They had only rudimentary tools.
+scarce|kıt|rare, insufficient|Reliable data on the subject are scarce.
+sceptical (of/about)|şüpheci|doubtful, unconvinced|Many scientists are sceptical about the claim.
+severe|şiddetli, ağır|serious, harsh|The country is facing a severe drought.
+sophisticated|gelişmiş, karmaşık|advanced, complex|The Maya had a sophisticated calendar.
+sparse|seyrek|thin, scattered|Vegetation is sparse at this altitude.
+spontaneous|kendiliğinden|unplanned, natural|The audience broke into spontaneous applause.
+subsequent (to)|sonraki|following, later|Subsequent studies confirmed the result.
+substantial|önemli ölçüde, büyük|considerable, large|The company made a substantial profit.
+subtle|ince, güç fark edilen|slight, delicate|There are subtle differences between the two.
+superficial|yüzeysel|shallow|The report offers only a superficial analysis.
+susceptible (to)|duyarlı, yatkın|vulnerable, prone|Infants are susceptible to infection.
+tangible|somut|concrete, real|The reform has brought no tangible benefits.
+temporary|geçici|short-term, provisional|The shelter was meant to be temporary.
+tentative|geçici, kesin olmayan|provisional, uncertain|Only tentative conclusions can be drawn.
+thorough|kapsamlı, titiz|detailed, exhaustive|A thorough investigation was carried out.
+unprecedented|benzeri görülmemiş|unparalleled, never seen before|The city grew at an unprecedented rate.
+versatile|çok yönlü|adaptable, multi-purpose|Bamboo is a versatile building material.
+viable|uygulanabilir, yaşayabilir|feasible, workable|Solar power is now a viable alternative.
+vulnerable (to)|savunmasız|exposed, at risk|Coastal towns are vulnerable to flooding.
+widespread|yaygın|common, extensive|There is widespread support for the reform.
+allegedly|iddiaya göre|supposedly, reportedly|He allegedly sold the documents abroad.
+approximately|yaklaşık olarak|roughly, about|The journey took approximately three months.
+barely|zar zor, ancak|hardly, scarcely|The inscription is barely legible.
+conversely|tersine, aksine|on the other hand|Conversely, too little sun also causes problems.
+drastically|büyük ölçüde, sert biçimde|dramatically, sharply|The number of sparrows has drastically decreased.
+exclusively|yalnızca, münhasıran|solely, only|Koalas feed almost exclusively on eucalyptus leaves.
+inadvertently|istemeden, yanlışlıkla|accidentally, unintentionally|The virus was inadvertently released.
+increasingly|giderek artan biçimde|more and more|Cities are becoming increasingly crowded.
+invariably|her zaman, değişmez biçimde|always, without exception|The plan invariably fails in practice.
+merely|yalnızca, sadece|only, simply|The figures are merely estimates.
+notably|özellikle, dikkat çekici biçimde|especially, in particular|Some countries, notably Norway, rely on hydropower.
+predominantly|çoğunlukla, ağırlıklı olarak|mainly, mostly|The population is predominantly rural.
+presumably|muhtemelen, herhâlde|probably, supposedly|The tomb was presumably robbed in antiquity.
+readily|kolayca, seve seve|easily, willingly|The information is readily available online.
+scarcely|neredeyse hiç, ancak|hardly, barely|There was scarcely any food left.
+seemingly|görünüşte|apparently|Two seemingly unrelated events were connected.
+simultaneously|aynı anda|at the same time, concurrently|The eruption was seen simultaneously in two countries.
+solely|yalnızca|only, exclusively|The decision was based solely on cost.
+subsequently|sonradan, ardından|later, afterwards|The theory was subsequently abandoned.
+ultimately|sonunda, nihayetinde|eventually, in the end|The project ultimately proved successful.
+virtually|neredeyse|almost, practically|The island is virtually uninhabited.

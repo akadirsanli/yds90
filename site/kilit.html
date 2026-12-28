@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Kilitli sayfa</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="fonts/fonts.css">
+<style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:light-dark(#fbe3e7,#2b1a20);color:light-dark(#201d21,#f4edef);font:17px/1.5 Archivo,system-ui,sans-serif}
+form{width:min(380px,100%);display:grid;gap:16px}h1{margin:0;font-size:40px;line-height:1.05;letter-spacing:-.02em}label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input[type=password]{font:inherit;min-height:50px;padding:10px 14px;border-radius:9px;border:2px solid light-dark(#dfa3af,#7d4a56);background:light-dark(#fff,#1f171b);color:inherit;width:100%}
+.c{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:500}.c input{width:22px;height:22px;accent-color:light-dark(#201d21,#f4edef)}
+button{font:inherit;font-weight:680;min-height:50px;border:0;border-radius:9px;background:light-dark(#201d21,#f4edef);color:light-dark(#fff,#181316);cursor:pointer}button:disabled{opacity:.5}:focus-visible{outline:3px solid light-dark(#1b4bd0,#94b4ff);outline-offset:2px}
+p{margin:0;min-height:26px;color:light-dark(#ae2012,#ff9f92);font-weight:600}[hidden]{display:none}</style></head>
+<body><form id="f" hidden><h1>YDS 90</h1><input type="text" autocomplete="username" value="yds90" hidden><label>Parola<input type="password" id="p" autocomplete="current-password" required></label><label class="c"><input type="checkbox" id="r" checked>Bu cihazda hatırla</label><button id="b">Aç</button><p id="m" role="alert"></p></form>
+<script type="application/json" id="d">%%VERI%%</script>
+<script>
+(async()=>{const D=JSON.parse(document.getElementById('d').textContent),$=i=>document.getElementById(i),K='yds90.kilit';
+const un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),b64=u=>btoa(String.fromCharCode(...new Uint8Array(u)));
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+async function open(raw){const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const z=await crypto.subtle.decrypt({name:'AES-GCM',iv:un(D.iv)},k,un(D.veri));
+  const h=await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text();document.open();document.write(h);document.close()}
+let saved=null;try{saved=localStorage.getItem(K)}catch{}
+if(saved)try{return await open(un(saved))}catch{try{localStorage.removeItem(K)}catch{}}
+$('f').hidden=false;$('p').focus();
+$('f').onsubmit=async e=>{e.preventDefault();$('b').disabled=true;$('m').textContent='';
+  try{const m=await crypto.subtle.importKey('raw',new TextEncoder().encode($('p').value.normalize('NFC')),'PBKDF2',false,['deriveBits']);
+    const raw=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:un(D.tuz),iterations:D.tur},m,256),keep=$('r').checked;
+    if(keep)try{localStorage.setItem(K,b64(raw))}catch{}
+    try{await open(raw)}catch(x){try{localStorage.removeItem(K)}catch{}throw x}}
+  catch{$('m').textContent='Parola yanlış.';$('b').disabled=false;$('p').select()}}})()
+</script></body></html>

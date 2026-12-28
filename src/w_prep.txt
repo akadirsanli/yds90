@@ -1,0 +1,95 @@
+abide|by|-e uymak|All members must abide by the rules.
+account|for|açıklamak, oluşturmak|Asia accounts for more than half of the world's population.
+accuse sb|of|suçlamak|He was accused of stealing state secrets.
+accustomed|to|-e alışkın (+Ving)|The animals are accustomed to living in the cold.
+adapt|to|-e uyum sağlamak|Birds are adapting to life in cities.
+addicted|to|-e bağımlı|Some people are addicted to their phones.
+advantage|over|-e göre üstünlük|Wind power has one advantage over coal.
+agree|with|(kişiyle) aynı fikirde olmak|Few experts agree with him.
+apply|for|-e başvurmak|Hundreds of people applied for the job.
+approve|of|onaylamak|The public does not approve of the plan.
+associate sth|with|ilişkilendirmek|Smoking is associated with lung disease.
+attitude|towards|-e karşı tutum|Attitudes towards work are changing.
+attribute sth|to|-e bağlamak|The painting is attributed to Rembrandt.
+aware|of|-in farkında|Few patients are aware of the risk.
+based|on|-e dayanan|The film is based on a true story.
+belong|to|-e ait olmak|The skull belongs to an unknown species.
+benefit|from|-den yararlanmak|Patients benefit from regular exercise.
+blame sb|for|-den dolayı suçlamak|He was blamed for the accident.
+capable|of|-ebilen (+Ving)|Crows are capable of using tools.
+charge sb|with|-le suçlamak (resmî)|She was charged with fraud.
+coincide|with|-e denk gelmek|The festival coincides with the harvest.
+compare sth|with|karşılaştırmak|Compare the original with the copy.
+compensate|for|telafi etmek|Money cannot compensate for lost time.
+concerned|about|-den endişeli|Scientists are concerned about the decline of insects.
+confine sth|to|ile sınırlamak|The problem is not confined to poor countries.
+conform|to|-e uymak|The building does not conform to regulations.
+confuse sth|with|ile karıştırmak|Correlation should not be confused with causation.
+consist|of|-den oluşmak|The committee consists of twelve members.
+contribute|to|-e katkıda bulunmak, yol açmak|Stress contributes to heart disease.
+cope|with|ile başa çıkmak|Plants cope with drought in different ways.
+criticise sb|for|-den dolayı eleştirmek|The minister was criticised for ignoring the report.
+critical|of|-e eleştirel|Many are critical of the reform.
+decrease|in|-de azalma|There has been a decrease in crime.
+dedicated|to|-e adanmış (+Ving)|The organisation is dedicated to protecting forests.
+deficient|in|-den yoksun|The diet is deficient in vitamins.
+dependent|on|-e bağımlı|Cities are dependent on imported food.
+deprive sb|of|-den yoksun bırakmak|The law deprived women of the right to vote.
+derive|from|-den türemek|The name derives from Latin.
+devoid|of|-den yoksun|The surface is devoid of life.
+differ|from|-den farklı olmak|Humans differ from apes in many ways.
+discourage sb|from|-den caydırmak|The fee discourages people from driving.
+distinguish X|from|-den ayırt etmek|Dogs can distinguish one voice from another.
+emphasis|on|-e vurgu|The school puts great emphasis on music.
+entitled|to|-e hakkı olan|All citizens are entitled to free healthcare.
+essential|to|-e gerekli|Sleep is essential to health.
+exempt|from|-den muaf|Museums are exempt from the tax.
+expose sb|to|-e maruz bırakmak|Workers were exposed to dangerous chemicals.
+familiar|with|-e aşina|Are you familiar with this theory?
+famous|for|ile ünlü|The town is famous for its pottery.
+focus|on|-e odaklanmak|The study focuses on teenagers.
+immune|to|-e bağışık|Some people are immune to the virus.
+impact|on|üzerinde etki|Tourism has an impact on local culture.
+impose sth|on|-e dayatmak|A tax was imposed on imported goods.
+increase|in|-de artış|The report shows an increase in productivity.
+independent|of|-den bağımsız|The bank is independent of the government.
+indifferent|to|-e kayıtsız|The public seemed indifferent to the news.
+inferior|to|-den aşağı|The copy is inferior to the original.
+insist|on|-de ısrar etmek (+Ving)|The artist insisted on working alone.
+interfere|with|-e müdahale etmek, engellemek|Noise interferes with communication between whales.
+invest|in|-e yatırım yapmak|Companies are investing in green energy.
+involved|in|-e dahil, karışmış|Several genes are involved in the process.
+lack|of|-in eksikliği|The project failed because of a lack of money.
+native|to|-e özgü, yerli|The tomato is native to South America.
+object|to|-e itiraz etmek (+Ving)|Residents objected to building a new road.
+obsessed|with|-e takıntılı|He was obsessed with perfection.
+participate|in|-e katılmak|Fifty countries participated in the event.
+peculiar|to|-e özgü|The custom is peculiar to this region.
+preferable|to|-e tercih edilir|Prevention is preferable to treatment.
+prevent sb|from|-den alıkoymak|The storm prevented the ship from leaving.
+prone|to|-e yatkın|Tired drivers are prone to accidents.
+protect sth|from|-den korumak|The ozone layer protects us from radiation.
+reason|for|-in nedeni|The reason for the collapse is unknown.
+recover|from|-den iyileşmek|The forest is recovering from the fire.
+reduction|in|-de azalma|The reduction in noise was remarkable.
+refer|to|-e değinmek, başvurmak|The author refers to several ancient sources.
+rely|on|-e dayanmak|The method relies on accurate data.
+replace X|with|ile değiştirmek|They replaced the old pipes with new ones.
+resistant|to|-e dirençli|The bacteria are resistant to antibiotics.
+responsible|for|-den sorumlu|A fungus is responsible for the disease.
+result|in|ile sonuçlanmak|The error resulted in huge losses.
+result|from|-den kaynaklanmak|The error resulted from a lack of care.
+rich|in|bakımından zengin|Lentils are rich in protein.
+satisfied|with|-den memnun|The team was satisfied with the results.
+shortage|of|-in kıtlığı|There is a shortage of skilled workers.
+similar|to|-e benzer|The disease is similar to malaria.
+solution|to|-e çözüm|There is no easy solution to the problem.
+specialise|in|-de uzmanlaşmak|She specialises in medieval history.
+subject|to|-e tabi, maruz|The schedule is subject to change.
+substitute X|for|yerine kullanmak|You can substitute honey for sugar.
+succeed|in|-de başarılı olmak (+Ving)|They succeeded in decoding the script.
+suffer|from|-den mustarip olmak|Millions suffer from back pain.
+superior|to|-den üstün|The new method is superior to the old one.
+suspect sb|of|-den şüphelenmek|He was suspected of spying.
+threat|to|-e tehdit|Plastic is a threat to marine life.
+vulnerable|to|-e karşı savunmasız|The city is vulnerable to earthquakes.

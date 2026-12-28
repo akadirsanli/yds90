@@ -1,0 +1,693 @@
+@set m2
+@type voc
+[3] The discovery of a near-complete skeleton gave palaeontologists a rare ---- into how the animal moved and hunted.
+= insight
+- burden
+- remedy
+- dispute
+- shortage
+! insight into: -e dair içgörü/kavrayış. "into" edatı en güçlü ipucudur. burden: yük, remedy: çare, shortage: kıtlık.
+
+[3] Because the instructions were deliberately ----, each department interpreted them in its own way.
+= ambiguous
+- abundant
+- coherent
+- durable
+- vigorous
+! Herkes farklı yorumladıysa yönerge muğlaktır: ambiguous. coherent (tutarlı) tam tersidir; durable: dayanıklı, vigorous: dinç, şiddetli.
+
+[3] Coral reefs ---- coastlines from erosion by absorbing much of the energy of incoming waves.
+= shield
+- deprive
+- derive
+- impose
+- refrain
+! shield sth from: -den korumak (= protect). deprive sb OF, derive sth FROM (elde etmek), refrain FROM Ving (kaçınmak; nesne almaz).
+
+[4] Migratory birds rely ---- on the Earth's magnetic field for navigation, but they also use the stars and familiar landmarks.
+= heavily
+- barely
+- reluctantly
+- incidentally
+- hastily
+! rely heavily on: büyük ölçüde dayanmak, sabit eşdizim. "but they also use" → başlıca kaynak manyetik alan. barely: zar zor, hastily: aceleyle.
+
+[3] The company had to ---- thousands of vehicles after a fault was discovered in the braking system.
+= recall
+- resemble
+- retain
+- restore
+- resume
+! recall: (ürünü) geri çağırmak. retain: elde tutmak, restore: eski hâline getirmek, resume: kaldığı yerden sürdürmek. re- ile başlayan yakın görünüşlü fiiller ÖSYM klasiğidir.
+
+[3] It took historians decades to ---- the meaning of the symbols carved on the ancient seal.
+= work out
+- pass away
+- fall behind
+- make do with
+- break into
+! work out: çözmek, anlamak. fall behind: geri kalmak, make do with: idare etmek/yetinmek, break into: zorla girmek.
+
+@type grm
+[3] Since the ban on commercial whaling ---- into effect in 1986, the populations of several species ---- significantly.
+= came / have recovered
+- has come / recovered
+- had come / are recovering
+- comes / had recovered
+- was coming / recover
+! Since + past simple → ana cümle present perfect. Zaman bağlacı since'in olduğu cümlede V2, ana cümlede have V3.
+# tense
+
+[4] The ancient city ---- by an earthquake, as there are no signs of cracked walls or fallen columns; it ---- abandoned for economic reasons.
+= cannot have been destroyed / may have been
+- must have been destroyed / should have been
+- might be destroyed / could be
+- should not have been destroyed / had to be
+- need not have been destroyed / would be
+! Kanıt yoksa olumsuz çıkarım: can't have V3; alternatif tahmin: may have been. "should not have been destroyed" yıkılmamalıydı (pişmanlık/eleştiri) demektir.
+# modal
+
+[4] Not until the 1960s ---- that the continents ---- slowly across the surface of the planet.
+= was it widely accepted / are drifting
+- it was widely accepted / drifted
+- has it been widely accepted / drift
+- it had been widely accepted / were drifted
+- did it widely accept / have drifted
+! Cümle başında Not until + zaman → ana cümlede devrik yapı (was it accepted). Bilimsel gerçek için present kullanılabilir.
+# inv
+
+[3] The success of the vaccine campaign depended largely ---- the willingness of local leaders to cooperate ---- health workers.
+= on / with
+- in / to
+- from / by
+- of / at
+- to / for
+! depend on; cooperate with.
+# prep
+
+[3] The novel was banned ---- its alleged political content, but copies continued to circulate ---- students.
+= on account of / among
+- in spite of / between
+- by means of / over
+- on behalf of / within
+- in terms of / across
+! on account of = because of (nedeniyle). among + çoğul grup. on behalf of: adına, by means of: vasıtasıyla.
+# prep
+
+[3] ---- it is stored in a cool, dark place, olive oil can retain its flavour for well over a year.
+= Provided that
+- Even though
+- Lest
+- Whereas
+- In order that
+! Koşul: provided that = as long as = only if. lest: -mesin diye (V1/should ile).
+# conn
+
+[4] ---- widely the drug is used, its precise effect on the nervous system is still ---- understood.
+= However / poorly
+- Although / hardly
+- Despite / badly
+- Whatever / rarely
+- No matter / little
+! However + zarf/sıfat + S V: ne kadar ... olursa olsun. No matter tek başına zarf almaz (no matter HOW widely). Although'dan sonra "widely the drug is used" dizilişi olmaz.
+# conn
+
+[4] The laboratory ---- the first antibiotics were mass-produced has been turned into a museum, ---- by thousands of students every year.
+= in which / visited
+- which / visiting
+- where / visits
+- whose / being visited
+- that / to visit
+! laboratory + tam cümle → in which / where. İkinci boşluk: which is visited → visited (pasif kısaltma). "where" doğru görünse de "visits" ile bozuluyor: iki boşluğu birlikte kontrol et.
+# rel
+
+[4] The researchers recommended that every patient ---- for at least six months after ---- the new treatment.
+= be monitored / receiving
+- is monitored / receive
+- was monitored / received
+- will be monitored / to receive
+- monitors / having received
+! recommend/suggest/insist/demand that + özne + V1 (subjunctive): be monitored. after (edat) + Ving.
+# noun
+
+[3] The new telescope is expected to produce images that are ---- sharper than ---- taken by its predecessor.
+= considerably / those
+- very / that
+- so / these
+- such / the ones
+- more / them
+! Comparative'i güçlendirenler: much, far, considerably, a great deal. very/so/more + comparative olmaz. images → those (çoğul yerine geçme).
+# comp
+
+@passage clz Noise and wildlife
+Human beings are not the only ones to suffer from noise. As cities and transport networks expand, animals {1} depend on sound to find food, avoid predators and attract mates are being forced to adapt. Studies carried out in several European cities have shown that some birds now sing at a higher pitch {2} be heard above the traffic. Others have changed their timetable and now sing in the middle of the night, when the streets are quieter. {3} these adjustments may appear impressive, they come at a cost: singing louder and longer requires energy that could otherwise {4} on raising young. In the oceans the situation is even more serious. The low-frequency noise produced by ships overlaps with the calls of large whales, reducing the distance {5} which they can communicate to a fraction of what it once was.
+@end
+[2] 1
+= that
+- what
+- whose
+- whom
+- where
+! animals that/which depend on: özne konumunda ilgi zamiri.
+# rel
+
+[2] 2
+= in order to
+- so that
+- as a result of
+- instead of
+- in case
+! Boşluktan sonra V1 (be) geliyor → in order to. so that ve in case'ten sonra cümle, instead of'tan sonra Ving gelir.
+# conn
+
+[3] 3
+= Although
+- Because
+- Unless
+- Once
+- As if
+! impressive ↔ come at a cost: zıtlık. Kısa bağlaç sorularında iki yarının olumlu/olumsuz tonuna bak.
+# conn
+
+[4] 4
+= be spent
+- spend
+- have spent
+- be spending
+- to be spent
+! energy that could be spent on: enerji "harcanır" → modal + be V3. Araya giren "otherwise" yapıyı gizliyor.
+# passive
+
+[4] 5
+= over
+- among
+- beneath
+- since
+- beside
+! the distance over which they can communicate: iletişim kurabildikleri mesafe. over a distance eşdizimi ilgi zamirinin önüne geçmiş.
+# prep
+
+@passage clz The invention of the weekend
+Few people realise that the two-day weekend is a relatively recent invention. In nineteenth-century Britain, Sunday was the only official day of rest, and many workers {1} it so enthusiastically that they were unable to work the following morning. Absence on Mondays became so common that it was jokingly known as "Saint Monday". In an attempt to solve the problem, some factory owners agreed to close their gates early on Saturdays, {2} that employees would return refreshed at the start of the week. The arrangement proved popular and gradually spread to other industries. {3}, it was not until the twentieth century that a full two-day break became standard. In the United States, Henry Ford was among the first major employers {4} it; he had realised that workers with more free time would have more opportunities to buy and use his cars. What began as a way of improving discipline {5} thus turned into an essential part of modern life.
+@end
+[3] 1
+= celebrated
+- neglected
+- postponed
+- demanded
+- resisted
+! "so enthusiastically that they were unable to work the following morning" → pazar gününü coşkuyla kutluyorlardı. so ... that sonucu, fiilin yönünü verir.
+
+[3] 2
+= hoping
+- hoped
+- to be hoped
+- having been hoped
+- were hoping
+! owners agreed to close ..., hoping that ...: aynı özne + aktif + eş zamanlı → Ving kısaltması.
+# part
+
+[2] 3
+= Nevertheless
+- Consequently
+- For example
+- In other words
+- Similarly
+! Yayıldı ↔ yine de iki tam gün standart oluncaya kadar 20. yüzyıl gerekti → zıtlık.
+# conn
+
+[3] 4
+= to adopt
+- adopted
+- adopts
+- having adopted
+- to be adopted
+! among the first ... to V1 (the first/last/only kuralı). İşveren uygular → aktif.
+# rel
+
+[2] 5
+= has
+- is
+- had been
+- being
+- having
+! What began as ... [özne] + has turned into: tek yüklem eksik; present perfect'in yardımcı fiili. thus zarfı araya girmiş.
+# tense
+
+@type sc
+[3] ----, many species of deep-sea fish produce their own light.
+= Since sunlight cannot penetrate below a depth of about a thousand metres
+- As though they were living near the surface of the ocean
+- Before submarines were able to reach the ocean floor
+- Unless they are threatened by a larger predator
+- Even if scientists had explored most of the oceans
+! Neden–sonuç: ışık ulaşmıyor → kendi ışıklarını üretiyorlar.
+
+[3] The human body can survive for several weeks without food, ----.
+= whereas it can last only a few days without water
+- so that it stores energy in the form of fat
+- because most diets are based on carbohydrates
+- as long as people eat three meals a day
+- in case the brain consumes a great deal of energy
+! weeks without food ↔ days without water karşıtlığı: whereas.
+
+[4] So widespread was the use of lead in Roman plumbing and tableware ----.
+= that some historians have linked it to health problems among the elite
+- when the Romans were highly skilled engineers and architects
+- than any other metal available in the ancient world
+- as lead was cheap and easy to shape
+- which was imported mostly from the province of Britain
+! So + sıfat + be + özne ... that: devrik "o kadar ... ki". Cümle başındaki So'yu görünce that ara.
+
+[4] Whatever its critics may say about the cost of space exploration, ----.
+= it has produced technologies that are now used in everyday life
+- the first satellite was launched by the Soviet Union in 1957
+- astronauts would have trained for several years before a mission
+- so few countries have their own space agencies
+- unless governments reduce their spending on it
+! Whatever ... may say: ne derlerse desinler (ödünleme) → eleştiriye karşı bir yarar gelmeli.
+
+[3] ----, researchers must first obtain the approval of an ethics committee.
+= Before they can carry out experiments involving human subjects
+- By the time the results had been published in a journal
+- As soon as the experiment was completed successfully
+- Whether participants experienced any side effects
+- While the drug was being tested on animals
+! must + first → "önce onay, sonra deney": Before. Diğerleri past olduğu için must ile uyuşmaz.
+
+[4] The fact that a scientific theory has not yet been disproved ----.
+= does not necessarily mean that it is true
+- which has been supported by numerous experiments
+- because scientists continue to test it
+- although it was proposed more than a century ago
+- so that new evidence may eventually emerge
+! "The fact that ..." koca bir öznedir; geriye tek eksik kalır: yüklem. Yüklemle başlayan tek seçenek doğrudur.
+
+[3] Many ancient languages would have been lost forever ----.
+= had they not been recorded on stone, clay or papyrus
+- if linguists do not try to preserve them
+- unless they are taught to younger generations
+- as they have been spoken by very few people
+- when their last speakers die
+! would have V3 → if + past perfect; if düşerse devrik: had they not been recorded.
+
+[3] The company invested heavily in research and development; ----.
+= as a result, it was able to launch three new products within a year
+- on the contrary, its competitors followed the same strategy
+- otherwise, it had more than two hundred engineers
+- for instance, its headquarters were moved to another city
+- even so, its investments continued to be substantial
+! Yatırım → ürün: sonuç ilişkisi (as a result). otherwise "yoksa", on the contrary "tam tersine" ister; ikisi de burada anlamsız.
+
+[4] It is one thing to collect large amounts of data; ----.
+= it is quite another to draw meaningful conclusions from it
+- therefore, computers can store more information than ever
+- it is the most important stage of any scientific study
+- others prefer to rely on their intuition and experience
+- some companies sell the data they collect to advertisers
+! It is one thing to ...; it is (quite) another to ...: "... başka şey, ... bambaşka şey" kalıbı.
+
+[3] Even though aspirin has been used for more than a century, ----.
+= new uses for it are still being discovered
+- it is one of the best-known medicines in the world
+- it was first produced from a substance found in willow bark
+- millions of people have benefited from it since then
+- doctors had recommended it to patients with headaches
+! Even though beklentiye aykırı sonuç ister: çok eski ↔ hâlâ yeni kullanımlar bulunuyor. "best-known" beklenen bir sonuçtur, zıtlık değildir.
+
+@type tr
+[4] What distinguishes great leaders from ordinary ones is not so much their ability to make the right decisions as their willingness to take responsibility for the wrong ones.
+= Büyük liderleri sıradan olanlardan ayıran şey, doğru kararlar verebilmelerinden çok, yanlış kararların sorumluluğunu üstlenmeye istekli olmalarıdır.
+- Büyük liderler, sıradan olanlardan farklı olarak yalnızca doğru kararlar vermekle kalmaz, yanlış kararların sorumluluğunu da üstlenirler.
+- Büyük liderleri sıradan olanlardan ayıran şey, yanlış kararların sorumluluğunu üstlenmelerinden çok, doğru kararlar verebilmeleridir.
+- Büyük liderlerle sıradan olanlar arasında, doğru karar verme ve yanlışların sorumluluğunu üstlenme bakımından pek bir fark yoktur.
+- Doğru kararlar verebilen ve yanlış olanların sorumluluğunu üstlenmeye istekli olan liderler, sıradan olanlardan kolayca ayırt edilebilir.
+! not so much X as Y: X'ten çok Y (vurgu Y'de). Not only ... but also ile karıştırma; üçüncü seçenek X ile Y'yi ters çevirmiş.
+
+[3] Unlike its closest relatives, which attack the respiratory system, this newly identified virus appears to target the cells lining the stomach.
+= Solunum sistemine saldıran en yakın akrabalarının aksine, yeni tanımlanan bu virüs midenin iç yüzeyini kaplayan hücreleri hedef alıyor gibi görünmektedir.
+- En yakın akrabaları solunum sistemine saldırırken, yeni tanımlanan bu virüs hem solunum sistemini hem de mide hücrelerini hedef almaktadır.
+- Yeni tanımlanan bu virüs, solunum sistemine saldıran en yakın akrabaları gibi, midenin iç yüzeyini kaplayan hücreleri de hedef alıyor gibi görünmektedir.
+- Solunum sistemine saldıran en yakın akrabalarının aksine, yeni tanımlanan bu virüs midenin iç yüzeyini kaplayan hücrelere kesinlikle zarar vermektedir.
+- Midenin iç yüzeyini kaplayan hücreleri hedef alan bu virüs, solunum sistemine saldıran en yakın akrabalarından daha geç tanımlanmıştır.
+! unlike: -in aksine; appears to: gibi görünmektedir (kesinlik yok); target the cells lining: kaplayan hücreleri hedef almak.
+
+[4] Rarely has a single work of art provoked as much public debate as the glass pyramid in the courtyard of the Louvre did when it was unveiled in 1989.
+= Tek bir sanat eserinin, Louvre'un avlusundaki cam piramidin 1989'da açıldığında yarattığı kadar kamusal tartışma yarattığı nadiren görülmüştür.
+- Louvre'un avlusundaki cam piramit, 1989'da açıldığında hiçbir sanat eserinin yaratmadığı kadar kamusal tartışma yaratmıştır.
+- 1989'da Louvre'un avlusunda açılan cam piramit, yarattığı kamusal tartışmalar nedeniyle nadir görülen bir sanat eseridir.
+- Sanat eserleri nadiren tartışma yaratsa da, Louvre'un avlusundaki cam piramit 1989'da açıldığında geniş çaplı bir tartışma başlatmıştır.
+- Louvre'un avlusundaki cam piramit 1989'da açıldığında, bir sanat eserinin bu kadar tartışılması halkı şaşırtmıştır.
+! Rarely has ...: devrik, "nadiren ... -mıştır". "hiçbir ... yaratmadığı kadar" mutlak üstünlük söyler; rarely ≠ never.
+
+[3] Uzaktan çalışmanın verimliliği artırıp artırmadığı hâlâ tartışılmakta olsa da, çalışanların çoğu tamamen ofise dönmek istemediklerini belirtmektedir.
+= Although it is still being debated whether remote working increases productivity, most employees state that they do not want to return to the office completely.
+- Although remote working is known to increase productivity, most employees state that they would like to return to the office.
+- Because it is still debated whether remote working increases productivity, most employees do not want to return to the office completely.
+- It is still being debated whether employees who do not want to return to the office completely are more productive.
+- Most employees who do not want to return to the office completely claim that remote working increases their productivity.
+! artırıp artırmadığı → whether it increases; -sa da → although; belirtmektedir → state.
+
+[3] Arkeologlar, kazı alanında bulunan çanak çömlek parçalarının, bölgenin sanılandan çok daha önce yerleşime açılmış olduğunu gösterdiğini ileri sürmektedir.
+= Archaeologists claim that the pieces of pottery found at the excavation site show that the region was settled much earlier than had been thought.
+- Archaeologists thought that the region had been settled much earlier because of the pieces of pottery found at the excavation site.
+- The pieces of pottery that archaeologists found at the excavation site prove that the region was one of the earliest settlements.
+- According to archaeologists, the pieces of pottery found at the excavation site were made much earlier than had been thought.
+- Archaeologists claim that much more pottery will be found at the excavation site, as the region was settled earlier than had been thought.
+! ileri sürmek → claim; sanılandan çok daha önce → much earlier than had been thought. Dördüncü ifade "çanak çömleğin yapılışını" erkene alıyor, yerleşimi değil.
+
+[4] Yalnızca birkaç ülke yenilenebilir enerji hedeflerine ulaşabilmiştir; bunun başlıca nedeni, gerekli altyapıya yapılan yatırımın yetersiz kalmasıdır.
+= Only a few countries have been able to reach their renewable energy targets, mainly because investment in the necessary infrastructure has been insufficient.
+- Quite a few countries have reached their renewable energy targets, although investment in the necessary infrastructure has been insufficient.
+- Few countries are expected to reach their renewable energy targets unless they invest sufficiently in the necessary infrastructure.
+- Only a few countries have invested in the infrastructure that is necessary for them to reach their renewable energy targets.
+- The main reason why some countries have failed to reach their renewable energy targets is that the necessary infrastructure is expensive.
+! yalnızca birkaç → only a few (quite a few = epey çok!). ulaşabilmiştir → have been able to reach. başlıca nedeni → mainly because.
+
+@passage rd The doctor who washed his hands
+In the 1840s, the Vienna General Hospital had two maternity wards. In the first, run by doctors and medical students, roughly one mother in ten died of childbed fever; in the second, run by midwives, the figure was far lower. Women begged not to be admitted to the first ward, and some even preferred to give birth in the street. Ignaz Semmelweis, a young Hungarian physician, was determined to find out why.
+The answer came in 1847, when a colleague died after being accidentally cut with a student's knife during an autopsy. His symptoms were strikingly similar to those of the dying mothers. Semmelweis concluded that doctors, who often went straight from dissecting bodies to delivering babies, were carrying "particles" on their hands. He ordered them to wash with a chlorine solution, and deaths in the first ward soon fell dramatically.
+One might expect such a result to have been welcomed. Instead, many of his colleagues were offended by the suggestion that they themselves were the source of the disease, and Semmelweis, who was unable to explain exactly how the particles caused illness, published his findings late and answered criticism with bitter personal attacks. He died in an asylum in 1865, just as the work of Louis Pasteur was beginning to supply the explanation that he had lacked.
+@end
+[2] According to the passage, the two maternity wards differed in terms of ----.
+= the people who were in charge of delivering the babies
+- the number of women who were admitted every year
+- the financial situation of the patients they accepted
+- the equipment that was used during childbirth
+- the time that mothers had to spend in hospital
+! İlki doktor ve öğrenciler, ikincisi ebeler tarafından yönetiliyordu.
+
+[3] The death of Semmelweis's colleague was important because it ----.
+= helped him to see a link between autopsies and childbed fever
+- persuaded the hospital to stop using dead bodies in teaching
+- proved that the disease affected men more seriously
+- made him decide to work with midwives instead of doctors
+- encouraged other doctors to accept his theory
+! Belirtiler ölen annelerinkine benziyordu → otopsi ile hastalık arasındaki bağlantı.
+
+[4] It can be understood from the passage that Semmelweis's ideas were rejected partly because ----.
+= he could not provide a convincing scientific explanation for them
+- the number of deaths did not change after his experiment
+- Pasteur had already suggested a better solution
+- washing with chlorine was harmful to doctors' hands
+- midwives refused to follow the instructions he gave
+! "unable to explain exactly how the particles caused illness". partly kelimesi: nedenlerden biri yeterli.
+
+[3] The author's attitude towards Semmelweis can best be described as ----.
+= sympathetic but aware of his mistakes
+- openly critical and dismissive
+- completely neutral and uninterested
+- full of admiration without any reservation
+- doubtful about the value of his discovery
+! Haklılığını vurguluyor ama "published late", "bitter personal attacks" diyerek hatalarını da veriyor. Tutum sorularında aşırı uçları ele.
+
+@passage rd Two languages, one brain
+Until the 1960s, it was widely believed that raising a child with two languages was a mistake. Bilingual children, it was claimed, would confuse the two systems, start speaking late and fall behind at school. Later research overturned this view, and by the early 2000s the pendulum had swung to the opposite extreme. A series of studies reported that people who regularly use two languages are better at ignoring distractions and switching between tasks, supposedly because their brains are constantly suppressing one language while using the other. Newspapers were quick to announce that bilingualism makes you smarter.
+The picture today is more complicated. When large groups were tested, the advantage frequently failed to appear, and critics noted that studies finding no effect were less likely to be published. Part of the difficulty is that "bilingual" is not a single category: a person who grew up speaking two languages at home and one who uses a second language only at work may have very little in common.
+One finding, however, has proved more robust. Several studies suggest that the symptoms of dementia appear on average some four years later in bilinguals than in people who speak only one language. The disease itself is not prevented; rather, the brain seems to become better at coping with the damage.
+@end
+[3] It is stated in the passage that before the 1960s, bilingualism was ----.
+= thought to be harmful to children's development
+- encouraged by most schools and universities
+- regarded as a sign of superior intelligence
+- studied more carefully than it is today
+- common only among highly educated families
+! "raising a child with two languages was a mistake ... start speaking late and fall behind at school".
+
+[4] By saying that "the pendulum had swung to the opposite extreme", the author means that ----.
+= an overly negative view was replaced by an overly positive one
+- researchers returned to the ideas of the 1960s
+- the results of the studies changed from year to year
+- newspapers lost interest in the subject of bilingualism
+- bilingual people were found to be confused by two languages
+! pendulum swings to the opposite extreme: bir aşırılıktan öbürüne geçmek. Mecaz sorusunda önceki ve sonraki cümlenin yönüne bak.
+
+[4] According to the passage, one reason why the bilingual advantage may have been overestimated is that ----.
+= studies with negative results often remained unpublished
+- researchers tested only people who worked abroad
+- bilingual participants knew the purpose of the experiments
+- the groups that were tested were too large
+- journalists were involved in designing the studies
+! "studies finding no effect were less likely to be published": yayın yanlılığı.
+
+[3] What does the passage say about bilingualism and dementia?
+= Speaking two languages may delay the appearance of symptoms.
+- Bilingual people are fully protected against the disease.
+- The disease causes bilinguals to forget one of their languages.
+- The evidence on this subject is weaker than on any other.
+- Learning a new language can repair damaged brain cells.
+! "symptoms ... appear some four years later"; "The disease itself is not prevented" fully protected seçeneğini eler.
+
+@passage rd The wave that travelled west
+Katsushika Hokusai was already about seventy when he designed The Great Wave off Kanagawa, the image that would make him the best-known Japanese artist in the world. Printed from carved wooden blocks around 1831, it was not a precious work intended for a palace but a cheap product, sold for roughly the price of a bowl of noodles. Thousands of copies were made, each slightly different from the next as the blocks gradually wore down.
+Although the print is often regarded as typically Japanese, it owes a good deal to Europe. Hokusai had studied Dutch engravings that reached Japan through the port of Nagasaki, and borrowed from them the low horizon and the use of perspective that makes Mount Fuji look tiny beneath the wave. Even the intense blue that dominates the scene was a synthetic pigment first produced in Berlin.
+When Japan opened its ports to international trade in the 1850s, the influence began to flow in the other direction. Prints by Hokusai and his contemporaries arrived in Paris, where artists such as Monet, Degas and Van Gogh collected them eagerly and imitated their flat areas of colour and unusual angles. What Europeans admired as something entirely foreign, in other words, already contained an echo of their own tradition.
+@end
+[2] It is clear from the passage that The Great Wave was originally ----.
+= an affordable print produced in large numbers
+- a unique painting ordered by a wealthy patron
+- an illustration for a book about Mount Fuji
+- a copy of a Dutch engraving found in Nagasaki
+- a work that attracted little interest in Japan
+! "not a precious work ... but a cheap product"; "Thousands of copies were made".
+
+[3] According to the passage, Hokusai learned from European art ----.
+= how to create an impression of depth
+- how to carve wooden blocks more precisely
+- how to produce a blue pigment in his workshop
+- how to sell his prints to foreign collectors
+- how to use flat areas of colour
+! "the low horizon and the use of perspective" → derinlik izlenimi. Mavi pigmenti kendisi üretmedi; düz renk alanlarını Avrupalılar Japonlardan aldı (tuzak).
+
+[4] The last sentence of the passage emphasises that ----.
+= European artists were unknowingly drawn to elements derived from their own art
+- Japanese prints were not as original as their creators claimed
+- European artists refused to admit that they had copied Japanese prints
+- Japanese art had lost its traditional character by the 1850s
+- Europeans were more interested in foreign art than in their own
+! "What Europeans admired as something entirely foreign ... already contained an echo of their own tradition."
+
+[3] What would be the best title for the passage?
+= A Japanese Icon Shaped by Two Traditions
+- The Life and Death of Katsushika Hokusai
+- How Wooden Blocks Changed the History of Printing
+- Why European Artists Travelled to Japan
+- The Decline of Traditional Japanese Art
+! Başlık bütün paragrafları kapsamalı: Japon ikon + Avrupa etkisi + geri dönen etki. Yaşam öyküsü ve teknik çok dar ya da konu dışı.
+
+@passage rd Life without sunlight
+In 1977, scientists exploring the floor of the Pacific Ocean near the Galápagos Islands made one of the most unexpected discoveries in the history of biology. More than two kilometres below the surface, in complete darkness, their submarine came across cracks in the seabed from which hot, mineral-rich water was pouring. Around these hydrothermal vents, where they had expected to find almost nothing, there was a crowded community of giant tube worms, white crabs and clams.
+The expedition had been organised by geologists, and there was not a single biologist on board. The scientists had so little equipment for preserving animals that some of the specimens had to be stored in Russian vodka. What puzzled them most was the source of the creatures' food. All known ecosystems were thought to depend, directly or indirectly, on sunlight. At the vents, however, bacteria were found to be using chemicals in the hot water, chiefly hydrogen sulphide, to produce energy, and the larger animals lived on these bacteria or even kept them inside their own bodies.
+The implications go well beyond the deep sea. If life can flourish without the sun on our own planet, it may also do so elsewhere, for instance in the oceans believed to lie beneath the icy surface of Jupiter's moon Europa. Some researchers even suspect that it was around vents like these, rather than in a warm pond at the surface, that life on Earth began.
+@end
+[2] The discovery made in 1977 was surprising because ----.
+= the area had been assumed to contain hardly any life
+- the water around the vents was colder than expected
+- giant tube worms had been thought to be extinct
+- the submarine had not been designed for such depths
+- the scientists were looking for a different kind of animal
+! "where they had expected to find almost nothing".
+
+[3] The detail about Russian vodka is included to show that ----.
+= the team had not been prepared to find living creatures
+- the expedition was carried out together with Russia
+- alcohol is the best way of preserving marine animals
+- geologists did not take biological research seriously
+- the expedition had run out of money by that time
+! Biyolog yok, donanım yok: hazırlıksız yakalanmışlar. Ayrıntı soruları genelde içinde bulunduğu paragrafın iddiasını destekler.
+
+[3] According to the passage, the animals living around the vents ultimately depend on ----.
+= bacteria that obtain energy from chemicals
+- sunlight that reaches them indirectly
+- food that sinks from the surface of the ocean
+- the heat of the water pouring from the seabed
+- smaller animals carried there by ocean currents
+! Zincirin en altı: hidrojen sülfür kullanan bakteriler. ultimately = eninde sonunda, temelde.
+
+[4] The author mentions Europa in order to ----.
+= suggest that life might exist in places without sunlight beyond Earth
+- argue that life on Earth originally came from another planet
+- compare the size of its oceans with that of the Pacific
+- criticise scientists for ignoring other parts of the solar system
+- show that hydrothermal vents have been observed on other moons
+! "it may also do so elsewhere, for instance...". May + for instance: olasılık; gözlenmiş bir şey yok.
+
+@passage rd Coffee, gossip and insurance
+When coffee houses first appeared in London in the 1650s, they offered something that taverns could not: a place where people could talk business without gradually losing the ability to think. For the price of a single cup, a customer could sit all day, read the newspapers and join in whatever conversation was taking place. They were nicknamed "penny universities", and different houses soon began to attract different groups. Scientists met at one, poets at another and stockbrokers at a third.
+Edward Lloyd's coffee house, near the docks, was popular with ship owners, captains and merchants. Lloyd understood that what his customers valued most was not his coffee but reliable information, and he began to publish news about the arrival and departure of ships. Wealthy individuals who were willing to share the risk of a voyage, in return for a fee, would gather there and sign their names under the details of the ship and its cargo; hence the term "underwriter". The informal arrangement eventually developed into Lloyd's of London, one of the most famous names in the insurance world.
+Not everyone was enthusiastic. In 1675, King Charles II, who suspected that the coffee houses were centres of political plotting, attempted to close them down. The public outcry was so great that the order was withdrawn within days.
+@end
+[2] According to the passage, one advantage of coffee houses over taverns was that ----.
+= customers remained clear-headed while discussing business
+- they were located closer to the docks and markets
+- they were open only to members of certain professions
+- the price of the drinks included a newspaper to take home
+- the government encouraged people to visit them
+! "talk business without gradually losing the ability to think": ayık kafayla iş konuşmak.
+
+[3] It can be inferred that coffee houses were called "penny universities" because they ----.
+= gave people access to information and discussion at little cost
+- were founded by professors who taught at universities
+- offered cheap accommodation to university students
+- required customers to pay before entering a lecture
+- were the only places where scientists could work
+! Bir fincan fiyatına gazete + sohbet = ucuz bilgi.
+
+[4] Edward Lloyd's success is attributed to the fact that he ----.
+= recognised what his customers really needed
+- served better coffee than his competitors
+- had previously worked as a ship's captain
+- invested his own money in long voyages
+- sold his business to a group of merchants
+! "Lloyd understood that what his customers valued most was not his coffee but reliable information". is attributed to: -e bağlanmaktadır.
+
+[3] The last paragraph shows that Charles II ----.
+= was forced to change his decision by public opposition
+- believed that coffee was harmful to people's health
+- wanted to open coffee houses that he could control
+- was eventually removed from power by plotters
+- had been a regular customer of Lloyd's coffee house
+! "The public outcry was so great that the order was withdrawn within days."
+
+@type dlg
+[3] Nora: I'm thinking of turning down the job offer in Berlin.
+Kerem: Really? I thought it was exactly what you'd been hoping for.
+Nora: ----
+Kerem: I see. In that case, maybe you could ask them whether part of the work can be done remotely.
+= The work itself is, but I'm not ready to leave my parents on their own right now.
+- It was, and that's why I've already found a flat near the office.
+- To be honest, I've never liked the way you give people advice.
+- Actually, I haven't applied for any jobs since last summer.
+- Yes, and the salary is much higher than I had expected.
+! Kerem'in "In that case ... remotely" önerisi, sorunun taşınma/uzaklık olduğunu gösterir.
+
+[3] Patient: Doctor, I've been taking the antibiotics for three days and I feel completely well again. Can I stop now?
+Doctor: ----
+Patient: But why should I go on taking medicine if I'm no longer ill?
+Doctor: Because the bacteria that are still alive are the toughest ones, and they could make you ill again.
+= I'm afraid not; you should finish the whole course.
+- Of course; there's no need to take more than necessary.
+- That depends on whether you have any allergies.
+- You should have come to see me much earlier.
+- In that case, we had better repeat the blood test.
+! "But why should I go on...?" itirazı, doktorun devam et dediğini gösterir.
+
+[4] Alice: This documentary claims that we use only ten per cent of our brains.
+Tom: I'm surprised they're still repeating that.
+Alice: ----
+Tom: Not at all. Brain scans show activity in virtually every region, even when we're asleep.
+= Why? Isn't it a scientific fact?
+- Do you know which channel it was on?
+- Perhaps they should have interviewed more people.
+- So you've already seen the documentary, haven't you?
+- I wonder what the remaining ninety per cent does.
+! Tom'un "Not at all" yanıtı evet/hayır sorusu gerektirir ve iddiayı reddeder.
+
+[3] Ayşe: How did your presentation go?
+Paul: Better than I expected, considering that the projector broke down five minutes after I started.
+Ayşe: ----
+Paul: I had no choice but to describe the graphs in words. Strangely enough, people seemed to listen more carefully.
+= Oh no! What did you do without your slides?
+- That's good news. How many people were in the audience?
+- I told you to arrive early and check the room.
+- Really? I thought your presentation was next week.
+- Did they ask you any difficult questions at the end?
+! Paul'ün cevabı "ne yaptın?" sorusuna: slayt olmadan grafikleri sözle anlatmış.
+
+[4] Journalist: Your team has spent ten years restoring this painting. Why did it take so long?
+Restorer: Because at every stage we had to be certain that nothing we did would be permanent.
+Journalist: ----
+Restorer: Precisely. Fifty years from now, there may be better methods, and our successors must be able to remove everything we've added.
+= So future experts should be able to undo your work if necessary?
+- Does that mean the original colours have been lost for good?
+- And how much did the whole project cost the museum?
+- Were you ever afraid of damaging the painting?
+- Then why didn't you wait until better methods were available?
+! Precisely + "remove everything we've added" = geri alınabilirlik (undo).
+
+@type rst
+[4] But for the efforts of a handful of volunteers, the historic theatre would have been demolished years ago.
+= The historic theatre is still standing thanks to the efforts of a small number of volunteers.
+- A handful of volunteers tried in vain to prevent the historic theatre from being demolished.
+- The historic theatre was demolished years ago because very few volunteers tried to save it.
+- If more volunteers had made an effort, the historic theatre would not have been demolished.
+- Although a few volunteers made great efforts, the historic theatre will soon be demolished.
+! But for + isim = If it had not been for (olmasaydı). would have been demolished → yıkılmadı. handful = small number.
+
+[3] Hardly had the new law come into force when businesses began to complain about it.
+= Businesses started complaining about the new law as soon as it took effect.
+- Businesses had hardly complained about the new law before it came into force.
+- The new law was hard to put into force because of complaints from businesses.
+- Businesses complained that the new law had not come into force early enough.
+- The new law would have come into force if businesses had not complained about it.
+! Hardly had S V3 ... when = No sooner ... than = as soon as. come into force = take effect.
+
+[4] The findings of the study are by no means conclusive, yet they cannot simply be ignored.
+= Although the study does not settle the question, its findings deserve to be taken into account.
+- The findings of the study are so conclusive that no one can afford to ignore them.
+- Since the findings of the study are not conclusive, it is reasonable to ignore them.
+- The study has been ignored even though its findings are more conclusive than others.
+- Unless the findings of the study are proved to be conclusive, they will be ignored.
+! by no means: hiçbir şekilde; conclusive: kesin, tartışmayı bitiren (= settle the question). cannot be ignored = deserve to be taken into account.
+
+[3] You needn't have bought a ticket in advance, for the museum is free on Sundays.
+= It was unnecessary for you to buy a ticket beforehand because no one pays to enter the museum on Sundays.
+- You should have bought a ticket in advance, as the museum is very crowded on Sundays.
+- You did not have to buy a ticket beforehand, so you visited the museum free of charge.
+- You must not buy a ticket in advance if you are planning to visit the museum on Sunday.
+- It would have been better to buy a ticket beforehand, although the museum is free on Sundays.
+! needn't have V3: gerek yoktu ama yaptın (bilet alınmış). didn't have to: gerek yoktu (yapılıp yapılmadığı belirsiz; bu seçenekte ücretsiz girilmiş olması ayrıca çelişir).
+
+@type pc
+[3] Most of us think of memory as a kind of recording that can be replayed whenever we wish. ---- Each time we remember an event, the brain rebuilds it from fragments, filling the gaps with assumptions and later experiences. This explains why two honest witnesses can give completely different accounts of the same accident.
+= Psychologists, however, compare it to a process of reconstruction.
+- Some people are able to remember events from their early childhood.
+- Therefore, recordings are often used as evidence in court cases.
+- As we get older, it becomes harder to remember people's names.
+- Memory can be improved through regular exercise and sleep.
+! "recording" → boşluk → "the brain rebuilds it": yaygın kanıyı düzelten ve reconstruction kavramını tanıtan cümle.
+
+[4] The word "robot" was introduced to the world in 1920 by the Czech writer Karel Čapek. It comes from robota, which means forced labour, and the robots in his play are artificial workers that eventually rebel against their creators. ---- A century later, debates about artificial intelligence still return to the same question: what happens when the things we make to serve us no longer obey?
+= Čapek was thus the first to give a name to an anxiety that has never entirely disappeared.
+- Čapek also wrote several novels and travel books that were translated into English.
+- The first industrial robots were installed in car factories in the early 1960s.
+- However, the play was not very successful when it was performed in Prague.
+- Today, robots carry out tasks that are too dangerous or too boring for humans.
+! Sonraki cümle "still return to the same question" → aynı kaygının sürekliliği. "anxiety that has never disappeared" iki yüzyılı bağlıyor.
+
+[3] Tourism is often presented as an easy source of income for developing regions. Hotels create jobs, visitors buy local products and governments collect taxes. ---- When large foreign companies own the hotels and import the food, most of the money leaves the country almost as quickly as it arrives.
+= Yet the benefits do not always reach the people who live there.
+- In addition, tourists learn about cultures different from their own.
+- For this reason, many governments build new airports and roads.
+- Local people are therefore generally happy to welcome visitors.
+- Tourism has become one of the largest industries in the world.
+! Olumlu etkiler → boşluk → para ülkeden çıkıyor (olumsuz). Yön değiştiren Yet cümlesi gerekir.
+
+[4] Scientists used to believe that the appendix was a useless leftover of evolution. Its removal, after all, does not seem to cause any obvious harm. More recent studies, however, suggest that it may act as a safe house for beneficial bacteria. ---- In other words, an organ that had long been dismissed as worthless may in fact help the body to recover.
+= After a serious intestinal infection, these can move out and repopulate the gut.
+- Appendicitis is most common in people between the ages of ten and thirty.
+- As a result, surgeons now remove the appendix more often than they used to.
+- Similar organs are also found in some other mammals, such as rabbits.
+- Antibiotics are sometimes used instead of surgery to treat appendicitis.
+! these → beneficial bacteria; "In other words ... help the body to recover" boşluktaki "infection sonrası yeniden çoğalma" bilgisini özetliyor.
+
+@type irr
+[3] (I) Chess has often been used as a testing ground for artificial intelligence. (II) In 1997, a computer called Deep Blue defeated the world champion, Garry Kasparov, in a six-game match. (III) The victory was widely seen as a symbol of the growing power of machines. (IV) The modern rules of chess took shape in southern Europe towards the end of the fifteenth century. (V) Yet Deep Blue relied on calculating millions of positions per second rather than on anything resembling human understanding.
+= IV
+! Konu bilgisayar–satranç ilişkisi; IV oyunun kurallarının tarihçesi. V'teki Yet, III'teki "victory"ye karşılık geliyor.
+
+[4] (I) The city of Venice was built on more than a hundred small islands in a shallow lagoon. (II) To create solid foundations, builders drove millions of wooden stakes deep into the mud. (III) Deprived of oxygen in the waterlogged mud, the wood decayed extremely slowly. (IV) Many of these stakes are still supporting the city's palaces and churches today. (V) The number of tourists visiting Venice each year is far greater than the number of its residents.
+= V
+! Paragraf Venedik'in temellerinin yapımı hakkında; V turizm.
+
+[3] (I) Laughter is generally thought of as a response to humour. (II) Comedy has been one of the most popular forms of theatre since ancient Greece. (III) However, when researchers recorded natural conversations, they found that most laughter followed perfectly ordinary remarks. (IV) People also laughed far more often in company than when they were alone. (V) This suggests that laughter is primarily a social signal, used to strengthen bonds between people.
+= II
+! III'teki However, I'deki yaygın kanıya karşı çıkıyor; II araya girince bu bağ kopuyor.
+
+[4] (I) Sand may seem to be an unlimited resource, but the world is running short of the kind it needs most. (II) Concrete requires rough, angular grains, which are found mainly in rivers and on the seabed. (III) Desert sand, shaped by the wind, is too smooth and round to hold together. (IV) Glass was already being produced in Mesopotamia thousands of years ago. (V) As a result, countries surrounded by desert have had to import sand for their skyscrapers.
+= IV
+! V'teki "As a result" III'e bağlı: çöl kumu kullanılamıyor → ithal ediyorlar. IV camın tarihine sapıyor.
+
+[4] (I) Many plants are able to warn one another of danger. (II) When insects attack a leaf, it releases chemical signals into the air. (III) Some species of plants can survive in the desert for months without any rain. (IV) Neighbouring plants detect these signals and begin to produce substances that make their own leaves taste unpleasant. (V) Certain plants even attract the natural enemies of the insects that are eating them.
+= III
+! IV'teki "these signals" II'deki "chemical signals"a gidiyor; III araya giren ve konuyu kuraklığa kaydıran cümle.

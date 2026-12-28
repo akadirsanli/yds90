@@ -1,0 +1,693 @@
+@set m4
+@type voc
+[4] Growing the same crop on the same land year after year tends to ---- the soil of the nutrients on which future harvests depend.
+= deplete
+- allocate
+- inhabit
+- conceive
+- exceed
+! deplete sth of sth: bir şeyi (besin, kaynak) bakımından tüketmek. "of the nutrients" bölümü deplete/deprive/rob türü bir fiil ister. allocate: tahsis etmek, inhabit: bir yerde yaşamak, exceed: aşmak.
+
+[4] The age of the cave paintings remains ----; some specialists believe them to be over 40,000 years old, while others insist that they are far younger.
+= contentious
+- unanimous
+- redundant
+- obsolete
+- exempt
+! İki grup farklı görüşteyse konu tartışmalıdır: contentious (= disputed, controversial). unanimous (oybirliğiyle) tam tersidir; redundant: gereksiz, obsolete: modası geçmiş, exempt: muaf.
+
+[4] There is a striking ---- between what consumers say about ethical food and what they actually put in their shopping baskets.
+= discrepancy
+- acquisition
+- precaution
+- compliance
+- hindrance
+! discrepancy between A and B: A ile B arasındaki tutarsızlık. "say" ile "actually" karşıtlığı ipucudur. compliance (uyma) with alır; precaution: önlem, hindrance: engel.
+
+[4] Wind and solar power are ---- intermittent: however well the equipment is designed, it cannot produce electricity without wind or daylight.
+= inherently
+- reluctantly
+- deliberately
+- mutually
+- allegedly
+! inherently: doğası gereği. "however well the equipment is designed" sorunun tasarımdan değil, kaynağın kendisinden geldiğini söylüyor. allegedly: iddiaya göre, mutually: karşılıklı olarak, reluctantly: gönülsüzce.
+
+[4] The standard theory of gravity cannot fully ---- the speed at which stars at the edges of galaxies move, unless some form of invisible matter is assumed.
+= account for
+- call off
+- take after
+- live up to
+- give in to
+! account for: açıklamak (= explain); ayrıca "oluşturmak, oranını kapsamak" anlamı da vardır. call off: iptal etmek, take after: aile büyüğüne benzemek, live up to: beklentiyi karşılamak, give in to: boyun eğmek.
+
+[4] Under the new plan, coal-fired power stations will be ---- over the next fifteen years rather than closed overnight.
+= phased out
+- put up with
+- run into
+- broken into
+- stood in for
+! phase out: aşamalı olarak kaldırmak. "rather than closed overnight" (bir gecede kapatmak yerine) kademeli bir kapanışı gösterir. put up with: katlanmak, break into: zorla girmek, stand in for: yerine geçici olarak bakmak.
+
+@type grm
+[3] By the time the New Horizons spacecraft ---- Pluto in 2015, it ---- through space for more than nine years.
+= reached / had been travelling
+- has reached / travelled
+- had reached / was travelling
+- reaches / will have travelled
+- was reaching / has been travelling
+! By the time + V2 → ana cümle past perfect; "for more than nine years" süreç vurguladığı için had been Ving. "in 2015" bitmiş zaman olduğundan has reached ve reaches elenir.
+# tense
+
+[4] The ceiling is thought ---- by an unknown artist in the early fifteenth century, although parts of it ---- several times since then.
+= to have been painted / have been restored
+- to be painted / were restored
+- to have painted / have restored
+- being painted / had been restored
+- to paint / are being restored
+! is thought + geçmişe ait eylem → to have been V3 (tavan boyanır → pasif). since then → present perfect pasif. to have painted aktif olduğu için tavana uymaz.
+# passive
+
+[4] If early farmers ---- to save seeds from the plants with the largest grains, wheat as we know it today ----.
+= had not chosen / would not exist
+- did not choose / had not existed
+- have not chosen / will not exist
+- would not choose / did not exist
+- do not choose / would not have existed
+! Karma koşul (mixed conditional): koşul geçmişte (had not V3), sonuç şimdi (today → would not V1). "today" sözcüğü ikinci boşlukta would have V3 yerine would V1 istiyor.
+# cond
+
+[4] At no time during his long career ---- that many of the works sold under his name ---- by his pupils.
+= did the painter admit / had been completed
+- the painter admitted / were completed
+- had the painter admitted / are being completed
+- the painter did admit / have been completed
+- does the painter admit / would complete
+! At no time başta → devrik yapı (did + özne + V1). Eserlerin tamamlanması itiraftan daha önce ve pasif → had been completed. "the painter did admit" vurgulu düz cümledir, devrik değildir.
+# inv
+
+[3] ---- of the two sites was suitable for the new observatory: one suffered from light pollution, while ---- was covered in cloud for most of the year.
+= Neither / the other
+- Both / another
+- None / others
+- Either / another
+- Each / other
+! İki şeyden hiçbiri: neither of the two + tekil fiil; ikiden geriye kalan tek: the other. none üç ve daha fazlası içindir, another "bir başkası" demektir, both çoğul fiil ister.
+# quant
+
+[5] The museum has acquired forty letters, most ---- were written during the years ---- the composer spent in exile.
+= of which / that
+- of which / when
+- of them / which
+- of those / during which
+- which / where
+! letters, most of which were ...: ilgi cümleciği. spend nesne ister (spend the years) → nesne konumunda that; when kullanılırsa spent nesnesiz kalır. "most of them were" ise virgülle bağlanamayan ayrı bir cümledir.
+# rel
+
+[4] ---- by the glow of street lamps, many newly hatched sea turtles crawl away from the ocean, ---- the little energy they have.
+= Confused / wasting
+- Confusing / wasted
+- Having confused / to waste
+- To be confused / waste
+- Being confused / wastes
+! Kaplumbağalar şaşırtılır (pasif) → Confused by; ikinci boşlukta ana cümlenin sonucu/eş zamanlı eylemi → wasting. wastes ve waste ikinci bir çekimli fiil olur, bağlaç ister.
+# part
+
+[4] Many schools have stopped ---- pupils to memorise long lists of dates, but few teachers would go so far as ---- the practice altogether.
+= requiring / to abandon
+- to require / abandoning
+- being required / abandon
+- require / to have abandoned
+- having required / being abandoned
+! stop Ving: bir şeyi yapmayı bırakmak (stop to V1: bir şey yapmak için durmak). go so far as to V1: ... yapacak kadar ileri gitmek; burada as'ten sonra to gelir.
+# ger
+
+[4] ---- sunlight itself is free, the equipment needed to turn it into electricity is not, ---- why many poorer countries have been slow to adopt it.
+= While / which is
+- Since / that is
+- Despite / which is
+- Unless / what is
+- As long as / this is
+! While + cümle: zıtlık (güneş bedava ↔ donanım değil). which is why: önceki cümlenin tamamına gönderme yapar ve virgülden sonra bağlayabilir; that is why ve this is why ise yeni cümle başlatır. Despite'tan sonra cümle gelmez.
+# conn
+
+[4] In certain tests of problem-solving, crows perform ---- well as great apes, which is remarkable given that their brains are ---- smaller.
+= every bit as / far
+- just so / very
+- as much / so
+- much more / even
+- the same / a lot
+! every bit as + zarf + as: tıpkı onun kadar. Comparative'i far/much/even/a lot güçlendirir, very ve so güçlendirmez. much more ile sondaki as uyuşmaz; the same well denmez.
+# comp
+
+@passage clz When every town had its own time
+Until the middle of the nineteenth century, noon was simply the moment when the sun stood highest in the sky, and it therefore came at a slightly different time in every town. In England, for example, clocks in Bristol ran about ten minutes {1} those in London. Nobody was greatly {2} by this as long as people travelled no faster than a horse could carry them. The railways, however, changed everything, for a timetable is of little use {3} all the stations along the line agree on what time it is. In 1840, the Great Western Railway introduced London time at its stations, and other companies soon followed. Some towns resented what they saw as an attack on their independence, and the clock on Bristol's Corn Exchange was given two minute hands, one {4} local time and the other London time. It was not until 1880 {5} a single standard time became legally binding throughout Great Britain.
+@end
+[3] 1
+= behind
+- beneath
+- towards
+- against
+- beyond
+! run ten minutes behind: on dakika geriden gelmek. Bristol batıda olduğundan güneş orada daha geç tepeye çıkar. ahead of tersi olurdu; beneath ve beyond saat farkı için kullanılmaz.
+# prep
+
+[4] 2
+= inconvenienced
+- reassured
+- convinced
+- rewarded
+- deceived
+! "The railways, however, changed everything" → demiryolundan önce saat farkı kimseye sorun çıkarmıyordu: inconvenience: zahmet vermek. reassure: içini rahatlatmak, deceive: aldatmak.
+
+[3] 3
+= unless
+- whereas
+- in case
+- now that
+- so that
+! is of little use unless ...: istasyonlar aynı saatte anlaşmadıkça tarife işe yaramaz (unless = if not). in case: -me ihtimaline karşı, now that: artık -dığına göre.
+# conn
+
+[3] 4
+= showing
+- shown
+- shows
+- to be shown
+- having been shown
+! two minute hands, one showing ... and the other ...: yelkovan saati gösterir → aktif Ving. shows ikinci bir çekimli fiil olur ve bağlaçsız kalır.
+# part
+
+[4] 5
+= that
+- when
+- which
+- since
+- than
+! It was not until ... that ...: "ancak ... -de" vurgu kalıbı. when çekici görünür ama bu kalıpta that kullanılır; cümle başındaki It was not until'i görünce that ara.
+# conn
+
+@passage clz A journey no butterfly completes
+Every autumn, millions of monarch butterflies leave Canada and the northern United States and travel thousands of kilometres to a few mountain forests in central Mexico. What makes the journey so {1} is that none of the travellers has ever made it before. They are the great-grandchildren, or even more distant descendants, {2} the butterflies that left the same forests the previous spring. Monarchs that hatch in summer live for only a few weeks, {3} the generation born at the end of the season can survive for up to eight months, long enough to fly south, spend the winter there and begin the return trip. With no experienced adults {4} them the way, the young insects must rely on an inherited sense of direction, based mainly on the position of the sun. Their antennae have been found to contain a kind of internal clock, {5} they would be unable to allow for the sun's movement across the sky.
+@end
+[3] 1
+= remarkable
+- predictable
+- convenient
+- negligible
+- reversible
+! Hiçbiri bu yolu daha önce yapmamış → yolculuk hayret verici. predictable: öngörülebilir (ters yönde), negligible: göz ardı edilebilir, convenient: elverişli.
+
+[3] 2
+= of
+- to
+- with
+- by
+- in
+! descendants of: -in torunları, soyundan gelenler. Araya giren "or even more distant descendants" ismin edatını gizliyor. related to olsaydı to gelirdi.
+# prep
+
+[3] 3
+= whereas
+- so that
+- in case
+- as though
+- now that
+! a few weeks ↔ up to eight months: iki kuşak karşılaştırılıyor → whereas. as though: sanki, now that: artık -dığına göre.
+# conn
+
+[4] 4
+= to show
+- shown
+- shows
+- being shown
+- be shown
+! with no + isim + to V1: "yolu gösterecek deneyimli yetişkinler olmadan". Yetişkinler gösterir → aktif; arkadaki them nesnesi pasif biçimleri zaten zorlaştırır.
+# noun
+
+[5] 5
+= without which
+- by which
+- of which
+- in which
+- as which
+! would be unable: varsayımsal olumsuz sonuç → "o (saat) olmasaydı": without which. İlgi zamirinin önündeki edatı yan cümlenin anlamı belirler.
+# rel
+
+@type sc
+[3] ----, we may be looking at stars that no longer exist.
+= Because light takes so long to travel through space
+- As if telescopes had been invented much earlier than they were
+- Until astronomers found a reliable way of measuring their mass
+- Unless their surface is considerably hotter than that of the Sun
+- So that the night sky can be observed without a telescope
+! Neden–sonuç: ışık çok uzun sürede ulaştığı için gördüğümüz, yıldızın geçmişteki hâlidir. Until ... found geçmiş zaman ister, may be ile uyuşmaz.
+
+[4] Whether animals experience emotions in the same way as human beings do ----.
+= remains one of the hardest questions in biology
+- although many dogs appear to miss their owners
+- which has been debated since the time of Darwin
+- because they cannot describe what they feel
+- so scientists observe their behaviour closely
+! Whether ile başlayan isim cümleciği koca bir öznedir; eksik olan yüklemdir. Bağlaçla veya which ile başlayan seçenekler cümleyi yüklemsiz bırakır.
+
+[5] Painted over by a later artist, ----.
+= the original portrait lay hidden for almost two centuries
+- restorers removed the upper layer with the greatest care
+- X-rays revealed an older figure beneath the surface
+- the museum decided not to display it to the public
+- experts disagreed about the identity of the sitter
+! Baştaki kısaltmanın öznesi ana cümlenin öznesidir: üzeri boyanan şey ancak portre olabilir. Restoratörlerin, X-ışınlarının, müzenin veya uzmanların üzeri boyanmaz.
+
+[3] Had the fruit growers been warned about the frost in time, ----.
+= they could have covered the young trees overnight
+- they will have to wait until the following spring
+- most of the harvest has been lost within hours
+- the price of apples is likely to rise sharply
+- they had protected their trees more effectively
+! Had + özne + V3 = If ... had V3 → ana cümle could/would have V3. "they had protected" seçeneğinde could/would eksik olduğu için koşulun sonucu olamaz.
+
+[4] Just as the printing press transformed the spread of knowledge in the fifteenth century, ----.
+= so the internet has altered the way we share information
+- most books until then had been copied slowly by hand
+- than any other invention that was made in that period
+- but few people in Europe were able to read at that time
+- that Gutenberg had originally been trained as a goldsmith
+! Just as ..., so ...: "nasıl ... ise, ... da öyle". İki gelişme birbirine benzetiliyor; so ile paralel yargı gelir. "had been copied by hand" matbaa öncesini anlatır, benzetme kurmaz.
+
+[4] There is little point in giving every pupil a tablet ----.
+= if their teachers are not trained to use it effectively
+- whereas they had previously shared a few computers
+- as if the devices had already improved their results
+- just as most families already own at least one computer
+- until the lessons became more enjoyable for everyone
+! There is little point in Ving ... if: "... olmadıkça/değilse pek anlamı yok". Anlamsızlığın koşulu aranıyor. until ... became geçmiş zaman olduğundan There is ile uyuşmaz.
+
+[4] Migrants are often described as a burden on the economy; ----.
+= however, many of them do jobs that local people avoid
+- likewise, their skills are in great demand in many fields
+- therefore, ageing societies depend on young workers
+- for example, they set up new businesses in large numbers
+- in other words, they pay more in taxes than they receive
+! "burden" (yük) ↔ yararlı işler: zıtlık → however. Öbür seçenekler de göçmenler lehine olumlu bilgi veriyor ama likewise, therefore, for example, in other words zıtlık kuramaz.
+
+[4] ----, nuclear power is one of the few large-scale sources of energy that produce very little carbon dioxide.
+= Controversial though it may be
+- Provided that a serious accident occurs
+- As if it were trusted by the whole public
+- No sooner had the first reactor been built
+- Lest it should be replaced by wind power
+! Sıfat + though/as + özne + fiil: "her ne kadar tartışmalı olsa da". Tartışmalı ↔ düşük karbon zıtlığı kurulur. No sooner than ister; lest: -mesin diye.
+
+[3] Socrates left no writings of his own, ----.
+= so what we know of him comes mainly from his pupils
+- in case Plato described his conversations in detail
+- or else his ideas have influenced philosophers for centuries
+- as if his trial were one of the most famous in history
+- for fear that his method had consisted of asking questions
+! Yazı bırakmadı → bilgimiz öğrencilerinden geliyor: sonuç (so). or else: yoksa, for fear that: korkusuyla, in case: ihtimaline karşı; hiçbiri mantıklı bir ilişki kurmaz.
+
+[5] It was only when ships began to carry citrus fruit ----.
+= that scurvy ceased to be a threat to sailors
+- did scurvy cease to kill sailors on long voyages
+- which had long been a luxury in northern Europe
+- because scurvy had killed thousands of sailors
+- and many of the sailors recovered within days
+! It was only when ... that ...: vurgu (cleft) kalıbı that ile tamamlanır. did'li devrik yapı ancak cümle doğrudan "Only when" ile başlasaydı doğru olurdu.
+
+@type tr
+[4] It is not the brightness of a star that determines how long it will live, but its mass, with the heaviest stars using up their fuel in only a few million years.
+= Bir yıldızın ne kadar yaşayacağını belirleyen, parlaklığı değil kütlesidir; en ağır yıldızlar yakıtlarını yalnızca birkaç milyon yılda tüketir.
+- Bir yıldızın ne kadar yaşayacağını kütlesinin yanı sıra parlaklığı da belirler; en ağır yıldızlar yakıtlarını yalnızca birkaç milyon yılda tüketir.
+- Bir yıldızın ne kadar parlak olacağını belirleyen, ömrü değil kütlesidir; en ağır yıldızlar yakıtlarını yalnızca birkaç milyon yılda tüketir.
+- Bir yıldızın ömrünü parlaklığı değil kütlesi belirlediği için, en ağır yıldızların yakıtı ancak birkaç milyon yıl sonra azalmaya başlar.
+- Bir yıldızın ne kadar yaşayacağını belirleyen, parlaklığı değil kütlesidir; en ağır yıldızların yakıtı ötekilerden birkaç milyon yıl geç tükenir.
+! It is not X that ..., but Y: "... belirleyen X değil Y'dir". use up: tüketmek; in a few million years: birkaç milyon yıl içinde. "yanı sıra" not X but Y'yi bozar; "ötekilerden geç" metinde yoktur.
+
+[4] Had it not been for the seeds and farming techniques brought by migrants, many of the crops now considered typical of the region might never have been grown there.
+= Göçmenlerin getirdiği tohumlar ve tarım teknikleri olmasaydı, bugün bölgeye özgü sayılan ürünlerin birçoğu orada hiç yetiştirilmemiş olabilirdi.
+- Göçmenler tohumlarını ve tarım tekniklerini getirmemiş olsalar da, bugün bölgeye özgü sayılan ürünlerin birçoğu orada yetiştirilebilirdi.
+- Göçmenlerin getirdiği tohumlar ve tarım teknikleri sayesinde, bölgeye özgü ürünlerin birçoğu bugün başka yerlerde de yetiştirilmektedir.
+- Göçmenler tohumlarını ve tarım tekniklerini getirmeseydi, bugün bölgede yetiştirilen ürünlerin hiçbiri oraya özgü sayılmayacaktı.
+- Göçmenlerin tohum ve tarım teknikleri getirmesinden önce, bugün bölgeye özgü sayılan ürünlerin çok azı orada yetiştirilmekteydi.
+! Had it not been for = If it had not been for: olmasaydı. might never have been V3: hiç -ilmemiş olabilirdi (olasılık). "hiçbiri ... sayılmayacaktı" many of ve might'ı karşılamıyor.
+
+[3] Philosophers have long argued over whether a person who acts under threat can be held responsible for what he or she has done.
+= Filozoflar, tehdit altında hareket eden bir kişinin yaptıklarından sorumlu tutulup tutulamayacağını uzun süredir tartışmaktadır.
+- Filozoflar uzun süredir, tehdit altında hareket eden bir kişinin yaptıklarından sorumlu tutulamayacağını savunmaktadır.
+- Filozofların uzun tartışmalarına göre, bir kişi ancak tehdit altında değilse yaptıklarından sorumlu tutulabilir.
+- Filozoflar, yaptıklarından sorumlu tutulan bir kişinin tehdit altında olup olmadığını uzun süre tartışmıştır.
+- Bir kişiyi tehdit edenlerin onun yaptıklarından sorumlu tutulup tutulamayacağı filozoflarca uzun süredir tartışılmaktadır.
+! argue over whether: -ip -mediğini tartışmak; argue that ise savunmaktır (tuzak). can be held responsible: sorumlu tutulabilir. have long argued → uzun süredir tartışmaktadır.
+
+[4] Okul öncesi eğitime yapılan yatırımın getirisi ancak çocuklar yetişkinliğe ulaştığında ortaya çıktığından, politikacılar bu alanı sıklıkla ihmal etmektedir.
+= As the return on investment in pre-school education becomes apparent only when children reach adulthood, politicians often neglect this area.
+- Although the return on investment in pre-school education becomes apparent when children reach adulthood, politicians often neglect this area.
+- Politicians often neglect investment in pre-school education because they believe that it brings no return until children reach adulthood.
+- As politicians often neglect pre-school education, the return on investment in this area becomes apparent only when children reach adulthood.
+- Since investment in pre-school education is often neglected by politicians, its benefits disappear by the time children reach adulthood.
+! -dığından → as/since; ancak ... -dığında → only when. İhmal sonuçtur; neden–sonucu ters çeviren As politicians often neglect ifadesi yanlıştır. "they believe" Türkçe cümlede yoktur.
+
+[4] Arıların besin kaynağının yerini birbirlerine bir tür dansla bildirdiği ilk kez öne sürüldüğünde, birçok bilim insanı bu düşünceye kuşkuyla yaklaşmıştı.
+= When it was first suggested that bees inform one another of the location of a food source by a kind of dance, many scientists were sceptical of the idea.
+- Many scientists were sceptical when they first observed that bees perform a kind of dance after finding the location of a food source.
+- When bees were first seen informing one another of the location of a food source, many scientists doubted that it was a kind of dance.
+- It was first suggested by many sceptical scientists that bees inform one another of the location of a food source by a kind of dance.
+- Although many scientists were sceptical of the idea at first, it is now known that bees inform one another of food sources by a kind of dance.
+! öne sürüldüğünde → when it was suggested that; inform sb of sth: bildirmek; kuşkuyla yaklaşmak → be sceptical of. "it is now known" Türkçe cümlede olmayan bir bilgi ekliyor.
+
+[4] Yeni teknolojiler bazı meslekleri ortadan kaldırırken, bundan on yıl önce hayal bile edilemeyen başka mesleklerin doğmasına yol açmaktadır.
+= While new technologies are eliminating some occupations, they are giving rise to others that could not even have been imagined ten years ago.
+- New technologies are eliminating not only traditional occupations but also others that could not even have been imagined ten years ago.
+- Ten years ago, nobody could have imagined that new technologies would eliminate so many occupations while giving rise to others.
+- While new technologies gave rise to many occupations ten years ago, they are now eliminating others faster than could be imagined.
+- Some of the occupations that are being eliminated by new technologies could not even have been imagined ten years ago.
+! ortadan kaldırmak → eliminate; -e yol açmak → give rise to. "hayal bile edilemeyen" yeni doğan meslekleri niteler; öbür seçeneklerde bu niteleme yok olanlara veya sürecin kendisine kaymış.
+
+@passage rd A signal from little green men
+In 1967, Jocelyn Bell, a research student at Cambridge, was working with a radio telescope that looked less like a scientific instrument than a field full of wooden posts and wires. It had been built to study quasars, distant objects that had only recently been identified, and her daily task was to examine metre after metre of paper chart by eye. Among the expected traces, she noticed "a bit of scruff" that fitted none of the usual categories. Rather than dismissing it as interference, she went back through the old charts and found that it returned whenever the telescope pointed at the same part of the sky.
+The signal turned out to consist of pulses arriving every 1.3 seconds with astonishing regularity. Nothing in nature was known to behave in this way, and the team, only half joking, labelled the source LGM-1, short for "little green men". The idea was abandoned when Bell discovered a second source in a quite different region, since it was hardly likely that two civilisations would be calling the Earth at the same time and in the same manner. The objects were in fact rapidly spinning neutron stars, now known as pulsars.
+In 1974, the discovery was recognised with a Nobel Prize, but it was Bell's supervisor, Antony Hewish, who was honoured. Several astronomers protested on her behalf. Bell herself has always declined to complain, remarking that she has done very well out of not being given one.
+@end
+[3] It can be understood from the passage that Bell's discovery was made possible by ----.
+= her refusal to ignore a detail that did not fit
+- her decision to give up her work on quasars
+- a telescope that had been built to find pulsars
+- a computer that examined the charts for her
+- the interest of her team in life on other planets
+! "Rather than dismissing it as interference, she went back through the old charts". Teleskop kuasarlar için yapılmıştı; kâğıtlara "by eye" bakıyordu.
+
+[4] The second source was significant because it ----.
+= made an artificial origin seem extremely improbable
+- proved that the first signal had been interference
+- sent out pulses that were less regular than the first
+- turned out to be much closer to the Earth
+- provided the first evidence that quasars exist
+! "hardly likely that two civilisations would be calling the Earth at the same time": uzaylı fikri böylece elendi. artificial origin = bir uygarlığın gönderdiği sinyal.
+
+[4] The phrase "only half joking" implies that the members of the team ----.
+= could not entirely rule out an extraordinary explanation
+- were certain that the signals came from intelligent beings
+- were making fun of Bell for misinterpreting the charts
+- chose the name to attract the attention of the press
+- had known from the beginning what the source was
+! half joking: yarı şaka yarı ciddi; doğada böyle bir şey bilinmediğinden olasılığı tamamen dışlayamıyorlar. were certain aşırıdır, rule out: elemek.
+
+[3] What does the passage say about Bell's reaction to the Nobel Prize of 1974?
+= She does not appear to feel any bitterness about it.
+- She claims that Hewish took no part in the discovery.
+- She supported the astronomers who protested in public.
+- She regrets having shared her results with her supervisor.
+- She thinks that it harmed her career as an astronomer.
+! "has always declined to complain ... has done very well out of not being given one": kırgınlık yok, hatta ödülsüzlüğün işine yaradığını söylüyor.
+
+@passage rd The ship that was replaced
+According to a story recorded by Plutarch, the Athenians preserved the ship in which the hero Theseus had returned from Crete. As its planks rotted, they were removed one by one and replaced with new timber until, in the end, nothing of the original remained. Was it still the ship of Theseus? In the seventeenth century, Thomas Hobbes made the puzzle harder still. Suppose, he said, that someone had kept the old planks and put them together again in the same order. There would then be two ships, and they plainly could not both be the original.
+The question is less idle than it may appear. Most of the matter in our bodies is replaced in the course of a lifetime, yet no court would listen to a thief who argued that he could not be punished because the body that had committed the crime no longer existed. What counts here seems to be continuity: each stage grows out of the one before it, and memory and character link them all.
+Custom may also play a part. The great shrine at Ise in Japan is rebuilt in fresh wood every twenty years, a tradition that goes back more than a millennium. Visitors from Europe are sometimes disappointed to learn that the building in front of them is so young. For many Japanese, however, it is ancient, since what has been handed down is not the timber but the form, together with the skills needed to reproduce it.
+@end
+[3] Hobbes made the puzzle more difficult by ----.
+= adding a second ship with an equal claim
+- questioning whether Theseus had ever sailed to Crete
+- suggesting that the new timber was stronger than the old
+- proving that Plutarch had misunderstood the story
+- arguing that a ship is nothing more than its form
+! Eski tahtalardan ikinci bir gemi yapılırsa iki aday olur: "they plainly could not both be the original". Biçim (form) fikri Hobbes'un değil, Ise örneğinin parçasıdır.
+
+[4] The author mentions the thief in order to ----.
+= show that a person is more than physical matter
+- argue that punishment rarely changes a criminal's character
+- explain how quickly the human body is able to renew itself
+- suggest that courts should pay more attention to philosophy
+- prove that human memory cannot be trusted as evidence
+! Bedenin maddesi değişse de hırsız aynı kişi sayılır; önemli olan süreklilik, bellek ve karakter. Örneğin amacı bir önceki iddiayı desteklemektir, bedenin yenilenme hızı değil.
+
+[4] It can be inferred that the European visitors mentioned in the last paragraph ----.
+= judge the age of a building by its materials
+- expect Japanese shrines to be much larger
+- are not allowed to see the shrine being rebuilt
+- believe that the old skills have been forgotten
+- know more about the shrine than most Japanese
+! Bina "so young" diye hayal kırıklığı yaşıyorlar, çünkü yaşı keresteye göre hesaplıyorlar; Japonlar ise biçim ve beceriye bakıyor.
+
+[5] Which of the following best expresses the main idea of the passage?
+= Staying the same does not necessarily depend on physical substance.
+- Philosophical puzzles have little to do with everyday life.
+- Ancient buildings should be protected instead of being rebuilt.
+- The problem of identity was finally solved by Thomas Hobbes.
+- Objects lose their identity as soon as one part is replaced.
+! Gemi, insan ve tapınak örneklerinin ortak noktası: kimlik yalnızca maddeye bağlı değil (süreklilik, gelenek). "less idle than it may appear" günlük yaşamla ilgisiz diyen ifadeyi eler.
+
+@passage rd When saving means using more
+When engines become more efficient, it seems obvious that less fuel will be burned. In 1865, the English economist William Stanley Jevons argued that precisely the opposite was true. James Watt's steam engine had needed far less coal than earlier models to do the same work, yet Britain's consumption of coal had soared after its introduction. As steam power had become cheaper, it had spread to industries that could never have afforded it before. Jevons, who feared that the nation's coal would one day become too costly to extract, warned that better engines would hasten that day rather than delay it.
+The effect is still familiar. Drivers who buy a car that uses less petrol tend to drive somewhat further, and a family whose heating bills fall after their house has been insulated may decide to keep the rooms warmer. Economists call this the "rebound effect", and few of them dispute that it exists.
+What they do dispute is its size. In most everyday cases, only part of the saving seems to be lost: nobody does the washing twice as often simply because the machine needs half as much electricity. For the whole of the saving to be cancelled out, conditions like those of Jevons's own day appear to be necessary, when a technology is young and the demand for it almost unlimited. Efficiency, then, is far from useless; but without taxes or limits on consumption, it may deliver a good deal less than its supporters promise.
+@end
+[3] According to Jevons, the consumption of coal in Britain rose because ----.
+= more efficient engines had made steam power widely affordable
+- Watt's engine used more coal than the models it replaced
+- the discovery of new mines had made coal easier to extract
+- factory owners had no reason to repair their old engines
+- people feared that coal would soon become more expensive
+! "As steam power had become cheaper, it had spread to industries that could never have afforded it before." Watt'ın makinesi aynı iş için daha AZ kömür kullanıyordu.
+
+[3] The example of the insulated house illustrates how ----.
+= part of a saving may be spent on greater comfort
+- insulation often fails to reduce the heating bills of a family
+- families are forced to save energy when prices go up
+- the cost of insulating a house may be higher than expected
+- older houses need far more energy than modern ones
+! Fatura düşüyor, aile odaları daha sıcak tutuyor: tasarrufun bir kısmı konfora gidiyor. Metin faturaların düştüğünü açıkça söyler, "fails to reduce" yanlıştır.
+
+[4] The author refers to washing machines in order to ----.
+= suggest that the demand for some services is naturally limited
+- criticise the producers of machines that waste electricity
+- prove that the rebound effect is an invention of economists
+- show that household habits have changed since Jevons's time
+- argue that small machines matter less than cars or factories
+! "nobody does the washing twice as often": makine verimli diye çamaşır iki katına çıkmaz; talep sınırlı, bu yüzden tasarrufun hepsi kaybolmaz. Karşıtı son bölümdeki "demand ... almost unlimited".
+
+[4] With which of the following would the author most probably agree?
+= Improving efficiency works best when it is combined with other measures.
+- Governments should stop spending money on efficient technologies.
+- The fears of Jevons were groundless even in the nineteenth century.
+- Every new technology is bound to increase the use of energy.
+- Economists have reached agreement on the size of the rebound effect.
+! "far from useless; but without taxes or limits on consumption, it may deliver ... less": verimlilik + vergi/sınır. Etkinin büyüklüğü ise tartışmalıdır ("What they do dispute is its size").
+
+@passage rd The forger who had to prove his guilt
+In May 1945, shortly after the liberation of the Netherlands, the painter and art dealer Han van Meegeren was arrested. A painting bearing the signature of Vermeer, the great Dutch master, had been found in the collection of the Nazi leader Hermann Göring, and the sale had been traced back to him. He was accused of collaborating with the enemy, for which the penalty could be severe. After several weeks in prison, van Meegeren made an astonishing claim: he had not sold a national treasure at all, for he had painted it himself.
+At first, he was not believed. Several of his "Vermeers" had been praised by leading critics, and one was hanging in a museum in Rotterdam as a masterpiece. To prove his guilt, or rather his innocence, he agreed to paint another in front of witnesses. Tests later confirmed his story: to make his paint as hard as if it were centuries old, he had mixed it with a modern synthetic resin and baked the canvas. In 1947, he was sentenced to a year in prison for forgery, but died before serving it. By then, many people saw him as the man who had tricked Göring.
+Today the paintings look heavy and lifeless, and it is hard to see how anyone was taken in. Part of the answer is that some experts had long suspected that Vermeer had produced religious works that were still waiting to be found. Van Meegeren simply gave them what they were hoping for.
+@end
+[3] When van Meegeren was arrested, the authorities assumed that ----.
+= the painting he had sold to the enemy was genuine
+- he had stolen the painting from a Dutch museum
+- Göring had known that the painting was a forgery
+- he had been paid by critics to praise the painting
+- the painting had been produced by one of his pupils
+! Suçlama düşmanla iş birliğiydi: ulusal bir hazineyi, yani gerçek bir Vermeer'i sattığı düşünülüyordu. "not sold a national treasure at all" itirazı bunu gösterir.
+
+[5] The author writes "his guilt, or rather his innocence" because van Meegeren ----.
+= could be cleared of one crime only by proving another
+- was in fact guilty of neither forgery nor collaboration
+- had forgotten which of the paintings were his own work
+- wanted the witnesses to confess that they had lied
+- was found innocent by the court that tried him in 1947
+! Sahtecilik suçunu kanıtlarsa iş birliği suçundan kurtuluyor: ironi burada. 1947'de sahtecilikten ceza aldığı için innocent diyen seçenekler metinle çelişir.
+
+[3] What did the tests on the paintings reveal?
+= The paint contained a distinctly modern substance.
+- The canvas had been damaged when it was moved to Germany.
+- The paint had taken several centuries to become so hard.
+- Some parts of the paintings had been completed by Vermeer.
+- The signature had been added long after the painting was finished.
+! "a modern synthetic resin": Vermeer'in çağında bulunmayan sentetik reçine. Boya yüzyıllar içinde değil, reçine ve fırınlama sayesinde sertleşmişti ("as if").
+
+[4] According to the last paragraph, some experts were deceived because ----.
+= the forgeries confirmed something they already believed
+- the forgeries were superior to Vermeer's real paintings
+- they had never had the chance to examine a real Vermeer
+- they were afraid of disagreeing with well-known critics
+- religious paintings were especially popular at that time
+! "had long suspected ... gave them what they were hoping for": beklentiyi doğrulayan şeye kolay inanılır. be taken in: kandırılmak. Tablolar "heavy and lifeless" diye niteleniyor, üstün değil.
+
+@passage rd Bread from the air
+At the end of the nineteenth century, some scientists warned that the world would soon be unable to feed itself. Crops need nitrogen, and although this gas makes up almost four-fifths of the air, plants cannot use it in that form. European farmers had therefore come to depend on fertilisers shipped from South America: first guano, the droppings of seabirds, and later nitrate dug from the deserts of Chile. Neither would last for ever.
+The solution came from the German chemist Fritz Haber, who in 1909 succeeded in combining nitrogen from the air with hydrogen to make ammonia, from which fertiliser can be produced. Carl Bosch, an engineer at the chemical company BASF, then turned a delicate laboratory experiment into an industrial process operating under enormous pressure. It is often estimated that, without it, almost half of the people alive today could not be fed.
+Yet few inventions have left so mixed a legacy. Ammonia could also be used to make explosives, and it allowed Germany, cut off from Chile by the British navy, to go on fighting the First World War far longer than would otherwise have been possible. Nor has success in the fields come free. The process consumes vast amounts of natural gas, and much of the fertiliser is never absorbed by crops. It is washed into rivers and seas, where it feeds algae whose decay uses up the oxygen that fish need. What once saved the harvest has become a problem in its own right.
+@end
+[3] What was the main problem with the fertilisers brought from South America?
+= Their supply was bound to run out sooner or later.
+- They were harmful to the animals that lived on farms.
+- They were less effective than those produced in Europe.
+- They contained nitrogen in a form that plants cannot use.
+- They could be transported only at certain times of the year.
+! "Neither would last for ever": tükenecek kaynaklar. be bound to: kaçınılmaz olarak -ecek. Bitkilerin kullanamadığı, havadaki gaz hâlindeki azottur; gübredeki değil (tuzak).
+
+[3] Carl Bosch contributed to the process by ----.
+= making it work on an industrial scale
+- discovering how to make ammonia from air
+- finding a way to operate it at low pressure
+- reducing the amount of natural gas it needed
+- persuading farmers to buy the new fertiliser
+! "turned a delicate laboratory experiment into an industrial process". Amonyağı ilk elde eden Haber'dir; basınç ise düşük değil "enormous".
+
+[4] It can be inferred from the passage that during the First World War, Germany ----.
+= would have run short of explosives but for the new process
+- preferred to use its ammonia for food rather than for weapons
+- was able to import nitrate from Chile until the war ended
+- used the process to stop the British navy from attacking
+- kept the process secret from scientists in other countries
+! Şili'den nitrat gelmiyordu; amonyak patlayıcıya dönüştürülebildiği için savaş uzadı. but for: olmasaydı. "than would otherwise have been possible" aynı varsayımı söylüyor.
+
+[4] The author's main purpose in the passage is to ----.
+= weigh the benefits of an invention against its harmful effects
+- persuade farmers to return to natural sources of fertiliser
+- explain why Haber and Bosch did not work well together
+- hold scientists responsible for the outbreak of wars
+- describe how ammonia is produced in modern factories
+! "so mixed a legacy": bir yanda milyarların beslenmesi, öte yanda savaş ve kirlilik. Amaç sorusunda bütün paragrafları kapsayan ifadeyi seç; üretim ayrıntısı yalnızca bir paragrafın konusu.
+
+@type dlg
+[4] Father: My daughter gets the best marks in her class, and yet you say you're worried about her.
+Teacher: Yes, because she refuses to try anything that she might not do perfectly.
+Father: ----
+Teacher: On the contrary, it matters a great deal. Children who are afraid of failing avoid the very tasks from which they would learn the most.
+= But surely that's not important if her results are good?
+- So you think she should be moved to a more advanced class?
+- How do you suggest we encourage her to take risks at home?
+- I had no idea she was so unpopular with the other children.
+- Has she always been better at mathematics than at languages?
+! "On the contrary, it matters a great deal" → baba "önemli değil" demiş olmalı. On the contrary her zaman bir önceki iddiayı tersine çevirir.
+
+[4] Leyla: From now on, I'm only going to buy food that is grown locally.
+Ben: Because you think it's better for the climate?
+Leyla: Exactly. The shorter the journey, the lower the emissions.
+Ben: ----
+Leyla: Really? So a tomato shipped from Spain could actually be greener than one grown here in winter?
+= Not necessarily. Heating a greenhouse may cause more pollution than a lorry does.
+- That's true. Lorries should have been banned from the city centre years ago.
+- In that case, you'd better compare the prices at the local market first.
+- I couldn't agree more. Besides, food that is grown locally tastes much better.
+- I doubt it. Most people have no time to grow their own vegetables.
+! Leyla'nın şaşkın çıkarımı (ithal domates daha çevreci olabilir) Ben'in seranın ısıtılmasından söz ettiğini gösterir. Not necessarily: illa ki öyle değil.
+
+[3] Guide: The light you are seeing from this galaxy left it two and a half million years ago.
+Visitor: ----
+Guide: That's right. Even if one of its stars had exploded a million years ago, we would have no way of knowing it yet.
+= So we're looking at it as it was then, not as it is now?
+- Does that mean it's moving away from us at high speed?
+- And how do astronomers measure such enormous distances?
+- Then it must be the closest galaxy to our own, mustn't it?
+- Is it possible to see it on a clear night without a telescope?
+! Rehberin "bir milyon yıl önce patlamış olsa bile henüz bilemezdik" sözü, geçmişteki hâlini gördüğümüz çıkarımını onaylıyor. Yakınlık veya hız bununla ilgili değil.
+
+[4] Sofia: My grandmother left her village at the age of nineteen and never went back.
+Deniz: Didn't she ever miss it?
+Sofia: ----
+Deniz: Then why did she turn down every chance to visit?
+Sofia: She used to say that the place she remembered no longer existed, and she'd rather not see what had replaced it.
+= All the time. She talked about it until the day she died.
+- Not really. She was far too busy building a new life.
+- I can't say. She hardly ever mentioned her childhood.
+- She must have. That's why she moved back in the end.
+- A little, perhaps, but she had never been happy there.
+! Deniz'in "Then why did she turn down ...?" sorusu bir çelişki görüyor: özlüyordu ama gitmedi. "moved back" ilk cümledeki "never went back" ile çelişir.
+
+[3] Interviewer: You design mobile games for a living, and yet you don't let your own children play them.
+Designer: I know how that must sound.
+Interviewer: ----
+Designer: I suppose it is, in a way. But a pastry chef doesn't serve cake to his children at every meal, either.
+= Well, isn't it a little hypocritical?
+- Well, how old are your children now?
+- Then why did you choose this career?
+- So what do they do in their free time?
+- Do they ever complain about the rule?
+! "I suppose it is, in a way" → soru is/isn't it ile kurulmuş bir yargı içermeli: ikiyüzlülük (hypocritical). Wh- soruları ve do'lu soru bu yanıtı almaz.
+
+@type rst
+[4] Little did the villagers suspect that the stone they had been using as a doorstep was part of a Roman altar.
+= The villagers had no idea that their doorstep had once belonged to a Roman altar.
+- Only a few of the villagers knew that their doorstep was part of a Roman altar.
+- The villagers suspected that their doorstep was Roman, but they could not prove it.
+- The villagers cared little about the fact that their doorstep was part of a Roman altar.
+- The villagers were suspected of having used part of a Roman altar as a doorstep.
+! Little did they suspect: akıllarının ucundan geçmiyordu, hiç bilmiyorlardı (devrik + tam olumsuz). Little burada "birkaç köylü" veya "az önemsediler" anlamına gelmez.
+
+[5] If anything, the introduction of tablets has made it harder for pupils to concentrate in class.
+= Rather than helping pupils to concentrate in class, tablets seem to have had the opposite effect.
+- If tablets are introduced, pupils will probably find it harder to concentrate in class.
+- The introduction of tablets has made hardly any difference to how well pupils concentrate in class.
+- Tablets have mainly been introduced for pupils who find it hard to concentrate in class.
+- Nothing has made it harder for pupils to concentrate in class than the introduction of tablets.
+! If anything: "olsa olsa, tam tersine"; beklenenin aksini söyler, koşul değildir. En üstünlük bildiren Nothing ... harder ... than cümlesi asıl cümlede olmayan bir karşılaştırma ekliyor.
+
+[4] The artist is said to have destroyed more works than he ever exhibited.
+= Reportedly, the works the artist showed in public were fewer than those he destroyed.
+- The artist said that he had destroyed most of the works he had ever exhibited.
+- It is said that the artist destroyed his works because no one wanted to exhibit them.
+- The artist is known to have exhibited some works before he finally destroyed them.
+- People say that the artist should have destroyed more of the works he exhibited.
+! is said to have V3 = reportedly, it is said that he V2 (sanatçının kendi sözü değil!). destroyed more than exhibited = exhibited fewer than destroyed.
+
+[5] Migration has as much to do with hope as it does with hardship.
+= Hope plays no less important a role in migration than hardship does.
+- Migration is caused by hardship rather than by hope for a better life.
+- Hope plays a far more important role in migration than hardship does.
+- Migration gives hope to people who have suffered a great deal of hardship.
+- People migrate only when their hope is stronger than their hardship.
+! as much to do with X as with Y: eşit derecede ilgili → no less important a role than. rather than ve far more eşitliği bozar.
+
+@type pc
+[4] Imagine a runaway tram that will kill five people unless you divert it onto another track, where it will kill only one. Most of us say that we would pull the lever. ---- The number of lives lost and saved would be exactly the same as before, and yet almost everyone now refuses. Philosophers have been arguing about the reasons for decades.
+= Suppose, however, that the only way to stop the tram is to push a stranger in front of it.
+- This shows that human beings always act in order to save as many lives as possible.
+- The problem was first described in the 1960s by the British philosopher Philippa Foot.
+- A few people, however, hesitate for a long time before they finally make up their minds.
+- Trams of this kind were once the most common form of public transport in large cities.
+! "the same as before, and yet almost everyone now refuses" → boşlukta yeni ve farklı bir senaryo kurulmuş olmalı (Suppose, however). always act ... diyen cümle, sonraki refuses ile çelişir.
+
+[4] In the nineteenth century, French growers took the vanilla orchid from its native Mexico to the islands of the Indian Ocean. The plants grew well and even flowered, but they produced no pods. ---- The problem was finally solved in 1841 by Edmond Albius, an enslaved twelve-year-old boy on the island of Réunion, who found a way of doing the insects' work by hand. His method is still used today.
+= The insects that pollinate it in Mexico were absent there.
+- The pods have to be dried slowly for months before they can be sold.
+- By then, vanilla had long been used in Europe to flavour chocolate.
+- The climate of the islands was, in fact, similar to that of Mexico.
+- For this reason, vanilla became the main export of the islands.
+! "doing the insects' work by hand" → boşlukta tozlaşmayı yapan böceklerin yokluğu anlatılmalı; the insects' bu cümleye gönderme yapıyor. there = Hint Okyanusu adaları.
+
+[3] The common cuckoo never builds a nest of its own; it lays its eggs in the nests of other birds. ---- The hosts, however, are not entirely helpless. Some species have learned to recognise the stranger's egg and throw it out. The cuckoo, in turn, has responded by producing eggs that look more and more like those of its victims.
+= Once hatched, the chick pushes its rivals out of the nest, one after another.
+- Most cuckoos that breed in Europe spend the winter in Africa, south of the Sahara.
+- Its familiar call has long been regarded as a sign of spring in many countries.
+- Consequently, it devotes a great deal of time and energy to raising its young.
+- It feeds mainly on insects, including hairy caterpillars that other birds avoid.
+! "The hosts, however, are not entirely helpless" → öncesinde ev sahiplerinin zarar gördüğü, çaresiz göründüğü söylenmeli. Guguk kuşu yavrusunu kendisi büyütmediği için Consequently cümlesi ters düşer.
+
+[4] ---- Under ultraviolet light, many of the surviving works reveal traces of red, blue and yellow paint. Over the centuries, these colours faded or were cleaned away, and the artists of the Renaissance, who knew only the bare stone, took it for the ideal of the ancients. By imitating it, they turned an accident of time into a standard of beauty.
+= The idea that the statues of ancient Greece were pure white is largely a misunderstanding.
+- Greek sculptors valued bronze more highly than marble because it allowed them greater freedom.
+- The artists of the Renaissance were often trained not only as painters but also as sculptors.
+- Determining the exact age of an ancient marble statue is a surprisingly difficult task even today.
+- The great museums of Europe possess thousands of statues that were discovered in ancient Greek cities.
+! Paragraf boya izlerinden ve çıplak taşın yanlış anlaşılmasından söz ediyor → giriş cümlesi "beyaz heykel" yanılgısını tanıtmalı. "accident of time" ile misunderstanding aynı fikrin iki ucu.
+
+@type irr
+[3] (I) From a distance, Saturn's rings look solid, but they are made up of countless pieces of ice and rock. (II) These range in size from tiny grains to blocks as large as a house. (III) The planet takes more than twenty-nine years to complete a single orbit around the Sun. (IV) Some astronomers believe that the fragments are the remains of a moon that was torn apart by gravity. (V) Whatever their origin, they are gradually falling onto the planet, so the rings will not last for ever.
+= III
+! Konu halkaların yapısı, kökeni ve geleceği; III gezegenin yörünge süresine geçiyor. IV'teki "the fragments" II'deki buz ve kaya parçalarına, V'teki "their origin" IV'e bağlı.
+
+[4] (I) For centuries, no one was able to explain how eels reproduced, since none had ever been found carrying eggs. (II) Aristotle even concluded that they were born from mud. (III) In the early twentieth century, the Danish scientist Johannes Schmidt spent years searching the Atlantic for ever smaller larvae. (IV) His results pointed to the Sargasso Sea, thousands of kilometres from the rivers of Europe, as their place of birth. (V) Thanks to its ability to breathe through its skin, an eel can survive out of water for several hours.
+= V
+! Paragraf yılan balığının nasıl ve nerede ürediği bilmecesini anlatıyor; V'teki deri solunumu bambaşka bir özellik. "Aynı hayvan" olması tuzaktır: konu değil, odak aynı olmalı.
+
+[4] (I) When pocket calculators first entered classrooms in the 1970s, many teachers were alarmed. (II) They feared that pupils would soon be unable to do even the simplest sums in their heads. (III) Later research suggested that such fears were largely exaggerated, provided that the basic skills were taught first. (IV) The first mechanical calculating machines had been built in Europe as early as the seventeenth century. (V) Similar anxieties are now being expressed about artificial intelligence, and the same lesson may well apply.
+= IV
+! Konu hesap makinesinin sınıfta yarattığı kaygı; IV aletin tarihine sapıyor. V'teki "Similar anxieties" ve "the same lesson" III'e bağlanıyor, IV bu bağı koparıyor.
+
+[3] (I) Iceland obtains nearly all of its electricity from renewable sources. (II) The dramatic scenery of the island attracts large numbers of foreign visitors every summer. (III) Most of the power comes from rivers fed by melting glaciers, and the rest from heat stored beneath the ground. (IV) The same heat is used to warm the majority of homes and even some of the pavements in the capital. (V) Few other countries, however, are fortunate enough to have both glaciers and volcanoes at their disposal.
+= II
+! I'deki "electricity" III'te "Most of the power" ile sürüyor; araya giren II turizmden söz ediyor. IV'teki "The same heat" de III'e bağlı.
+
+[5] (I) The Stoics taught that people are disturbed not by events themselves but by their judgements about them. (II) What happens to us, they argued, is often beyond our control; how we respond to it is not. (III) The school took its name from the painted porch in Athens where its founder, Zeno, used to teach. (IV) This idea has had a surprising afterlife in modern psychology. (V) Cognitive behavioural therapy, for instance, encourages patients to question the beliefs that lie behind their distress.
+= III
+! IV'teki "This idea" I–II'deki düşünceye (olay değil, yargı önemlidir) gönderme yapıyor; III okulun adının kökenini verince gönderme havada kalıyor. V de aynı fikrin örneği.

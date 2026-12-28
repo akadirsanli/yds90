@@ -1,0 +1,690 @@
+@set m1
+@type voc
+[2] The final ---- of the Roman legions from Britain in the early fifth century left the local population to organise its own defence.
+= withdrawal
+- descent
+- reluctance
+- surplus
+- endurance
+! withdrawal: geri çekilme (withdraw from). "from Britain" ile birlikte askerî bağlamda tek uygun isim budur. descent: iniş/soy, reluctance: isteksizlik, surplus: fazlalık, endurance: dayanıklılık.
+
+[2] Although the two species look almost ---- to the untrained eye, genetic analysis shows that they diverged more than four million years ago.
+= identical
+- susceptible
+- redundant
+- hostile
+- obsolete
+! "Although" zıtlık kurar: göze aynı görünürler ama genetik olarak ayrıdırlar. identical: birebir aynı. susceptible (to): yatkın, redundant: gereksiz, obsolete: modası geçmiş.
+
+[3] Recent findings ---- the long-held belief that the adult human brain is incapable of producing new neurons.
+= undermine
+- inhabit
+- compile
+- allocate
+- exhaust
+! undermine a belief: bir inancı zayıflatmak, sarsmak. compile: derlemek, allocate: tahsis etmek, exhaust: tüketmek.
+
+[2] The manuscript was ---- thought to be the work of a single author, but stylistic analysis has revealed at least three different hands.
+= initially
+- mutually
+- sparsely
+- permanently
+- abruptly
+! "was ---- thought ... but" kalıbı önceki görüş ile sonraki bulguyu karşılaştırır: initially (başlangıçta). sparsely: seyrek biçimde, abruptly: aniden.
+
+[2] When supplies ran low, the crew decided to ---- their attempt to reach the summit and return to base camp.
+= call off
+- bring about
+- take after
+- put up with
+- run into
+! call off: iptal etmek. bring about: yol açmak, take after: birine çekmek/benzemek, put up with: katlanmak, run into: rastlamak.
+
+[2] The committee's report ---- several inconsistencies in the data that earlier reviewers had failed to notice.
+= points out
+- turns down
+- gives in
+- looks after
+- wears off
+! point out: dikkat çekmek, belirtmek. turn down: reddetmek, give in: pes etmek, wear off: (etki) geçmek.
+
+@type grm
+[3] By the time the Rosetta Stone ---- in 1799, scholars ---- to read Egyptian hieroglyphs for centuries without success.
+= was discovered / had been trying
+- has been discovered / have tried
+- is discovered / would try
+- had been discovered / try
+- was discovering / were trying
+! By the time + past simple → ana cümle past perfect (continuous). Taş "keşfedilir" (passive) ve "for centuries" sürekliliği had been trying gerektirir.
+# tense
+
+[3] Judging by the thickness of the ash layer, the eruption ---- far more violent than the surviving written records ----.
+= must have been / suggest
+- should be / suggested
+- can be / have suggested
+- had to be / will suggest
+- need not have been / had suggested
+! Kanıta dayalı geçmiş çıkarım: must have V3. Kayıtlar bugün hâlâ mevcut olduğu için "suggest" (present). "Judging by" sinyalini gördüğünde must have / can't have ara.
+# modal
+
+[4] Stradivari, who ---- his craft in Cremona, is believed ---- more than a thousand instruments during his lifetime.
+= learned / to have made
+- has learned / to make
+- was learned / having made
+- had been learning / making
+- learns / to be made
+! "is believed" + geçmişte olmuş iş → perfect infinitive (to have made). Ölmüş kişi için present perfect kullanılmaz.
+# passive
+
+[3] Vitamin D deficiency has been linked ---- a number of chronic conditions, but researchers are cautious ---- claiming a direct causal relationship.
+= to / about
+- for / with
+- by / at
+- from / over
+- on / to
+! link sth to: bağlantılandırmak. cautious about: konusunda temkinli.
+# prep
+
+[3] The architect insisted ---- using local stone, as it was far more resistant ---- the salty coastal air than imported marble.
+= on / to
+- in / against
+- for / of
+- about / with
+- at / from
+! insist on + Ving; resistant to + isim. Türkçedeki "-e karşı dirençli" seni against'e çekmesin.
+# prep
+
+[2] ---- most deserts are associated with extreme heat, Antarctica, which receives very little precipitation, is technically the largest desert on Earth.
+= While
+- Because
+- Unless
+- As long as
+- Now that
+! Karşıtlık: çöller sıcakla anılır ↔ en büyük çöl Antarktika. While burada "-iken, oysa" anlamında (= whereas).
+# conn
+
+[2] The bridge was reinforced with steel cables ---- it could withstand the strong winds that frequently sweep through the valley.
+= so that
+- even though
+- in case
+- whereas
+- as if
+! Amaç: so that + could. in case "olur da ... diye (önlem)" demektir; "olur da dayanabilir diye" mantıksızdır.
+# conn
+
+[4] ---- the museum installed a climate control system earlier, many of the paintings in its collection ---- in better condition today.
+= Had / would be
+- Should / will be
+- Were / had been
+- Did / are
+- Unless / have been
+! Karma koşul (mixed conditional): Had + özne + V3 (geçmiş) → would be ... today (şimdiki sonuç). "earlier" + "today" ikilisi karma koşulun imzasıdır.
+# cond
+
+[3] Marie Curie, ---- notebooks are still too radioactive to handle without protection, was the first person ---- two Nobel Prizes.
+= whose / to win
+- who / winning
+- which / won
+- whom / to have been won
+- that / win
+! notebooks Curie'ye ait → whose. the first/second/last + isim + to V1 kısaltması. Virgüllü sıfat cümleciğinde "that" gelmez.
+# rel
+
+[3] ---- of the participants reported any side effects, ---- suggests that the treatment is safe for short-term use.
+= None / which
+- Each / that
+- Much / what
+- Every / it
+- Most / this
+! "any" olumsuz anlam ister → None of. Önceki cümlenin tamamını niteleyen yapı ", which". it/this kullanılırsa iki cümle virgülle bağlanmış olur (hata).
+# quant
+
+@passage clz The Silk Road
+The Silk Road was not a single highway but a network of routes {1} East Asia with the Mediterranean world. Although silk was the most famous commodity carried along these paths, merchants also traded spices, paper, glassware and horses. {2}, very few traders travelled the entire distance; goods usually changed hands many times before reaching their final destination. Besides merchandise, ideas, technologies and religions also spread {3} the routes. Paper-making, for instance, {4} from China to the Islamic world in the eighth century, after which it gradually reached Europe. Sadly, the same networks also {5} the spread of disease, and many historians believe that the plague travelled westwards along them in the fourteenth century.
+@end
+[3] 1
+= linking
+- linked
+- links
+- to be linked
+- having been linked
+! routes which linked → routes linking (aktif kısaltma). Arkasından nesne (East Asia) geldiği için "linked" (pasif) olamaz.
+# part
+
+[2] 2
+= However
+- Therefore
+- Otherwise
+- For instance
+- Likewise
+! Beklentiye aykırı bilgi: yol uzundu, ancak tüm mesafeyi giden çok azdı → However.
+# conn
+
+[2] 3
+= along
+- beneath
+- despite
+- except
+- until
+! along the routes: yollar boyunca. Fikirler yollar boyunca yayılır.
+# prep
+
+[3] 4
+= was transmitted
+- transmits
+- has been transmitted
+- had transmitted
+- would transmit
+! "in the eighth century" belirli geçmiş → past simple; kâğıt yapımı "aktarılır" → passive.
+# tense
+
+[3] 5
+= facilitated
+- prevented
+- concealed
+- abandoned
+- disputed
+! "Sadly" ve veba örneği olumsuz bir kolaylaştırmaya işaret eder: facilitate (kolaylaştırmak).
+
+@passage clz The placebo effect
+The placebo effect occurs when patients experience an improvement in their condition after receiving a treatment {1} contains no active ingredient. For decades, doctors regarded the phenomenon as little more than a nuisance that complicated clinical trials. Recent brain-imaging studies, however, have shown that expecting relief can actually trigger the release of the body's own painkillers, {2} that the effect is far from imaginary. The strength of the response depends {3} several factors, including the colour of the pill, its price and the manner of the doctor prescribing it. Even more surprisingly, some patients report feeling better {4} they are told openly that they are taking a placebo. Such results do not mean that real medicines are unnecessary; {5}, they suggest that the context in which a treatment is given is an important part of the treatment itself.
+@end
+[2] 1
+= that
+- whose
+- what
+- where
+- of which
+! treatment (isim) + özne konumunda ilgi zamiri: that contains. "what" isimden sonra ilgi zamiri olarak gelmez.
+# rel
+
+[3] 2
+= indicating
+- indicated
+- indicates
+- to be indicated
+- having been indicated
+! ", which indicates that..." → ", indicating that...". Önceki cümlenin tamamının sonucunu veren kısaltma.
+# part
+
+[1] 3
+= on
+- of
+- to
+- for
+- with
+! depend on: -e bağlı olmak.
+# prep
+
+[3] 4
+= even when
+- as though
+- so that
+- in order that
+- lest
+! "Even more surprisingly" şaşırtıcı bir durumu haber verir: açıkça söylendiğinde bile → even when.
+# conn
+
+[4] 5
+= rather
+- otherwise
+- for example
+- similarly
+- in the meantime
+! "do not mean X; rather, they suggest Y": olumsuzlayıp yerine doğrusunu koyma → rather (daha doğrusu, bilakis).
+# conn
+
+@type sc
+[2] Although the first electric cars appeared in the nineteenth century, ----.
+= they did not become serious rivals to petrol cars until battery technology improved dramatically
+- they have been gradually replaced by horse-drawn carriages since then
+- most consumers will prefer vehicles with automatic transmission
+- their inventors were inspired by the success of lithium-ion batteries
+- governments had introduced strict emission standards decades earlier
+! Although erken ortaya çıkış ↔ geç yaygınlaşma karşıtlığı ister. Lityum-iyon ve emisyon standartları 19. yüzyılla çelişir; since then'li seçenek mantıksızdır.
+
+[3] ---- because the ink used in medieval Europe often contained iron, which slowly eats away at parchment.
+= Many manuscripts from the period are now in danger of disintegrating
+- Scribes usually worked in monasteries far from large cities
+- Books were affordable only for the wealthiest members of society
+- Initial letters were frequently decorated with gold leaf
+- Few people in medieval society were able to read and write
+! because'dan sonraki neden "parşömeni kemiren mürekkep"tir; sonucu el yazmalarının dağılmasıdır.
+
+[2] Unless global efforts to reduce plastic production are intensified, ----.
+= the amount of plastic entering the oceans could nearly triple within two decades
+- marine animals had been mistaking plastic bags for food
+- recycling facilities were built in many developing countries
+- plastic would have been invented much earlier
+- consumers have already stopped using disposable packaging
+! Unless + present → ana cümlede gelecek/olasılık (will/could). Diğerleri zaman uyumu ya da mantık bakımından elenir.
+
+[3] ---- whether the decline in bee populations is caused mainly by pesticides or by the loss of natural habitats.
+= Scientists have yet to determine
+- Farmers have long relied on bees for pollination
+- Several countries have completely banned certain pesticides
+- Beekeepers can prevent their colonies from collapsing
+- Modern agriculture has altered landscapes across Europe
+! "whether..." isim cümleciği, nesne isteyen bir fiile bağlanmalı: determine whether. Diğer seçeneklerin nesnesi zaten dolu.
+
+[3] Not only did the printing press make books cheaper, ----.
+= but it also contributed to the standardisation of languages
+- and neither were they copied by hand any longer
+- as it has reduced their cost considerably
+- but scribes used to work in monasteries
+- or else literacy rates increased rapidly
+! Not only did S V ..., but S also V. İkinci bölüm aynı özne hakkında ek bir etki vermeli.
+
+[3] If the asteroid that struck the Earth 66 million years ago had landed in the deep ocean, ----.
+= some dinosaurs might have survived the event
+- most mammals will evolve into larger forms
+- the crater had been discovered much sooner
+- large reptiles are still being studied by palaeontologists
+- the climate has changed far more gradually
+! If + past perfect → would/could/might have V3. Tek uyumlu seçenek bu.
+
+[4] The more we learn about how trees exchange nutrients through underground fungal networks, ----.
+= the more difficult it becomes to see forests as collections of isolated individuals
+- the oldest trees in the forest are usually the tallest ones
+- fungi had been classified as plants until the twentieth century
+- it is the least understood ecosystem on the planet
+- so many species depend on forests for shelter
+! The more ..., the more ... kalıbı: iki tarafta da the + comparative gerekir. "the oldest / the tallest" superlative'dir, tuzaktır.
+
+[4] Having been buried under volcanic ash for nearly 1,700 years, ----.
+= Pompeii offers an unusually detailed picture of Roman daily life
+- archaeologists began systematic excavations in the eighteenth century
+- it was Vesuvius that destroyed several Roman towns
+- visitors are now allowed to see only part of the site
+- the residents could not escape in time
+! Participle'ın öznesi ana cümlenin öznesiyle aynı olmalı: küle gömülen Pompeii'dir; arkeologlar ya da ziyaretçiler değil.
+
+[3] ----, the Inca managed to build a road system that stretched for around 40,000 kilometres.
+= Despite having neither wheeled vehicles nor iron tools
+- Since the empire was conquered by the Spanish
+- As long as the roads are maintained by local communities
+- In case messengers need to travel long distances
+- Whatever materials modern engineers prefer
+! "managed to" (başardı) bir zorluğa rağmen anlamını çağırır: Despite + Ving.
+
+[4] Economists warn that raising interest rates too quickly may slow down growth, ----.
+= whereas raising them too slowly may allow inflation to take hold
+- because inflation had fallen sharply by the end of the last century
+- until central banks were given full independence
+- just as consumers would have borrowed more money
+- in order that unemployment rose steadily
+! too quickly ↔ too slowly karşıtlığı whereas ile kurulur; may ... may zaman uyumu da sağlanır.
+
+@type tr
+[3] Although it was once assumed that Neanderthals lacked the capacity for symbolic thought, recent discoveries of cave paintings in Spain suggest that they may have been capable of creating art.
+= Bir zamanlar Neandertallerin sembolik düşünme yetisinden yoksun olduğu varsayılsa da, İspanya'da son dönemde keşfedilen mağara resimleri onların sanat üretebilecek yetide olmuş olabileceklerini düşündürmektedir.
+- Neandertallerin sembolik düşünme yetisinden yoksun olduğu varsayımı, İspanya'daki mağara resimlerinin onlar tarafından yapıldığının kanıtlanmasıyla geçerliliğini yitirmiştir.
+- İspanya'da son dönemde keşfedilen mağara resimleri, sembolik düşünme yetisinden yoksun olduğu varsayılan Neandertallerin sanat ürettiğini kesin olarak göstermektedir.
+- Bir zamanlar Neandertallerin sembolik düşünebildiği varsayılmış olsa da, İspanya'da son dönemde bulunan mağara resimleri onların sanat üretemediklerini düşündürmektedir.
+- Neandertallerin sanat üretebilmiş olabilecekleri düşünülse de, İspanya'da keşfedilen mağara resimleri sembolik düşünme yetilerinin sınırlı olduğunu göstermektedir.
+! Kontrol listesi: Although → -sa da; once assumed → bir zamanlar varsayıldı; suggest + may have → kesin değil, "düşündürmektedir". "kanıtlanması" ve "kesin olarak" kesinlik ekler.
+
+[3] The extent to which social media influences voting behaviour remains controversial, since it is extremely difficult to separate its effects from those of traditional media.
+= Etkilerini geleneksel medyanınkilerden ayırmak son derece zor olduğu için, sosyal medyanın oy verme davranışını ne ölçüde etkilediği tartışmalı olmayı sürdürmektedir.
+- Sosyal medyanın oy verme davranışını etkileyip etkilemediği tartışmalıdır, çünkü geleneksel medyanın etkilerinden ayırmak son derece zordur.
+- Sosyal medyanın oy verme davranışı üzerindeki etkisi geleneksel medyanınkinden çok daha fazla olduğu için tartışmalı olmayı sürdürmektedir.
+- Sosyal medyanın oy verme davranışını ne ölçüde etkilediği tartışılmaya başlandığından beri, etkilerini geleneksel medyanınkilerden ayırmak son derece zorlaşmıştır.
+- Sosyal medyanın etkilerini geleneksel medyanınkilerden ayırmak son derece zor olsa da, oy verme davranışını ne ölçüde etkilediği tartışılmaya devam etmektedir.
+! The extent to which: ne ölçüde. since burada neden bildirir (-den beri değil!). "etkileyip etkilemediği" whether'ın karşılığıdır; "zor olsa da" ise although olur.
+
+[4] Were it not for the gravitational influence of the Moon, the tilt of the Earth's axis would vary so widely that stable seasons as we know them could not exist.
+= Ay'ın kütle çekim etkisi olmasaydı, Dünya'nın eksen eğikliği o kadar geniş ölçüde değişirdi ki bildiğimiz şekliyle istikrarlı mevsimler var olamazdı.
+- Ay'ın kütle çekim etkisi olmadığında, Dünya'nın eksen eğikliği geniş ölçüde değişir ve bildiğimiz istikrarlı mevsimler ortadan kalkar.
+- Ay'ın kütle çekim etkisi sayesinde Dünya'nın eksen eğikliği fazla değişmez ve bu nedenle bildiğimiz şekliyle istikrarlı mevsimler var olabilir.
+- Dünya'nın eksen eğikliği bu kadar geniş ölçüde değişmeseydi, Ay'ın kütle çekim etkisine rağmen bildiğimiz istikrarlı mevsimler var olamazdı.
+- Ay'ın kütle çekim etkisi azalırsa, Dünya'nın eksen eğikliği o kadar geniş ölçüde değişecektir ki istikrarlı mevsimler görülemeyecektir.
+! Were it not for = If it were not for: olmasaydı. so ... that: o kadar ... ki. "sayesinde" seçeneği anlamca yakın ama yapıyı (koşul) değiştirir; ÖSYM bunu doğru kabul etmez.
+
+[3] Antibiyotiklerin gereğinden fazla kullanılması, bakterilerin bu ilaçlara direnç geliştirmesine yol açarak bir zamanlar kolayca tedavi edilen enfeksiyonları yeniden ölümcül hâle getirebilir.
+= By causing bacteria to develop resistance to these drugs, the overuse of antibiotics may make infections that were once easily treated deadly again.
+- Bacteria have developed resistance to antibiotics because of their overuse, so infections that were once easily treated have become deadly again.
+- Unless antibiotics are overused, bacteria will not develop resistance to them and infections will continue to be easily treated.
+- The overuse of antibiotics, which causes bacteria to develop resistance, has made even easily treated infections more deadly than before.
+- Infections that were once deadly can now be easily treated, although the overuse of antibiotics causes bacteria to develop resistance.
+! "getirebilir" → may make. "yol açarak" → by causing. "have become / has made" kesinleşmiş sonuç anlatır, eler.
+
+[3] Günümüzde birçok müze, ziyaretçilerin eserlerle yalnızca bakarak değil, dokunarak ve dinleyerek de etkileşim kurmasına olanak tanıyan sergiler tasarlamaktadır.
+= Many museums today design exhibitions that allow visitors to interact with the works not only by looking but also by touching and listening.
+- Today, visitors to many museums prefer exhibitions in which they can touch and listen to the works rather than simply look at them.
+- Many museums today have to design exhibitions in which visitors are allowed to touch and listen to the works as well as look at them.
+- Exhibitions designed by many museums today allow visitors not to look at the works but to interact with them by touching and listening.
+- Since visitors want to interact with the works by touching and listening, many museums today design exhibitions accordingly.
+! "yalnızca ... değil, ... de" → not only ... but also. have to, prefer, since eklemeleri Türkçe cümlede yok.
+
+[3] İklim değişikliğinin tarım üzerindeki etkileri bölgeden bölgeye farklılık gösterse de, uzmanlar en ağır sonuçlara en yoksul ülkelerin katlanacağı konusunda hemfikirdir.
+= Although the effects of climate change on agriculture vary from region to region, experts agree that the poorest countries will suffer the most severe consequences.
+- Experts agree that the effects of climate change on agriculture vary from region to region and that poor countries suffer severe consequences.
+- Since the effects of climate change on agriculture vary from region to region, experts disagree about which countries will suffer the most.
+- However much the effects of climate change on agriculture vary, some experts argue that the poorest countries will suffer the most severe consequences.
+- Although experts agree that climate change affects agriculture in every region, the poorest countries are likely to suffer the most severe consequences.
+! -se de → although; hemfikirdir → agree (ana cümle fiili); en ağır / en yoksul → iki superlative; katlanacağı → will suffer.
+
+@passage rd The mind of the octopus
+The common octopus has around 500 million neurons, roughly as many as there are in the cerebral cortex of a dog. What makes it truly unusual, however, is not the number of these cells but their distribution. Roughly two-thirds of them are located not in the brain but in the animal's eight arms, each of which can taste, touch and react to its surroundings without waiting for instructions from above. An arm that has been severed will continue to recoil from a painful stimulus for some time. This arrangement has led some researchers to describe the octopus as a creature with one central brain and eight smaller, semi-independent ones.
+The evolutionary significance of this design is considerable. The last common ancestor of humans and octopuses was probably a simple, worm-like creature that lived more than 500 million years ago, which means that complex intelligence must have arisen separately in the two lineages. For philosophers and biologists alike, the octopus is therefore perhaps the closest we will come to meeting an intelligent alien. Yet its life is surprisingly brief: most species survive for only a year or two. Why nature should invest so heavily in a mind that has so little time to use it remains one of the most intriguing questions in the study of animal cognition.
+@end
+[2] According to the passage, what distinguishes the octopus from many other animals is ----.
+= the way its nerve cells are spread throughout its body
+- the fact that it has far more neurons than any other animal
+- its ability to grow a new arm after losing one
+- the unusually large size of its central brain
+- its tendency to avoid contact with other species
+! 2. cümle: "not the number of these cells but their distribution". Sayıyla ilgili seçenek bilinçli tuzaktır: metin sayının değil dağılımın sıra dışı olduğunu söylüyor.
+
+[3] The author mentions the severed arm in order to ----.
+= illustrate that the arms can respond without the brain's involvement
+- show how easily an octopus can be injured by predators
+- prove that octopuses do not feel pain in the way humans do
+- explain why octopuses have developed eight arms
+- question the reliability of experiments on octopuses
+! Örnek, bir önceki cümledeki "without waiting for instructions from above" iddiasını destekler. "in order to" sorularında bir önceki cümleye bak.
+
+[3] It can be inferred from the passage that the octopus is compared to an alien because ----.
+= its intelligence evolved independently of that of humans
+- it lives in parts of the ocean that people cannot explore
+- its behaviour cannot be observed by scientists directly
+- it shares no common ancestor with any other animal
+- it is far more intelligent than philosophers once believed
+! "arisen separately in the two lineages ... therefore ... alien". Ortak ata vardır (solucan benzeri), o yüzden "no common ancestor" yanlıştır.
+
+[3] The author finds it puzzling that octopuses ----.
+= have developed such a complex mind despite living so briefly
+- have survived for more than 500 million years without changing
+- show little interest in their surroundings in spite of their intelligence
+- are studied more by philosophers than by biologists
+- use their arms more often than their brains when hunting
+! Son cümle: "invest so heavily in a mind that has so little time to use it" → karmaşık zihin + kısa ömür.
+
+@passage rd The Great Stink
+In the summer of 1858, the smell of the River Thames became so unbearable that the curtains of the Houses of Parliament were soaked in chemicals in an attempt to keep it out. For decades, London's human and industrial waste had been flowing untreated into the river, which was also a source of drinking water for much of the population. Earlier outbreaks of cholera had killed tens of thousands of people, but most doctors blamed the disease on "miasma", or bad air, rather than on contaminated water. Politicians had been debating sewer reform for years without result; it was only when they themselves were forced to breathe the foul air that they acted. Within weeks, a bill was passed to finance a new system.
+The engineer Joseph Bazalgette was given the task of designing it. His network of underground sewers carried waste eastwards, away from the city centre, and he famously insisted on making the main tunnels much wider than the population of the time required. The irony is that a system built largely on a mistaken theory solved the right problem. By removing the smell, it also removed the contaminated water, and cholera never returned to the city on the same scale. Bazalgette's generous calculations meant that his tunnels were able to serve a city several times larger well into the following century.
+@end
+[2] It is stated in the passage that politicians finally took action because ----.
+= they were personally affected by the smell of the river
+- doctors had proved that cholera was spread by water
+- the population had begun to protest against the government
+- a new outbreak of cholera had just killed thousands of people
+- the cost of building sewers had fallen considerably
+! "it was only when they themselves were forced to breathe the foul air that they acted" (vurgulu yapı). 
+
+[3] According to the passage, in the mid-nineteenth century most doctors ----.
+= misunderstood the way in which cholera was transmitted
+- opposed the construction of a new sewer system
+- advised people to stop drinking water from the Thames
+- believed that cholera was no longer a serious threat
+- worked closely with engineers to improve public health
+! Hastalığı "miasma"ya bağladılar, kirli suya değil → bulaşma yolunu yanlış anladılar.
+
+[4] The author describes the situation as ironic because ----.
+= an incorrect belief about disease led to an effective solution
+- the sewers were completed only after cholera had disappeared
+- the engineer who designed the system did not live in London
+- the new system made the smell in the city centre even worse
+- politicians refused to pay for a system that they had demanded
+! "a system built largely on a mistaken theory solved the right problem": yanlış kuram, doğru sonuç.
+
+[3] It can be inferred from the passage that Bazalgette ----.
+= anticipated that the demands on the system would increase in the future
+- was criticised at the time for wasting public money
+- was one of the few people who rejected the miasma theory
+- had already designed similar systems in other cities
+- underestimated the speed at which London would grow
+! Tünelleri gereğinden geniş yaptırdı ve bunlar sonraki yüzyılda bile yetti → gelecekteki ihtiyacı öngördü. Eleştirildiği veya miasmaya karşı çıktığı yazmıyor.
+
+@passage rd Why losses hurt
+Imagine being offered a bet on the toss of a coin: heads you win 100 euros, tails you lose 100 euros. Most people refuse. In fact, experiments suggest that the average person begins to accept such a bet only when the possible gain is about twice as large as the possible loss. Psychologists Daniel Kahneman and Amos Tversky, who described this pattern in 1979, called it loss aversion: the pain of losing something is felt more intensely than the pleasure of gaining something of equal value.
+The idea has been used to explain a wide range of otherwise puzzling behaviour. Investors hold on to falling shares for too long because selling would turn a loss on paper into a real one. In a well-known experiment, participants who had been given a coffee mug demanded roughly twice as much money to part with it as others were willing to pay to obtain the same mug. Marketers, too, have learned that "Don't miss out" tends to be more persuasive than "Take advantage".
+In recent years, however, some researchers have questioned how universal the effect is. They point out that it seems to weaken or even vanish when the sums involved are small, and that experienced traders are less prone to it than beginners. Few of these critics deny that loss aversion exists; what they reject is the claim that it operates everywhere and in the same way.
+@end
+[2] According to the passage, loss aversion refers to the tendency to ----.
+= react more strongly to losing something than to gaining its equivalent
+- avoid making decisions that involve large amounts of money
+- take greater risks when there is little chance of winning
+- place too little value on things that one already owns
+- feel satisfied with small gains rather than larger ones
+! Tanım cümlesi: "the pain of losing something is felt more intensely than the pleasure of gaining something of equal value".
+
+[3] The example of the coffee mug is given to show that people ----.
+= value an object more highly once it belongs to them
+- are usually unable to estimate the price of everyday items
+- prefer receiving gifts to receiving money
+- are willing to pay more for things that others own
+- sell their possessions as soon as they make a profit
+! Kupası olanlar vermek için iki kat para istedi → sahip olunan şeyin değeri artar. "pay more" tersidir: diğerleri daha az ödemeye razıydı.
+
+[3] It can be understood from the passage that investors who keep falling shares ----.
+= are trying to avoid experiencing an actual loss
+- expect to receive advice from experienced traders
+- are not aware that their shares are losing value
+- have usually invested only small sums of money
+- tend to make more profit in the long term
+! "selling would turn a loss on paper into a real one": gerçek kaybı yaşamamak için bekletirler.
+
+[4] The critics mentioned in the last paragraph argue that loss aversion ----.
+= depends on circumstances rather than being universal
+- was invented by marketers in order to sell more products
+- is more common among professional traders than beginners
+- cannot be demonstrated in experiments involving money
+- does not exist outside the laboratory
+! Son cümle anahtar: varlığını değil, "everywhere and in the same way" iddiasını reddediyorlar → koşullara bağlı.
+
+@passage rd Göbekli Tepe
+For most of the twentieth century, archaeologists told a simple story about the origins of civilisation: people first learned to farm, then settled in villages, and only later found the time and resources to build temples. Göbekli Tepe, a hill near the city of Şanlıurfa in south-eastern Türkiye, has made that story difficult to maintain. Excavations led by Klaus Schmidt from the mid-1990s onwards uncovered massive T-shaped limestone pillars, some more than five metres tall and decorated with foxes, scorpions and vultures. They were erected more than 11,000 years ago, long before the invention of writing, the wheel or even pottery, by people who still lived by hunting and gathering.
+Schmidt argued that the site was a ritual centre and that the need to feed the large groups who built it may have encouraged people to start cultivating wild cereals. In his view, in other words, the temple came first and the farm followed. More recent excavations have complicated this picture, revealing what appear to be domestic buildings and tools for processing grain, which suggests that at least some people may have lived at the site for long periods. Whether or not Schmidt's interpretation survives in its original form, few specialists now doubt that hunter-gatherer societies were capable of a degree of organisation that had previously been considered impossible.
+@end
+[2] According to the traditional view mentioned in the passage, ----.
+= monumental buildings appeared only after people had adopted farming
+- hunter-gatherers were the first people to construct temples
+- religion played a major role in the development of agriculture
+- people settled in villages before they learned how to farm
+- civilisation began in several regions at the same time
+! Sıralama: önce tarım → köy → sonra tapınak. Köy tarımdan sonra gelir, dördüncü ifade bunu ters çeviriyor.
+
+[3] Klaus Schmidt believed that the construction of Göbekli Tepe ----.
+= may have led people to begin growing cereals
+- was made possible by the surplus food that farmers produced
+- was completed by people who lived there permanently
+- took place after pottery had been invented
+- proved that agriculture had begun in another region
+! "the temple came first and the farm followed": tapınak yapan kalabalığı doyurma ihtiyacı tarımı teşvik etmiş olabilir.
+
+[3] The more recent excavations are significant because they ----.
+= indicate that the site may have been more than a ritual centre
+- show that the pillars are not as old as was once thought
+- have proved Schmidt's interpretation to be entirely wrong
+- have uncovered the earliest known examples of writing
+- reveal why the site was suddenly abandoned
+! Konut benzeri yapılar ve tahıl aletleri → yalnızca ritüel merkezi olmayabilir. "entirely wrong" aşırı ifadedir, ele.
+
+[4] What does the author conclude about hunter-gatherer societies?
+= They were better organised than had formerly been assumed.
+- They were less interested in religion than farming societies.
+- They could not have built the site without outside help.
+- They gave up hunting as soon as the temple was completed.
+- They have been studied less than other ancient societies.
+! Son cümle: "capable of a degree of organisation that had previously been considered impossible".
+
+@passage rd Cities that trap heat
+On a still summer night, the centre of a large city can be several degrees warmer than the countryside around it. This phenomenon, known as the urban heat island, results mainly from the materials of which cities are made. Asphalt and concrete absorb solar energy during the day and release it slowly after sunset, whereas soil and vegetation cool the air by releasing moisture. Tall buildings make matters worse by blocking the wind and trapping heat between their walls, while air conditioners, designed to keep people comfortable indoors, pump additional warmth into the streets.
+The consequences are more than a matter of discomfort. During heatwaves, it is the lack of cooling at night, rather than the maximum temperature reached in the daytime, that places the greatest strain on the human body, and deaths among the elderly rise sharply. The burden is not shared equally either: poorer districts tend to have fewer trees and parks, and are therefore often hotter than wealthy ones only a few streets away.
+Fortunately, many of the remedies are neither expensive nor technologically complex. Painting roofs white, planting trees along streets and replacing dark paving with lighter materials can all lower temperatures noticeably. What is usually missing, planners say, is not knowledge but the political will to apply such measures where they are needed most.
+@end
+[2] According to the passage, city centres remain warm at night mainly because ----.
+= building materials gradually give off the heat stored during the day
+- most residents use air conditioners only after sunset
+- soil and vegetation prevent moisture from evaporating
+- traffic continues throughout the night in large cities
+- strong winds carry warm air from the countryside
+! "absorb solar energy during the day and release it slowly after sunset". results mainly from → mainly because.
+
+[4] It is pointed out in the passage that air conditioners ----.
+= contribute to the very problem that makes them necessary
+- are the least expensive way of protecting the elderly
+- are used less frequently in wealthy districts
+- should be replaced with more advanced technologies
+- reduce the temperature of the streets during heatwaves
+! İçeriyi serinletirken sokağa ısı pompalarlar → kendilerini gerekli kılan soruna katkı yapıyorlar. Metindeki ironiyi başka sözcüklerle veren seçenek doğrudur.
+
+[3] The passage suggests that during heatwaves, the greatest danger to health comes from ----.
+= temperatures that do not fall sufficiently after dark
+- the highest temperature recorded during the day
+- sudden changes between day and night temperatures
+- the poor quality of the air in wealthy districts
+- spending too much time in air-conditioned buildings
+! "it is the lack of cooling at night, rather than the maximum temperature..." → gece serinlememesi. Gündüz en yüksek sıcaklık bilinçli tuzaktır.
+
+[3] According to planners, the main obstacle to making cities cooler is ----.
+= a lack of determination on the part of decision-makers
+- insufficient scientific understanding of the problem
+- the high cost of the materials required
+- opposition from people living in poorer districts
+- the absence of suitable technology
+! "not knowledge but the political will": siyasi irade eksikliği = lack of determination on the part of decision-makers.
+
+@type dlg
+[2] Emma: I've just read that the city council wants to close the old library and move everything online.
+Daniel: That's a pity. My grandmother goes there almost every day to meet her friends.
+Emma: ----
+Daniel: Exactly. A website can lend you a book, but it can't offer you company.
+= So for some people it's far more than a place to borrow books.
+- I suppose she could easily learn how to use a computer.
+- Then she must have read almost every book in the building.
+- In that case, the council should buy more printed books.
+- I've never been inside, so I don't know what it looks like.
+! Daniel'in "Exactly ... can't offer you company" yanıtı, kütüphanenin sosyal işlevini vurgulayan cümleyi onaylıyor. Diyalogda önce boşluktan SONRAKİ cümleyi oku.
+
+[3] Interviewer: Your research shows that children who learn a musical instrument do better at school. Does music make them more intelligent?
+Dr Reed: ----
+Interviewer: So the real cause might be something else, such as family income?
+Dr Reed: Precisely. Parents who can afford lessons can often afford many other advantages as well.
+= I'd be careful about saying that; the two are related, but one doesn't necessarily cause the other.
+- Definitely; the effect of music on the brain has been proved beyond any doubt.
+- Unfortunately, most schools have cut the number of music lessons they offer.
+- Not really; children who play an instrument usually have less time to study.
+- It depends on the instrument, since the piano is harder to learn than the drums.
+! Sonraki replik "So the real cause might be something else" → önceki cümle korelasyon ≠ nedensellik demeli.
+
+[3] Laura: How was your trip to the Arctic research station?
+Ben: Fascinating, but exhausting. The sun never set while we were there.
+Laura: ----
+Ben: That's what I thought too, but we ended up covering the windows with blankets just to get a few hours of rest.
+= I imagine having daylight all the time must be wonderful.
+- Did you manage to see the northern lights in the end?
+- How many scientists were living there at that time?
+- You should have taken warmer clothes with you, then.
+- I've heard that the station will be closed next year.
+! "That's what I thought too, but..." → önceki cümle olumlu bir varsayım olmalı.
+
+[3] Mark: Have you noticed that the new supermarket has no cashiers at all? You just pick things up and walk out.
+Selin: Yes, cameras track what you take and charge your card automatically. It's very convenient.
+Mark: ----
+Selin: I hadn't looked at it that way. I suppose they do know exactly what I buy and how often.
+= Maybe, but doesn't it bother you that they are collecting so much information about you?
+- True, and the prices are lower than those in other supermarkets as well.
+- I still prefer paying in cash because I sometimes forget my card at home.
+- That explains why the queues are so long at the weekend.
+- I wonder how many people lost their jobs when it opened.
+! Selin'in "they do know exactly what I buy" yanıtı veri toplama/gizlilik kaygısına karşılıktır.
+
+[4] Tutor: You've chosen an ambitious topic for your thesis: the entire history of the Ottoman navy.
+Student: I know, but I couldn't decide which century to leave out.
+Tutor: ----
+Student: You're right. The sixteenth century alone would give me more than enough material.
+= A thesis needs depth rather than breadth, so I'd advise you to narrow it down.
+- Then you'd better start writing as soon as possible to finish on time.
+- In my opinion, the navy played a minor role in Ottoman history.
+- You could add a chapter on trade routes to make it more complete.
+- Most of the documents you need are kept in the archives in Istanbul.
+! "You're right. The sixteenth century alone..." → danışman konuyu daraltmasını önermiş olmalı.
+
+@type rst
+[3] It was not until the invention of the telescope that astronomers were able to observe the moons of Jupiter.
+= Astronomers could observe the moons of Jupiter only after the telescope had been invented.
+- The telescope was invented so that astronomers could observe the moons of Jupiter.
+- Astronomers had observed the moons of Jupiter by the time the telescope was invented.
+- Had the telescope been invented earlier, astronomers would have observed the moons of Jupiter.
+- Until the telescope was invented, astronomers did not know that Jupiter existed.
+! It was not until X that Y = Y ancak X'ten sonra oldu (only after). Amaç (so that) eklenmesi en sık çeldiricidir.
+
+[4] However promising the initial results of the vaccine trial may be, it would be premature to draw firm conclusions from them.
+= The early results of the vaccine trial may look encouraging, but it is too soon to reach definite conclusions on that basis.
+- Because the early results of the vaccine trial are promising, researchers will soon be able to draw firm conclusions.
+- The initial results of the vaccine trial are not promising enough for researchers to draw any conclusions.
+- No matter how firm the conclusions of the vaccine trial are, its initial results have not been very promising.
+- Researchers have drawn premature conclusions from the vaccine trial, as its early results seemed encouraging.
+! However + sıfat ... may be = ne kadar ... olursa olsun. premature = too soon; firm = definite.
+
+[3] The committee would rather postpone the project than lower its safety standards.
+= The committee prefers delaying the project to reducing its safety standards.
+- The committee had to postpone the project since its safety standards were too low.
+- The committee will postpone the project unless its safety standards are improved.
+- The committee regrets having delayed the project instead of lowering its safety standards.
+- The committee has decided neither to delay the project nor to lower its safety standards.
+! would rather V1 than V1 = prefer Ving to Ving. postpone=delay, lower=reduce.
+
+[4] Few discoveries have had as profound an impact on daily life as that of electricity.
+= Electricity is one of the discoveries that have influenced daily life most deeply.
+- The discovery of electricity has had little impact on daily life compared with others.
+- Only a few aspects of daily life have been profoundly influenced by electricity.
+- No other discovery has ever affected daily life more deeply than electricity.
+- Daily life was profoundly changed by few people before electricity was discovered.
+! "Few ... as ... as" = en etkililerden BİRİ. "No other ... ever" mutlak üstünlük söyler, anlamı abartır; klasik ÖSYM tuzağıdır.
+
+@type pc
+[3] In the past, food was often preserved by salting, smoking or drying. These methods kept it safe but altered its taste and texture considerably. While working in northern Canada in the 1910s, the American inventor Clarence Birdseye noticed that fish caught by the Inuit in extremely low temperatures froze almost instantly. ---- Back home, he used this observation to develop the quick-freezing process on which the modern frozen food industry is based.
+= When thawed months later, it still tasted almost as fresh as on the day it had been caught.
+- The Inuit had been living in the Arctic for thousands of years before he arrived.
+- As a result, he decided to give up his job and become a professional fisherman.
+- Salted fish was therefore exported from North America to Europe in large quantities.
+- Freezers were too expensive for most American families to buy at that time.
+! "this observation" boşluktaki cümleye gönderme yapıyor: hızlı donan balığın tazeliğini koruması. Zamir/işaret ipuçlarını (it, this) takip et.
+
+[3] Handwriting is disappearing from many classrooms as pupils increasingly take notes on laptops. Supporters of this change argue that typing is faster and that digital notes are easier to store. ---- Because they cannot write down every word, students who take notes by hand are forced to summarise and rephrase, a process that appears to strengthen memory.
+= Several studies suggest, however, that slower may actually be better.
+- Laptops have also become much cheaper than they were a decade ago.
+- In addition, digital notes can be shared with classmates within seconds.
+- For this reason, many schools no longer teach cursive handwriting.
+- Pupils who type quickly therefore tend to achieve higher marks.
+! Öncesi: daktilo lehine. Sonrası: elle yazmanın yararı. Araya görüşü çeviren (however) cümle gerekir.
+
+[4] ---- Rather than telling the whole truth, they record what their authors wanted future generations to believe. Defeats are omitted, enemies are exaggerated and kings are described as wise and generous. Historians must therefore compare such texts with archaeological evidence before drawing conclusions about what really happened.
+= Royal inscriptions from the ancient world should be read with caution.
+- Ancient kings employed large numbers of soldiers and craftsmen.
+- Archaeology became a scientific discipline in the nineteenth century.
+- Writing was first developed in Mesopotamia to keep economic records.
+- Many inscriptions have been destroyed by wars and natural disasters.
+! Paragrafın devamındaki "they record what their authors wanted..." çoğul bir metin türünü anlatıyor; giriş cümlesi hem bu ismi hem ana fikri (temkin) vermeli.
+
+[3] Many people assume that the colours of autumn leaves are produced only when the weather turns cold. In fact, the yellow and orange pigments are present in the leaf throughout the summer. They remain invisible because they are masked by large amounts of green chlorophyll. ---- It is only then that the hidden colours are revealed.
+= As the days grow shorter, however, the tree stops producing chlorophyll and the green fades.
+- Chlorophyll allows plants to convert sunlight into the energy they need to grow.
+- Not all trees lose their leaves in winter, and some remain green all year round.
+- Tourists travel long distances every year to admire the autumn landscape.
+- Red pigments, on the other hand, protect certain fruits from insects.
+! "It is only then that..." → then'in gösterdiği an boşlukta olmalı: klorofil üretiminin durması.
+
+@type irr
+[3] (I) The bicycle had a surprisingly large influence on the social history of the late nineteenth century. (II) It gave ordinary people, and women in particular, a degree of independence that they had never enjoyed before. (III) Modern racing bicycles are made of carbon fibre, which makes them extremely light. (IV) For the first time, workers could live several miles from their factories, and young women could travel without being accompanied. (V) The new machine even affected fashion, encouraging women to abandon heavy skirts in favour of more practical clothing.
+= III
+! Paragraf bisikletin 19. yüzyıldaki SOSYAL etkisi üzerine; III modern yarış bisikletlerinin malzemesinden söz ediyor. III çıkınca II'deki "independence" ile IV'teki örnekler doğrudan bağlanıyor.
+
+[3] (I) Honey is one of the few foods that do not spoil if stored properly. (II) A single bee produces only a small fraction of a teaspoon of honey in its entire life. (III) The low water content and high acidity of honey make it almost impossible for bacteria to survive in it. (IV) Bees also add an enzyme that produces hydrogen peroxide, which gives honey further protection against microbes. (V) Archaeologists have reportedly found pots of honey in ancient Egyptian tombs that were still edible.
+= II
+! Konu: balın neden bozulmadığı. II arının üretim miktarını anlatıyor; akıştan kopuk. IV'teki "also ... further protection" III'e bağlı.
+
+[4] (I) Urban legends are stories that circulate widely and are told as if they were true. (II) They usually happen to "a friend of a friend", which makes them difficult to check but easy to believe. (III) Folklorists argue that such stories survive because they express common fears about strangers, technology or crime. (IV) Changing details of time and place allow the same tale to reappear in different countries for decades. (V) Many large cities offer guided tours that introduce visitors to their most famous historical buildings.
+= V
+! "Many large cities" ifadesi "urban" sözcüğüyle yüzeysel bağ kuruyor ama konu şehir turları değil, efsanelerin yayılmasıdır.
+
+[4] (I) Until the eighteenth century, sailors had no reliable way of determining their longitude at sea. (II) Hundreds of ships were wrecked because captains did not know how far east or west they had travelled. (III) In 1714, the British government offered a huge reward to anyone who could solve the problem. (IV) Latitude, by contrast, can be calculated from the height of the sun or the stars above the horizon. (V) The solution eventually came not from an astronomer but from John Harrison, a self-educated clockmaker.
+= IV
+! Zor tip: IV konuya yakın görünüyor ama "boylam sorunu → ödül → çözüm" anlatı zincirini kesiyor. IV çıkarılınca III'teki "the problem" ile V'teki "The solution" doğrudan bağlanıyor.
+
+[3] (I) Chronic stress affects far more than our mood. (II) When the body remains in a constant state of alert, high levels of cortisol gradually weaken the immune system. (III) Cortisol was first isolated by chemists in the first half of the twentieth century. (IV) Blood pressure rises, digestion slows down and sleep becomes lighter. (V) Over time, these changes increase the risk of heart disease and depression.
+= III
+! II, IV ve V stresin bedensel etkilerini sıralıyor; V'teki "these changes" IV'e bağlanıyor. III kortizolün keşif tarihiyle akışı bozuyor.

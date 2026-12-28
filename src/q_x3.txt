@@ -1,0 +1,1116 @@
+@set y
+@type voc
+[4] City planners warn that cutting down trees in densely built neighbourhoods will only ---- the problem of summer heat.
+= exacerbate
+- mitigate
+- postpone
+- conceal
+- disregard
+! exacerbate: daha da kötüleştirmek (= aggravate, worsen). "will only" genellikle olumsuz sonucu hazırlar. mitigate: hafifletmek (tam tersi), conceal: gizlemek, disregard: göz ardı etmek.
+
+[3] Cholera spread rapidly through nineteenth-century cities, where ---- housing and contaminated water provided ideal conditions for the disease.
+= overcrowded
+- spacious
+- deserted
+- durable
+- luxurious
+! Hastalığın hızla yayılması için "ideal koşul": aşırı kalabalık konutlar. spacious: ferah, deserted: terk edilmiş, durable: dayanıklı.
+
+[4] The spice trade was so ---- that merchants were willing to risk their lives on long and dangerous voyages.
+= lucrative
+- obsolete
+- modest
+- futile
+- fragile
+! Hayatını riske atmaya değecek kadar kazançlı: lucrative (= profitable). futile: beyhude, obsolete: modası geçmiş, modest: mütevazı.
+
+[4] Although the volcano has been ---- for several centuries, geologists warn that it could erupt again with little notice.
+= dormant
+- volatile
+- turbulent
+- vigilant
+- transient
+! dormant: uykuda, etkin olmayan ama yeniden uyanabilecek (sönmüş yanardağ: extinct). volatile: değişken, turbulent: çalkantılı, vigilant: tetikte, transient: geçici.
+
+[3] The amount of sleep that people need ---- considerably with age: newborns may sleep up to seventeen hours a day, while most adults need only seven to nine.
+= varies
+- coincides
+- interferes
+- complies
+- persists
+! vary with age: yaşa göre değişmek; iki noktadan sonraki sayılar farkı gösteriyor. coincide with: denk gelmek, interfere with: engellemek, comply with: uymak; üçü de with alır ama anlam uymaz.
+
+[4] Early cartographers ---- information from the reports of sailors and merchants, since they had rarely seen the coasts that they drew.
+= compiled
+- withheld
+- squandered
+- contradicted
+- surrendered
+! compile information from: çeşitli kaynaklardan bilgi derlemek. withhold: vermemek, saklamak; squander: israf etmek; surrender: teslim etmek.
+
+[4] The athlete's victory was overshadowed by ---- that she had taken a banned substance, a claim that she firmly denied.
+= allegations
+- confessions
+- achievements
+- precautions
+- incentives
+! "a claim that she firmly denied" → henüz kanıtlanmamış iddialar: allegations. Reddettiğine göre confessions (itiraflar) olamaz. precaution: önlem, incentive: teşvik.
+
+[3] Honeybees do not hibernate; instead, they ---- the winter by forming a tight cluster and living on the honey they have stored.
+= get through
+- bring up
+- hand over
+- give off
+- look into
+! get through: (zor bir dönemi) atlatmak. bring up: yetiştirmek/gündeme getirmek, hand over: teslim etmek, give off: yaymak, look into: araştırmak.
+
+[3] The effects of the sleeping pill ---- after about six hours, so patients do not usually feel drowsy the next day.
+= wear off
+- give in
+- hold on
+- get by
+- stand out
+! wear off: (ilaç, etki) yavaş yavaş geçmek. give in: boyun eğmek, hold on: dayanmak/beklemek, get by: geçinip gitmek, stand out: göze çarpmak.
+
+[4] The plan to close the city centre to cars ---- strong opposition from shop owners at first, but most of them now support it.
+= came up against
+- got rid of
+- made up for
+- lived up to
+- caught up on
+! come up against: (engelle, dirençle) karşılaşmak. get rid of: kurtulmak, live up to: beklentiyi karşılamak, catch up on: arayı kapatmak.
+
+[5] The violinist's performance was technically flawless but strangely ----, leaving most of the audience unmoved.
+= uninspired
+- compelling
+- captivating
+- vigorous
+- intimate
+! "but" ve "leaving ... unmoved" (etkilenmemiş) → ruhsuz, sönük: uninspired. compelling ve captivating: sürükleyici, büyüleyici; ikisi de seyirciyi etkilerdi.
+
+[4] Early printed books were ---- designed to resemble manuscripts, so that buyers would accept the unfamiliar product more readily.
+= deliberately
+- inadvertently
+- mutually
+- excessively
+- barely
+! "so that buyers would accept" bir amaç bildiriyor → bilerek, kasten: deliberately. inadvertently (farkında olmadan) amaçla çelişir; barely: ancak, güçlükle.
+
+[4] The two laboratories reached the same conclusion ----; neither was aware that the other was working on the same problem.
+= independently
+- jointly
+- unanimously
+- reluctantly
+- deliberately
+! "neither was aware" → birbirinden bağımsız olarak: independently. jointly (ortaklaşa) ve unanimously (oybirliğiyle) birlikte çalışmayı gerektirir; haberleri olmadığı için deliberately de olmaz.
+
+[5] The new vaccine ---- protection against several strains of the virus, although its effects weaken after a few years.
+= confers
+- infers
+- revokes
+- deters
+- incurs
+! confer protection/immunity: koruma/bağışıklık sağlamak. Görünüşçe benzeyenlere dikkat: infer: sonuç çıkarmak, incur: (zarar, masraf) uğramak, deter: caydırmak; revoke: iptal etmek.
+
+[3] Developing good eating habits in childhood lays the ---- for a healthy adult life.
+= foundation
+- threshold
+- burden
+- boundary
+- expense
+! lay the foundation(s) for: -in temelini atmak; sabit eşdizim. threshold: eşik, burden: yük, boundary: sınır.
+
+[3] The two cities have always competed for tourists, and their ---- extends to everything from football to local cuisine.
+= rivalry
+- alliance
+- solidarity
+- obedience
+- nostalgia
+! "have always competed" → rekabet: rivalry. alliance (ittifak) ve solidarity (dayanışma) tam ters ilişkiyi anlatır.
+
+@type grm
+[4] By the time İbrahim Müteferrika ---- his press in Istanbul in the 1720s, printers in Venice ---- books for more than two centuries.
+= set up / had been producing
+- has set up / produced
+- sets up / have been producing
+- had set up / would produce
+- was setting up / are producing
+! By the time + past simple → ana cümle past perfect (continuous). "for more than two centuries" süreklilik bildirdiği için had been producing.
+# tense
+
+[3] This is the third time that the volcano ---- since the observatory ---- in 1987.
+= has erupted / was established
+- erupted / has been established
+- had erupted / established
+- erupts / had been established
+- is erupting / was establishing
+! This is the first/third time (that) + present perfect. since + past simple; gözlemevi "kurulur" → edilgen: was established.
+# tense
+
+[4] The composer ---- the symphony in 1820, because the paper on which the score is written was not manufactured until 1835.
+= cannot have completed
+- must have completed
+- need not have completed
+- should not have completed
+- might have completed
+! Kâğıt 1835'te üretildiyse 1820'de bitirmiş olması imkânsızdır: can't have V3. need not have V3 "gerek yoktu ama yaptı", should not have V3 "yapmamalıydı" demektir.
+# modal
+
+[4] Volunteers ---- a medical examination before the trial, since the researchers already had their health records; even so, most of them chose to do so.
+= did not have to undergo
+- must not have undergone
+- cannot have undergone
+- should be undergoing
+- had better not undergo
+! "chose to do so" → zorunlu değildi ama isteyerek yaptılar: did not have to. must not have ve cannot have, çoğunun muayene olmasıyla çelişir.
+# modal
+
+[4] The ancient settlement is thought ---- by a volcanic eruption, as its ruins ---- with a thick layer of ash.
+= to have been destroyed / are covered
+- to have destroyed / were covering
+- to be destroyed / have covered
+- having been destroyed / are covering
+- to destroy / covered
+! is thought (şimdi) + geçmişte olmuş edilgen olay → to have been V3. Kalıntılar "kaplıdır": be covered with.
+# passive
+
+[4] Until the late nineteenth century, many diseases ---- to bad air, and very little ---- about the role of germs.
+= were attributed / was known
+- attributed / knew
+- have been attributed / is known
+- are attributed / has been known
+- had attributed / was knowing
+! attribute sth to sth: hastalıklar kötü havaya "bağlanırdı" → edilgen. Until + geçmiş nokta → past; little is/was known: çok az şey biliniyordu.
+# passive
+
+[4] The stadium would never have been completed on time ---- hundreds of volunteers ---- day and night.
+= if / had not worked
+- unless / work
+- provided that / have worked
+- even if / would work
+- in case / had worked
+! would never have V3 → 3. tip koşul: if + had (not) V3. "Çalışmasalardı bitmezdi" anlamı yan cümlede olumsuzluk ister.
+# cond
+
+[5] ---- the trade winds, sailing ships ---- the Atlantic so regularly in the sixteenth century.
+= But for / could not have crossed
+- Without / would not have been crossed
+- Owing to / had not crossed
+- Despite / have not crossed
+- In case of / cannot have crossed
+! But for + isim: ... olmasaydı (= If it had not been for) → could not have V3. Without da olurdu, ama gemiler Atlantik'i "geçer"; edilgen would not have been crossed yanlıştır.
+# cond
+
+[4] The conditions ---- which silkworms are raised must be carefully controlled, since the insects, ---- wild ancestors lived in China, are easily harmed by changes in temperature.
+= under / whose
+- by / which
+- for / their
+- at / that
+- with / of which
+! under ... conditions: ... koşullar altında; isimle gelen edat which'in önüne geçer. Böceklerin ataları → iyelik: whose. their kullanılırsa araya bağlantısız bir cümle girmiş olur.
+# rel
+
+[4] In 1854, the doctor John Snow drew a map on ---- he marked the homes of cholera victims, most of ---- had taken their water from the same pump.
+= which / whom
+- that / them
+- what / who
+- where / which
+- it / whose
+! Edattan sonra that değil which gelir: on which. Kişiler için "most of whom"; "most of them" iki cümleyi virgülle bağlayamaz.
+# rel
+
+[4] ---- the city will be able to host the Games depends on ---- quickly the new transport system can be completed.
+= Whether / how
+- If / what
+- That / so
+- What / how
+- Whichever / as
+! Belirsizlik bildiren özne cümleciği: Whether (özne konumunda if kullanılmaz). depend on how quickly: ne kadar çabuk ... -dığına bağlı. What için cümlede eksik öge gerekirdi.
+# noun
+
+[5] The fact ---- moths are attracted to artificial light is well known, but ---- it is that draws them there is still a matter of debate.
+= that / what
+- which / that
+- of / how
+- what / why
+- whether / which
+! the fact that + tam cümle. "what it is that draws them": onları çekenin ne olduğu (It is X that draws them → X = what). why ve how, draws fiilinin eksik öznesini karşılamaz.
+# noun
+
+[3] People who have trouble ---- asleep are advised to avoid ---- at bright screens in the hour before bedtime.
+= falling / looking
+- to fall / to look
+- fallen / being looked
+- to falling / look
+- having fallen / to be looked
+! have trouble/difficulty + Ving; avoid + Ving. İkisi de infinitive almaz.
+# ger
+
+[4] Local residents objected to ---- the old market hall, arguing that it deserved ----.
+= demolishing / to be restored
+- demolish / restoring
+- having demolished / to restore
+- be demolished / restored
+- demolition / to have restored
+! object to + Ving (to burada edat). Bina onarılmayı hak eder → deserve to be V3. demolition isimdir, arkasına doğrudan nesne almaz (demolition OF).
+# ger
+
+[4] ---- from above, the streets of the old town form a pattern ---- a spider's web.
+= Seen / resembling
+- Seeing / resembled
+- To see / resembles
+- Having seen / to be resembled
+- Being seen / is resembling
+! Sokaklar görmez, "görülür" → (When they are) Seen. pattern that resembles → resembling (etken kısaltma). resemble edat almaz ve edilgen olmaz.
+# part
+
+[5] The cellist left the stage without a word, her eyes ---- with tears and her bow still ---- in her hand.
+= filled / clutched
+- filling / clutching
+- were filled / was clutched
+- to fill / clutched
+- having filled / to clutch
+! Mutlak ortaç yapısı: isim + ortaç, çekimli fiil yok; bu yüzden were/was olmaz. Yay tutan değil "tutulan"dır → clutched; clutching burada elenir.
+# part
+
+[3] Jet lag is usually more severe after flights to the east, ---- our internal clock adapts more easily to a longer day than to a shorter one.
+= since
+- unless
+- as though
+- even though
+- so that
+! İkinci bölüm nedeni açıklıyor: doğuya uçunca gün kısalır, vücut buna daha zor uyar → since (= because).
+# conn
+
+[5] The council refused to widen the road ---- it should encourage even more people to drive.
+= lest
+- so that
+- as long as
+- now that
+- whereas
+! lest + should + V1: -mesin diye, ... korkusuyla. so that tam ters amacı (teşvik etmek için) verirdi; genişletmeyi reddetmekle çelişir.
+# conn
+
+[3] Over the past thirty years, the city has been transformed ---- a declining industrial port ---- a lively centre of art and design.
+= from / into
+- of / in
+- by / at
+- out / for
+- with / as
+! transform (sth) from X into Y: X'ten Y'ye dönüştürmek. "declining" ve "lively" önceki ve sonraki hâli gösteriyor.
+# prep
+
+[4] In hot climates, cotton is preferred ---- wool, because it is lighter and allows air to pass ---- it more freely.
+= to / through
+- than / across
+- from / along
+- against / between
+- for / over
+! prefer X to Y (than değil). pass through: içinden geçmek.
+# prep
+
+[4] Of the two early maps, ---- is entirely accurate, but ---- contain valuable information about the coastline.
+= neither / both
+- none / either
+- each / all
+- either / every
+- both / neither
+! İki şeyden hiçbiri: neither + tekil fiil (is). both + çoğul fiil (contain). none ve all üç ya da daha fazlası içindir.
+# quant
+
+[4] It is estimated that ---- the insect species on Earth have never been described and that ---- is known even about many of those that have.
+= most of / little
+- much of / few
+- every / a few
+- almost / less
+- a great deal of / fewer
+! most of the + çoğul isim. "is known" tekil → little (çok az şey). much of ve a great deal of sayılamayan isim ister; almost tek başına "the species"i nicelemez (almost all).
+# quant
+
+[4] Few inventions have spread as ---- the printing press; within fifty years, it was in use in ---- two hundred European towns.
+= quickly as / more than
+- quick as / as many
+- more quickly than / most of
+- so quickly that / as much as
+- quickly than / much more
+! as + zarf + as: spread fiilini nitelediği için quick değil quickly. more than two hundred: iki yüzden fazla.
+# comp
+
+[4] The larger the town grew, ---- its residents complained about the noise, although it was still not ---- loud as the capital.
+= the more / nearly as
+- the most / almost so
+- more / by far
+- much more / far more
+- as much / as nearly
+! The + comparative ..., the + comparative. not nearly as ... as: ... kadar ... olmaktan çok uzak.
+# comp
+
+[4] Not only ---- pollen from flower to flower, but they also ---- the numbers of many garden pests under control.
+= do wasps carry / keep
+- wasps carry / keep
+- wasps do carry / keeping
+- have wasps carried / keeping
+- are wasps carried / kept
+! Cümle başındaki Not only devrik yapı ister: do + özne + V1. but also bölümü düz dizimlidir ve çekimli fiil alır: keep.
+# inv
+
+[5] On the slopes of the volcano ---- several villages, ---- inhabitants refuse to move despite the danger.
+= lie / whose
+- lies / their
+- do lie / who
+- are lain / which
+- they lie / whom
+! Yer bildiren öbek başa gelince fiil doğrudan öznenin önüne geçer (yardımcı fiil gelmez); gerçek özne "several villages" çoğuldur → lie. Köylerin sakinleri → whose.
+# inv
+
+@passage clz The first underground railway
+By the middle of the nineteenth century, the streets of London were so crowded {1} moving goods and people across the city had become painfully slow. The solution was as bold as it was simple: since there was no room for more traffic on the ground, it {2} be sent beneath it. The Metropolitan Railway, which opened in January 1863, was the first underground passenger railway in the world, and it carried tens of thousands of people {3} its very first day. The trains were pulled by steam locomotives, {4} the tunnels were often filled with smoke in spite of the openings made for ventilation. Passengers complained, yet they kept coming, because the journey was quick and cheap. In 1890, the first deep line with electric trains was opened, and the network {5} ever since.
+@end
+[3] 1
+= that
+- than
+- as
+- which
+- when
+! so + sıfat + that: o kadar kalabalıktı ki. Karşılaştırma olmadığı için than ve as gelmez.
+# conn
+
+[4] 2
+= would have to
+- had better to
+- might have
+- used to
+- is able to
+! Yerde yer yok → yerin altına gönderilmesi gerekecekti: would have to be sent. might have'den sonra been gerekirdi; used to eski alışkanlık bildirir.
+# modal
+
+[3] 3
+= on
+- at
+- to
+- of
+- with
+! Gün adları ve belirli günlerle on: on its very first day.
+# prep
+
+[4] 4
+= so
+- lest
+- as if
+- unless
+- in case
+! Buharlı lokomotif (neden) → dumanla dolan tüneller (sonuç): so. lest ve in case sonucu değil önlemi anlatır.
+# conn
+
+[4] 5
+= has been expanding
+- is expanded
+- was expanding
+- had expanded
+- would be expanding
+! ever since (o zamandan beri) → present perfect (continuous): genişleme hâlâ sürüyor.
+# tense
+
+@passage clz An accident in purple
+In 1856, an eighteen-year-old chemistry student called William Perkin spent part of his Easter holiday {1} to make quinine, a drug used against malaria, in his home laboratory in London. The experiment failed, {2} him with nothing but a dark sludge. While cleaning his flask with alcohol, however, he noticed that the liquid had turned a brilliant purple. At the time, dyes were obtained almost entirely {3} plants, insects and minerals, and purple was particularly costly. Perkin tested the substance on silk, found that it did not fade easily and, against the advice of his professor, left college to manufacture it. {4} Queen Victoria and the French empress had been seen wearing similar shades, the colour became a craze. The effects went far beyond fashion: the new dye industry trained generations of chemists and {5} helped to lay the foundations of modern drug research.
+@end
+[3] 1
+= trying
+- to try
+- tried
+- being tried
+- having tried
+! spend + zaman + Ving: vaktini ... -erek geçirmek. having tried öncelik bildirir, burada gereksizdir.
+# ger
+
+[3] 2
+= leaving
+- left
+- to leave
+- leaves
+- having been left
+! ", which left him with ..." → ", leaving him with ...": önceki olayın sonucu. left çekimli fiil olurdu ve bağlaç isterdi.
+# part
+
+[3] 3
+= from
+- by
+- into
+- with
+- about
+! obtain sth from: -den elde etmek. Edilgen fiilden sonra otomatik olarak by seçme; burada yapan değil kaynak söyleniyor.
+# prep
+
+[4] 4
+= Once
+- Unless
+- Although
+- Whereas
+- So that
+! Once + past perfect: -ince, -dikten sonra. Kraliçelerin bu rengi giymesi modayı başlatan olaydır; Although karşıtlık kurardı.
+# conn
+
+[4] 5
+= ultimately
+- previously
+- reluctantly
+- narrowly
+- seldom
+! Uzun vadeli son etki: ultimately (nihayetinde). previously zaman sırasını bozar; seldom katkıyı neredeyse yok sayar.
+
+@type sc
+[4] ----, sailors could estimate their latitude reasonably well long before they were able to determine their longitude.
+= By measuring the height of the Sun or the Pole Star
+- Having been measured from the deck of a ship
+- In order that the Sun should be visible at noon
+- As long as the Pole Star cannot be seen in the south
+- Despite they had no accurate maps of the oceans
+! By + Ving yöntemi bildirir ve öznesi (sailors) ana cümleyle aynıdır. "Having been measured" denizcilerin ölçüldüğünü söylerdi; şimdiki zamanlı "cannot be seen" geçmiş anlatıma uymaz.
+
+[4] So loud was the eruption of Krakatoa in 1883 ----.
+= that it was heard thousands of kilometres away
+- as it was heard on islands across the ocean
+- than any other sound recorded until that time
+- which destroyed many villages along the coast
+- because the volcano had been quiet for so long
+! So + sıfat + be + özne + THAT: öyle gürültülüydü ki. Başta So görünce that ara; than karşılaştırma sıfatı isterdi.
+
+[5] What surprised the researchers most was not that the participants slept badly in the laboratory ----.
+= but that one half of the brain stayed more alert than the other
+- although the rooms were just as quiet as their own bedrooms
+- so that they slept considerably better on the second or third night
+- than how quickly they became used to their new surroundings
+- or whether the noise outside would have woken them up
+! not that X but that Y: X değil Y. "not that" görüldüğünde cümlenin tamamlanması için paralel "but that" gerekir.
+
+[3] Although bicycles are the fastest means of transport over short distances in many cities, ----.
+= heavy traffic discourages many commuters from using them
+- they take up far less space than private cars do
+- they cause neither noise nor air pollution
+- more and more people have started cycling to work
+- cyclists often arrive at work earlier than drivers
+! Although karşıtlık ister: hızlı ↔ yine de çok kişi kullanmıyor. Öteki ifadeler bisikletin olumlu yönlerini sürdürüyor; karşıtlık yok.
+
+[5] Little did the inventors of recorded sound suspect ----.
+= that their machines would one day transform the music industry
+- because most people still preferred to listen to live music
+- which would make it possible to sell music to millions
+- so that musicians could be heard long after their death
+- than the music industry would be transformed by their machines
+! Little did X suspect that ...: X'in aklının ucundan bile geçmiyordu ki. suspect nesne ister; bunu yalnızca that cümleciği karşılıyor.
+
+[4] Football clubs that spend more than they earn may win trophies in the short term, ----.
+= but they are likely to face serious trouble sooner or later
+- so their rivals usually prefer to keep to a very strict budget
+- because they would have had to sell their best players
+- as if no trophy has ever been won by them before
+- unless their stadiums had been built at the time
+! "in the short term" → uzun vadedeki olumsuz sonuç: but ... sooner or later. Kısa vade/uzun vade karşıtlığı YDS'de sık kurulur.
+
+[4] ----, for most of the population was unable to read.
+= Medieval shop signs relied on pictures rather than words
+- Newspapers were sold in large numbers on every corner
+- Public libraries were among the busiest places in town
+- The notice on the town gate was understood by everyone
+- Letters became the most popular means of communication
+! Virgülden sonraki for = çünkü. Okuma bilmeme, resimli tabelaların nedeni olabilir; gazete, kitaplık, mektup ise okuryazarlık gerektirir.
+
+[4] Not until foreign traders had established permanent bases in the region ----.
+= did the local rulers begin to see them as a threat
+- the local rulers began to regard them as a threat
+- that the local rulers would consider them a threat
+- so the local rulers viewed them as a serious threat
+- when the local rulers realised that they were a threat
+! Not until + yan cümle (düz) + ana cümle devrik: did + özne + V1. that yalnızca "It was not until ... that" kalıbında gelir.
+
+[5] Given how little we remember of our dreams, ----.
+= it is surprising how much importance people attach to them
+- most of them occur during a particular stage of sleep
+- everyone probably dreams several times during the night
+- the brain is highly active while we are dreaming
+- nightmares are more common in children than in adults
+! Given how ...: ne kadar ... olduğu düşünülürse. Ana cümle bu bilgiden çıkan bir değerlendirme olmalı: az hatırlıyoruz ama çok önem veriyoruz. Diğerleri düşlerle ilgili bağımsız bilgiler.
+
+[4] Public health campaigns often fail ----.
+= not because people lack information but because habits are hard to change
+- although they have changed the behaviour of everyone they were aimed at
+- despite most people are already well aware of the risks that they are taking
+- so as to people continue to behave exactly as they did in the past
+- in case of the advice is ignored by those who need it most
+! not because X but because Y: X yüzünden değil, Y yüzünden. despite ve in case of isim alır, so as to V1 alır; bu yüzden cümleyle kurulmaları yanlıştır.
+
+[4] Some termites build mounds several metres high, ----.
+= inside which the temperature remains relatively stable
+- of which they are made of a mixture of soil and saliva
+- in that they are blind and only a few millimetres long
+- rather than the workers repair any damage immediately
+- so that their colonies had contained millions of insects
+! inside which = inside the mounds. "of which they are made of" edatı iki kez kullanıyor; rather than cümle değil paralel öge ister; in that "şu bakımdan ki" anlamı vermiyor.
+
+[3] ----; otherwise, the fabric may lose its colour within a few months.
+= The dye must be fixed with a suitable chemical
+- Natural dyes were gradually replaced by synthetic ones
+- The cloth has already been washed several times
+- Designers prefer bright colours to darker shades
+- Few people can tell natural dyes from synthetic ones
+! otherwise (aksi takdirde) → öncesinde bir gereklilik ya da öneri olmalı: must be fixed. Otherwise gördüğünde must, should, need ara.
+
+@type tr
+[4] Urban planners now recognise that building wider roads tends to attract more traffic rather than relieve congestion.
+= Şehir plancıları, daha geniş yollar yapmanın tıkanıklığı hafifletmek yerine genellikle daha fazla trafik çektiğini artık kabul etmektedir.
+- Şehir plancıları, tıkanıklığı hafifletmek için yaptıkları daha geniş yolların daha fazla trafik çekmemesine artık her zamankinden çok özen göstermektedir.
+- Şehir plancılarına göre, daha geniş yollar yapılmadığı sürece trafik artmaya devam edecek ve tıkanıklık hafiflemeyecektir.
+- Şehir plancıları, tıkanıklığı hafifletmenin en iyi yolunun daha geniş yollar yapmak olmadığını artık kanıtlamış bulunmaktadır.
+- Şehir plancıları, daha geniş yolların hem daha fazla trafik çektiğini hem de tıkanıklığı hafiflettiğini artık kabul etmektedir.
+! rather than relieve: hafifletmek yerine. tend to → genellikle, eğiliminde olmak. recognise burada "kabul etmek"; "kanıtlamak" değil.
+
+[5] Had it not been for the careful records kept by local doctors, the source of the epidemic might never have been identified.
+= Yerel doktorların tuttuğu özenli kayıtlar olmasaydı, salgının kaynağı belki de hiçbir zaman belirlenemeyecekti.
+- Yerel doktorlar özenli kayıtlar tutmadığı için, salgının kaynağı büyük olasılıkla hiçbir zaman belirlenemeyecektir.
+- Yerel doktorların tuttuğu özenli kayıtlar sayesinde, salgının kaynağı beklenenden çok daha kısa sürede belirlenmiştir.
+- Yerel doktorlar daha özenli kayıtlar tutmuş olsaydı, salgının kaynağı çok daha önce belirlenebilirdi.
+- Yerel doktorların tuttuğu kayıtlar pek özenli olmasa da, salgının kaynağı sonunda belirlenebilmiştir.
+! Had it not been for + isim: ... olmasaydı. might never have been V3: belki de hiç ... -meyecekti. Kayıtlar tutulmuş ve kaynak bulunmuştur; cümle bunu koşul yapısıyla söylüyor.
+
+[4] It is widely accepted that the printing press spread new ideas, but it also helped old errors to circulate more quickly than ever before.
+= Matbaanın yeni fikirleri yaydığı yaygın olarak kabul edilir, ancak matbaa eski yanlışların da hiç olmadığı kadar hızlı yayılmasına yardımcı olmuştur.
+- Matbaanın yeni fikirleri eski yanlışlardan çok daha hızlı yaydığı yaygın olarak kabul edilir, ancak bu görüşün tümüyle doğru olduğu söylenemez.
+- Yaygın kanının aksine matbaa, yeni fikirlerin yayılmasından çok eski yanlışların hiç olmadığı kadar hızlı dolaşmasına yardımcı olmuştur.
+- Matbaa sayesinde yeni fikirler hiç olmadığı kadar hızlı yayılmış, böylece yaygın olarak kabul edilen eski yanlışlar da düzeltilebilmiştir.
+- Matbaanın yeni fikirleri yaydığı kabul edilse de, eski yanlışların hâlâ yaygın olmasının başlıca nedeni yine matbaadır.
+! It is widely accepted that: yaygın olarak kabul edilir ki. more quickly than ever before: hiç olmadığı kadar hızlı. "Yaygın kanının aksine" contrary to popular belief olurdu; cümle ilk bilgiyi reddetmiyor.
+
+[4] The pianist is said to have practised for up to ten hours a day, even when he was suffering from severe pain in his hands.
+= Piyanistin, ellerinde şiddetli ağrılar çektiği zamanlarda bile günde on saate kadar çalıştığı söylenir.
+- Piyanist, günde en az on saat çalıştığı için ellerinde şiddetli ağrılar çektiğini söylemiştir.
+- Piyanistin, ellerindeki ağrılar dayanılmaz hâle gelene kadar günde on saat çalıştığı söylenir.
+- Piyanistin ellerindeki şiddetli ağrılara, günde on saate kadar çalışmasının yol açtığı söylenir.
+- Piyanist, ellerinde zaman zaman şiddetli ağrılar çekmesine rağmen günde on saatten fazla çalıştığını söylemiştir.
+! is said to have V3: ... -diği söylenir (söyleyen piyanist değil). up to ten: on saate kadar, en fazla on. even when: -diği zaman bile.
+
+[5] Only recently have scientists begun to appreciate the extent to which human activity has reduced the number of insects.
+= Bilim insanları, insan faaliyetlerinin böcek sayısını ne ölçüde azalttığını ancak son zamanlarda kavramaya başlamıştır.
+- Bilim insanları, böcek sayısının yalnızca insan faaliyetleri nedeniyle azaldığını son zamanlarda kavramaya başlamıştır.
+- Bilim insanları, insan faaliyetlerinin böcek sayısını azaltıp azaltmadığını ancak son zamanlarda araştırmaya başlamıştır.
+- Bilim insanları, insan faaliyetlerinin böcek sayısını ancak son zamanlarda azaltmaya başladığını kavramıştır.
+- Bilim insanları, insan faaliyetleri yüzünden azalan böcek sayısının önemini son zamanlarda daha iyi kavramaktadır.
+! Only recently + devrik: ancak son zamanlarda; bu zarf azalmayı değil kavramaya başlamayı niteliyor. the extent to which: ne ölçüde. appreciate: kavramak, değerini anlamak.
+
+[4] The more a country depends on a single export, the more severely it is affected by sudden changes in world prices.
+= Bir ülke tek bir ihraç ürününe ne kadar bağımlıysa, dünya fiyatlarındaki ani değişimlerden o kadar ağır etkilenir.
+- Bir ülke tek bir ihraç ürününe ne kadar bağımlı olursa olsun, dünya fiyatlarındaki ani değişimlerden etkilenmeyebilir.
+- Dünya fiyatlarındaki ani değişimler, ülkelerin tek bir ihraç ürününe giderek daha bağımlı hâle gelmesine neden olur.
+- Dünya fiyatlarındaki ani değişimlerden en ağır etkilenen ülkeler, birden çok ürün ihraç edemeyen ülkelerdir.
+- Tek bir ihraç ürününe bağımlı olan ülkeler, dünya fiyatlarındaki ani değişimlerden korunmanın yolunu bulmalıdır.
+! The more ..., the more ...: ne kadar ... -sa o kadar. "ne kadar ... olursa olsun" however/no matter how karşılığıdır. "en ağır" için the most severely gerekirdi.
+
+[4] Uyku yoksunluğunun etkileri, çoğu insanın sandığından çok daha ciddidir ve yalnızca hafta sonları daha uzun uyuyarak giderilemez.
+= The effects of sleep deprivation are far more serious than most people think and cannot be remedied merely by sleeping longer at weekends.
+- Most people think that the serious effects of sleep deprivation can easily be remedied merely by sleeping much longer at weekends.
+- The effects of sleep deprivation are so serious that most people cannot remedy them even if they sleep longer at weekends.
+- Although the effects of sleep deprivation are more serious than most people think, they can be remedied by sleeping longer at weekends.
+- Sleep deprivation has far more serious effects than most people think, especially on those who sleep longer only at weekends.
+! sandığından çok daha → far more ... than ... think. yalnızca ... -arak giderilemez → cannot be remedied merely by Ving. so ... that yapısı "o kadar ciddidir ki" olurdu.
+
+[4] Volkanik topraklar son derece verimli olduğundan, insanlar tehlikeye rağmen yüzyıllardır yanardağların yakınında yaşamaktadır.
+= As volcanic soils are extremely fertile, people have been living near volcanoes for centuries despite the danger.
+- Volcanic soils are so fertile that people have been living near volcanoes for centuries unaware of the danger.
+- Although volcanic soils are extremely fertile, people have avoided living near volcanoes for centuries because of the danger.
+- As people have been living near volcanoes for centuries despite the danger, volcanic soils have become extremely fertile.
+- As volcanic soils are extremely fertile, people who live near volcanoes have been in danger for centuries.
+! olduğundan → As/Since; yüzyıllardır yaşamaktadır → have been living for centuries; tehlikeye rağmen → despite the danger. "unaware of" (habersiz) Türkçe cümlede yok.
+
+[5] Haritaların tarafsız olduğu varsayılsa da, her harita onu çizenin neyi önemli bulduğunu yansıtır.
+= Although maps are assumed to be neutral, every map reflects what the person who drew it considered important.
+- Maps can be assumed to be neutral only if they reflect what everyone who uses them considers important.
+- Since every map reflects what the person who drew it considered important, it is wrong to assume that maps are neutral.
+- Although every map is assumed to reflect the views of the person who drew it, the most important ones are neutral.
+- It is assumed that a neutral map reflects only what the person who drew it considered to be important.
+! varsayılsa da → Although ... are assumed to be. neyi önemli bulduğu → what ... considered important. Since ile kurulan cümle karşıtlığı nedene çevirip "yanlıştır" yargısını ekliyor.
+
+[4] Şehrin ilk metro hattı, yapımına başlandıktan ancak yirmi yıl sonra hizmete açılabildi.
+= It was not until twenty years after its construction had begun that the city's first underground line could be opened.
+- It was only twenty years after its opening that the city's first underground line had to be completely rebuilt.
+- The city's first underground line could be kept in service for only about twenty years after its construction had begun.
+- The construction of the city's first underground line could begin only twenty years after it had been planned.
+- The city's first underground line was opened less than twenty years after its construction had begun.
+! ancak yirmi yıl sonra → not until twenty years after. Buradaki "ancak" gecikme bildirir; "less than twenty years" süreyi kısaltarak anlamı bozar.
+
+[4] Geleneksel sporların yok olmaması için genç kuşakların bu sporlara ilgi duymasını sağlamak gerekir.
+= It is necessary to ensure that younger generations take an interest in traditional sports so that these sports do not disappear.
+- Traditional sports will not disappear as long as younger generations continue to take an interest in them as they do now.
+- Traditional sports are disappearing because it has not been possible to make younger generations take an interest in them.
+- Younger generations need to take an interest in traditional sports only when these sports are about to disappear.
+- It is necessary for traditional sports to change so that younger generations do not lose their interest in them.
+! yok olmaması için → so that ... do not disappear (amaç). sağlamak gerekir → it is necessary to ensure. "as long as" amacı koşula çevirir ve ilginin zaten var olduğunu söyler.
+
+[5] Aşı karşıtlığını yalnızca bilgi eksikliğine bağlamak, sorunun kökeninde yatan güvensizliği göz ardı etmek anlamına gelir.
+= To attribute opposition to vaccines solely to a lack of information is to overlook the mistrust that lies at the root of the problem.
+- Opposition to vaccines is caused not only by a simple lack of information but also by a mistrust whose importance is often overlooked.
+- Those who oppose vaccines because of a lack of information overlook the mistrust that lies at the root of the problem.
+- To attribute opposition to vaccines solely to mistrust is to overlook the lack of information at the root of the problem.
+- To overcome the mistrust at the root of opposition to vaccines, one should not overlook the lack of information.
+! X'e bağlamak → attribute sth to; ... -mek anlamına gelir → To V1 is to V1. mistrust ile lack of information'ın yerlerini değiştiren cümleye dikkat: sözcükler aynı, iddia ters.
+
+@passage rd The map that shrank Africa
+When the Flemish geographer Gerardus Mercator published his world map in 1569, he was not trying to show how large countries were. He was trying to help sailors. The surface of a sphere cannot be flattened without being distorted in some way, and every mapmaker must therefore decide what to sacrifice. Mercator chose to preserve angles, so that a straight line on his map corresponded to a constant compass direction at sea. The price was size: the further a region lies from the equator, the larger it appears. Greenland looks about as big as Africa, although Africa is in fact some fourteen times larger.
+Long after it had ceased to be a tool for sailors alone, the map went on hanging on classroom walls, and from the 1970s onwards critics argued that it flattered Europe and North America at the expense of the tropics. Alternatives that show areas correctly were proposed, but these distort shapes instead, and none of them has satisfied everyone.
+Ironically, the old map has found a new home on our telephones. Because it keeps angles correct, street corners look as they do in reality when we zoom in, and most online map services have adopted a version of it. A tool designed for crossing oceans, it turns out, is equally good at guiding us to the nearest bakery.
+@end
+[3] According to the passage, Mercator's map was useful to sailors because ----.
+= it helped them to keep to a fixed direction at sea
+- it showed the exact distance between any two ports
+- it was the first to represent the Earth as a sphere
+- it described tropical coasts in greater detail than before
+- it was small enough to be carried easily on board
+! "a straight line on his map corresponded to a constant compass direction": düz çizgi = sabit pusula yönü. Uzaklık ve alan tam da bozulan ögelerdir.
+
+[4] It is understood from the first paragraph that all flat maps of the world ----.
+= inevitably misrepresent reality in some way
+- are based on the method developed by Mercator
+- show regions near the equator larger than they are
+- are intended mainly for people travelling by sea
+- have to be redrawn as geographers learn more
+! "cannot be flattened without being distorted in some way": cannot ... without çift olumsuzu = kaçınılmaz olarak bozulur → are bound to.
+
+[4] Critics since the 1970s have objected to Mercator's map because, in their view, it ----.
+= makes some parts of the world look more important than others
+- is too complicated to be understood by schoolchildren
+- gives a completely false idea of the shapes of tropical countries
+- was drawn by someone who had never visited the tropics
+- is no longer used by professional sailors
+! "flattered Europe and North America at the expense of the tropics": flatter = olduğundan iyi/büyük göstermek; at the expense of = -in aleyhine. Şekilleri bozan, önerilen yeni haritalardır.
+
+[5] Why does the author use the word "ironically" in the last paragraph?
+= A map once criticised as misleading is now part of everyday technology.
+- Modern telephones are less accurate than maps made in the sixteenth century.
+- Online maps have made it unnecessary for people to learn how to read a map.
+- Sailors have come to rely on the same services as people looking for a bakery.
+- Mapmakers have still not found a way of preserving angles on a flat surface.
+! Eleştirilen "old map" telefonlarda yeniden yaygınlaştı: beklenenin tersi. Metin telefonların doğruluğunu eski haritalarla karşılaştırmıyor.
+
+@passage rd When audiences learned to be silent
+Anyone who coughs during a slow movement at a classical concert today can expect disapproving looks. It is easy to assume that great music has always been heard in this respectful silence, but the habit is surprisingly recent. In many opera houses of the eighteenth century, the lights remained on, and people came as much to be seen as to listen. They talked, ate, played cards and visited one another's boxes, falling quiet only when a famous singer began a favourite aria. Applause in the middle of a symphony was not an insult; Mozart wrote proudly to his father about an audience in Paris that had clapped during a movement.
+In the course of the nineteenth century, attitudes gradually changed. Composers came to be regarded as geniuses whose works demanded complete attention, and public concerts attracted a growing middle class eager to demonstrate its good manners. Wagner had the auditorium darkened at Bayreuth, leaving the audience little to look at except the stage. By the early twentieth century, even clapping between movements was frowned upon.
+Some musicians now wonder whether silence has come at a price. Newcomers, they say, often stay away not because they dislike the music but because they are afraid of doing something wrong. Few would wish to bring back the card tables, yet a little less ceremony might do the concert hall no harm.
+@end
+[3] It is clear from the passage that many opera-goers in the eighteenth century ----.
+= regarded a performance as a social occasion
+- had to sit in the dark during the performance
+- applauded only when the performance was over
+- preferred not to be noticed by other people
+- cared more about composers than about singers
+! "came as much to be seen as to listen": dinlemek kadar görülmek için. Karanlık salon 19. yüzyılda Wagner'le geliyor.
+
+[4] The author refers to Mozart's letter in order to ----.
+= show that applause during a piece was once welcome
+- suggest that Mozart was annoyed by noisy listeners
+- prove that audiences in Paris knew a lot about music
+- explain why Mozart decided to write for the opera
+- illustrate how proud Mozart's father was of his son
+! "Applause ... was not an insult; Mozart wrote proudly": noktalı virgülden sonraki örnek öncekini kanıtlıyor. Gurur duyan babası değil Mozart'tır.
+
+[4] According to the passage, one reason why audiences became quieter was ----.
+= the wish of a social class to appear well behaved
+- the demand of famous singers for greater respect
+- the decision to hold concerts in smaller buildings
+- the fact that symphonies had become much shorter
+- the introduction of strict rules by opera houses
+! "a growing middle class eager to demonstrate its good manners" → görgülü görünme isteği. Metinde resmî kurallardan söz edilmiyor.
+
+[5] The author's attitude towards present-day concert customs can best be described as ----.
+= mildly critical
+- openly hostile
+- wholly indifferent
+- uncritically admiring
+- deeply pessimistic
+! "a little less ceremony might do ... no harm": might ve a little ile yumuşatılmış eleştiri. Tutum sorularında bu yumuşatıcılara bak; openly hostile aşırıdır.
+
+@passage rd Farmers underground
+Human beings began to farm about twelve thousand years ago. Ants were there long before us. The ancestors of today's leafcutter ants, which live in the warmer regions of the Americas, took up agriculture around fifty million years ago, and their descendants run operations of astonishing complexity.
+The leaves that the ants carry home in long processions are not, as observers once assumed, the food of the colony. They are cut into ever smaller pieces, chewed to a pulp and used to grow a fungus in underground chambers, and it is this fungus on which the young are fed. The relationship works both ways: the fungus is protected, fed and cleaned by the ants, and it can no longer survive without them. When a young queen leaves to found a colony of her own, she takes a small piece of it with her in her mouth, rather as a settler might carry a bag of seed.
+Like any farmer who grows a single crop, the ants are threatened by disease. A parasitic mould can destroy an entire garden. Many ants therefore carry on their bodies bacteria that produce substances which slow the growth of the mould. What interests medical researchers is that this method appears to have remained effective for millions of years, whereas some of our own antibiotics have begun to fail within decades.
+@end
+[3] According to the passage, the leaves collected by the ants are used ----.
+= as material on which their real food is grown
+- as building material for underground chambers
+- to feed the young queen when she leaves
+- to protect the colony against parasites
+- to attract other insects into the nest
+! "used to grow a fungus ... it is this fungus on which the young are fed": yaprak yiyecek değil, mantarın yetiştirildiği malzemedir.
+
+[4] The young queen is compared to a settler because both ----.
+= take along what they need to start producing food
+- leave home because food has become scarce there
+- travel great distances in order to find fertile land
+- depend on the help of those who are already there
+- run the risk of being attacked during the journey
+! settler → "a bag of seed", queen → "a small piece of it (the fungus)": ikisi de üretimi başlatacak şeyi yanında götürüyor. rather as: tıpkı ... gibi.
+
+[4] It can be inferred from the last paragraph that relying on a single crop ----.
+= makes both ants and human farmers vulnerable
+- allows the ants to do without the help of bacteria
+- enables a colony to grow faster than its rivals
+- is a habit that the ants have acquired recently
+- prevents mould from spreading in the garden
+! "Like any farmer who grows a single crop, the ants are threatened by disease": like any farmer → insan çiftçiler de aynı tehlikede.
+
+[5] Medical researchers are interested in the ants mainly because ----.
+= the defence they use does not seem to have lost its power over time
+- the mould that attacks their gardens also causes disease in humans
+- the fungus they grow could become a cheap source of food for people
+- their bodies are capable of resisting every known kind of infection
+- the bacteria they carry can be produced more cheaply than antibiotics
+! "appears to have remained effective for millions of years, whereas ... our own antibiotics have begun to fail": karşıtlık kalıcılık üzerine. "every known kind" gibi mutlak ifade metni aşar.
+
+@passage rd The volcano in the cornfield
+Geologists can rarely say that they have followed a volcano from its birth to its death. In February 1943, however, a farmer called Dionisio Pulido was in his cornfield in western Mexico when the ground in front of him split open, giving off smoke and a smell of rotten eggs. By the next morning, a cone several metres high stood where he had intended to sow his maize. A year later, it had risen to more than three hundred metres, and lava and ash were slowly burying the surrounding countryside.
+Paricutín, named after the nearest village, was not a particularly violent volcano, and its lava advanced so slowly that people had time to leave. Two settlements were lost, but nobody is known to have been killed by the lava itself; the few deaths connected with the eruption were caused by lightning. All that can be seen of the larger settlement today is the upper part of its church, rising out of a sea of black rock.
+For scientists, the event was a gift. For nine years they measured, photographed and sampled the growing mountain, and much of what textbooks say about small volcanoes of this kind rests on their notes. When the activity stopped in 1952, it stopped for good, since such volcanoes normally erupt only once. As for the farmer, he is said to have put up a sign before he left, announcing that the volcano was his property.
+@end
+[3] Paricutín is of special importance to scientists because ----.
+= they were able to observe it throughout its active life
+- it was the most violent volcano of the twentieth century
+- it has continued to erupt regularly since the 1940s
+- its appearance had been predicted by local geologists
+- it was the first volcano to be photographed from the air
+! "followed a volcano from its birth to its death" ve "For nine years they measured, photographed and sampled": doğumundan sönüşüne kadar izlendi. Metin onun pek şiddetli olmadığını söylüyor.
+
+[3] It is stated in the passage that the lava did not kill anyone because ----.
+= it moved slowly enough for people to get away
+- it flowed towards an area where nobody lived
+- the villagers had been warned a year earlier
+- it was stopped by the walls of a large church
+- the farmer had told everyone to leave at once
+! "its lava advanced so slowly that people had time to leave": so ... that → slowly enough for people to. İki yerleşim yok olduğuna göre lav boş araziye akmamış.
+
+[4] The author mentions the church in order to ----.
+= give an idea of how deeply the settlement was buried
+- show that the villagers returned after the eruption
+- explain why the settlement attracted so many visitors
+- prove that old buildings are stronger than new ones
+- criticise the authorities for not protecting the town
+! "All that can be seen ... is the upper part of its church": görünen tek şey kilisenin üst kısmı → geri kalan her şey lavın altında.
+
+[5] It can be inferred from the last paragraph that Paricutín ----.
+= is not expected to become active again
+- may still erupt at any time without warning
+- has never been fully studied by scientists
+- was sold by the farmer before he moved away
+- is growing more slowly than it did in the past
+! "it stopped for good, since such volcanoes normally erupt only once": for good = temelli, bir daha olmamak üzere. "iyilik için" diye çevirme.
+
+@passage rd An awkward distance
+A marathon is 42.195 kilometres long, a figure so odd that many runners must have wondered, usually somewhere around the thirty-fifth kilometre, who chose it. The race was created for the first modern Olympic Games, held in Athens in 1896. It was inspired by the legend of a messenger who ran from Marathon to Athens to announce a victory over the Persians and then dropped dead. Herodotus, our main source for the battle, says nothing of such a run, but the story was too good to ignore.
+At first, nobody worried about precision. The course in Athens was about forty kilometres long, and those of the next Games varied according to the roads available. In London in 1908, the organisers had the race start at Windsor Castle and finish in front of the royal box in the stadium, which produced the figure that we know today. There was no scientific reasoning behind it, and at the next two Games different distances were used. Only in 1921 did the international athletics federation adopt the London distance as the official standard.
+The story is a useful reminder that many of the rules that we treat as natural are the product of chance. Once records, training plans and hopes have been built around a number, however, it becomes almost impossible to change.
+@end
+[3] It is pointed out in the passage that the legend of the messenger ----.
+= is not mentioned by the main historical source for the battle
+- was made up by the organisers of the Games held in Athens
+- explains why the modern race is exactly 42.195 kilometres long
+- was soon forgotten after the first modern Olympic Games
+- describes a run from Athens to the camp of the Persians
+! "Herodotus, our main source for the battle, says nothing of such a run". Efsane yarışa ilham verdi ama bugünkü uzunluğu açıklamıyor.
+
+[3] Before 1921, the length of the Olympic marathon ----.
+= was not the same at all of the Games
+- was fixed at exactly forty kilometres
+- depended on the number of runners
+- was reduced because runners complained
+- was kept secret until the day of the race
+! "varied according to the roads available" ve "at the next two Games different distances were used". Atina için "about forty" deniyor, exactly değil.
+
+[4] The distance run in London in 1908 was determined by ----.
+= where the race was to begin and end
+- what doctors thought runners could endure
+- how far Marathon is from Athens
+- what the athletics federation had decided
+- how much time was available for the race
+! "had the race start at Windsor Castle and finish in front of the royal box ... which produced the figure": sayı başlangıç ve bitiş yerinden doğdu. Federasyonun kararı 1921'de.
+
+[5] What does the author want to emphasise through the example of the marathon?
+= Arbitrary decisions may become permanent once people have adapted to them.
+- Rules in sport should be based on scientific research, not on tradition.
+- Legends should not be allowed to influence modern sporting events.
+- Numbers that are easy to remember are more likely to become standards.
+- International federations ought to explain the reasons for their decisions.
+! Son paragraf: "the product of chance" (rastlantı) + "almost impossible to change" (kalıcı). Diğerleri yazarın dile getirmediği öneriler (should, ought to).
+
+@passage rd The box that shrank the world
+Few inventions look less exciting than the shipping container, a plain steel box with doors at one end. Yet it is hard to think of many that have done more to shape the modern economy. Until the middle of the twentieth century, goods travelled by sea much as they had for hundreds of years: sacks, barrels and crates were loaded one by one by large gangs of dockers. A ship could easily spend as long in port as at sea, and theft was common.
+In 1956, Malcom McLean, an American who had made his fortune in the trucking business, sent fifty-eight metal boxes from Newark to Houston on a converted oil tanker. His idea was not the box itself, since others had tried something similar, but the system: the same container could be moved from lorry to ship to train without ever being opened. Costs fell dramatically, although the full benefits came only after international standards for the size of containers had been agreed on in the following decade.
+Not everyone gained. Old ports in the centres of cities such as London and New York, too shallow or too cramped for the new ships, lost their trade to places with more space, and tens of thousands of dockers lost their jobs. For consumers, on the other hand, distance almost ceased to matter. Carrying a shirt across an ocean now adds only a few cents to its price.
+@end
+[3] It can be understood from the first paragraph that before the container, ----.
+= loading and unloading ships took a very long time
+- ships had to follow much longer routes than today
+- there were too few dockers to do all the work
+- goods were transported mainly by road and rail
+- ports were able to prevent most cases of theft
+! "loaded one by one" + "spend as long in port as at sea": limanda geçen uzun süre. Ekipler "large gangs" olduğuna göre işçi azlığı yok.
+
+[4] What was new about McLean's idea was that ----.
+= the same box could be used on different means of transport
+- goods were put into metal boxes for the very first time
+- oil tankers could be loaded faster than any other ship
+- containers were produced in many different sizes
+- goods could be checked at every stage of the journey
+! "not the box itself ... but the system: ... from lorry to ship to train": not X but Y kalıbında cevap Y'dedir. Kutuyu daha önce deneyenler vardı.
+
+[4] It can be inferred from the passage that the container system ----.
+= could not reach its full potential without common rules
+- was at first rejected by the owners of trucking companies
+- was developed by several countries working together
+- reduced costs only for companies based in America
+- had little effect until the end of the twentieth century
+! "the full benefits came only after international standards ... had been agreed on": only after = o olmadan tam yarar yok. following decade = 1960'lar.
+
+[4] London and New York are mentioned as examples of cities ----.
+= whose old ports suffered because of the new system
+- that were the first to build ports for containers
+- where dockers managed to protect their jobs
+- that lost their trade because of frequent theft
+- whose residents had to pay more for imported goods
+! "Not everyone gained" → kaybedenlere örnek: eski limanlar ticaretlerini daha geniş yerlere kaptırdı.
+
+@type dlg
+[3] Deniz: I can't believe how quiet your street is. You live right in the city centre!
+Oliver: ----
+Deniz: Didn't the shopkeepers protest about that?
+Oliver: They did at first, but now they have more customers than ever.
+= It was terribly noisy until the council closed it to cars.
+- That's why I pay so much rent for such a small flat.
+- You should come back on Saturday night and hear the music.
+- I know, but I'd still prefer to live closer to the sea.
+- Most of my neighbours are retired and rarely go out.
+! "Didn't the shopkeepers protest about that?" → that, esnafın itiraz edeceği bir karar olmalı: sokağın araçlara kapatılması.
+
+[4] Patient: I've been going to bed two hours earlier, but I just lie there staring at the ceiling.
+Doctor: ----
+Patient: So you want me to spend less time in bed, not more? That sounds strange.
+Doctor: It does, but your brain has to learn again that bed means sleep.
+= In that case, don't go to bed until you really feel sleepy.
+- Then we'd better start with a stronger sleeping pill.
+- Perhaps you should drink less coffee in the afternoon.
+- How long have you been suffering from this problem?
+- You ought to go to bed even earlier for a week or so.
+! Hastanın özeti "less time in bed" → doktor daha geç yatmasını önermiş. "even earlier" bunun tam tersi.
+
+[4] Interviewer: You perform on a violin that is over three hundred years old. Does it really sound better than a modern one?
+Violinist: ----
+Interviewer: Then why do you keep playing it?
+Violinist: Because I play differently when I hold it. Perhaps that's where the magic lies.
+= I doubt that I could tell them apart with my eyes closed.
+- Without a doubt; no modern instrument can even come close to it.
+- Yes, and that is why so many collectors would like to buy it.
+- It does, although it has to be repaired by an expert every year.
+- It was lent to me by a foundation that supports young musicians.
+! "Then why do you keep playing it?" → sesinin daha iyi olmadığını kabul etmiş olmalı. tell apart: ayırt etmek.
+
+[3] Mert: These carpets are beautiful, but how can I be sure that they were made by hand?
+Shop owner: ----
+Mert: Oh, I see. The pattern is just as clear there, and the knots aren't perfectly even.
+Shop owner: Exactly. A machine would never make those tiny mistakes.
+= Turn one of them over and have a look at the back.
+- Compare our prices with those of the other shops.
+- The wool has been dyed only with natural colours.
+- My family has been in this business for sixty years.
+- We can send it to your address free of charge.
+! "The pattern is just as clear there" → there bir yere gönderme yapıyor: halının arkası.
+
+[4] Coach: You ran brilliantly for thirty kilometres. What happened after that?
+Runner: ----
+Coach: I told you not to get carried away by the crowd. You can't win a marathon in the first hour.
+Runner: I know. Next time I'll stick to the plan.
+= I paid the price for starting much faster than we'd agreed.
+- My shoes were new, and my feet began to hurt badly.
+- I couldn't find anyone handing out water on the route.
+- I'd saved my energy for the end, but it was too late.
+- It got so hot that several of the runners had to give up.
+! "You can't win a marathon in the first hour" ve "stick to the plan" → plandan hızlı başlamış. Enerjisini sona saklamak bunun tersidir. get carried away: kendini kaptırmak.
+
+[4] Elif: Our apple trees have hardly any fruit this year, although they were covered in blossom in spring.
+Gardener: ----
+Elif: We did, actually, because of the greenfly. Could that be the reason?
+Gardener: Very likely. The chemicals probably killed the bees as well.
+= Did you by any chance spray them while they were in flower?
+- Was there a late frost in your area at the end of April?
+- Have you been watering them regularly since the summer began?
+- Did you remember to cut the branches back last winter?
+- Have you ever thought of planting a different kind of apple?
+! "We did" → Did you ...? sorusu; "The chemicals" ve "killed the bees" → çiçekteyken ilaçlama. Dal budama da "Did you" ile soruluyor ama kimyasalla ilgisi yok.
+
+[5] Curator: We've decided not to include the sixteenth-century map in the exhibition.
+Journalist: But surely it's the most famous item in your collection!
+Curator: ----
+Journalist: I see. So visitors will have to make do with a copy?
+Curator: Yes, but a very good one, and at least the original will still be here in a hundred years.
+= It is, which is why we can't risk exposing it to light for months.
+- That's true, but we have recently sold it to a private collector abroad.
+- It was, until we found out that it had actually been drawn much later.
+- It may be, but it has little to do with the theme of the exhibition.
+- Perhaps, but most of our visitors are more interested in paintings.
+! "the original will still be here in a hundred years" → amaç özgün haritayı korumak. Konuyla ilgisi olmasaydı kopyası da sergilenmezdi; satılmış olsa "still be here" denemezdi. make do with: ile idare etmek.
+
+[4] Tom: The city wants to put a tax on sugary drinks. It's just another way of taking our money.
+Selin: ----
+Tom: Really? I assumed that people would simply pay more and carry on as before.
+Selin: Some do, but producers often react too, by putting less sugar in their drinks.
+= Maybe, but in several places sales have fallen after such a tax.
+- I agree; people should be free to drink whatever they like.
+- The money will be spent on new sports centres for schools.
+- You're right, and fruit juice contains a lot of sugar as well.
+- I gave them up years ago, so it won't make any difference to me.
+! Tom'un "Really? I assumed that people would ... carry on as before" tepkisi → Selin tüketimin gerçekten azaldığını söylemiş olmalı.
+
+@type rst
+[4] The stadium was nowhere near as full as the organisers had hoped.
+= The number of spectators fell far short of the organisers' expectations.
+- The stadium was almost as full as the organisers had expected it to be.
+- The organisers had hoped that the stadium would not be completely full.
+- More spectators came to the stadium than the organisers had expected.
+- The organisers had hoped to find a stadium that was nearer to the centre.
+! nowhere near as ... as: ... kadar ... olmaktan çok uzak. fall short of expectations: beklentinin altında kalmak. near sözcüğü burada uzaklıkla ilgili değil.
+
+[4] It never occurred to the researchers that the insects might be able to recognise human faces.
+= The possibility that the insects could recognise human faces did not cross the researchers' minds.
+- The researchers were able to prove that the insects could not recognise human faces.
+- The researchers did not believe those who claimed that the insects could recognise human faces.
+- The researchers considered it unlikely that the insects would be able to recognise human faces.
+- The researchers never had the chance to find out whether the insects recognised human faces.
+! It never occurred to X that: X'in aklına hiç gelmedi (= did not cross X's mind). "considered it unlikely" ise akla gelmiş ama olası bulunmamış demektir.
+
+[5] The mayor could have done without another strike just before the elections.
+= Another strike just before the elections was the last thing the mayor needed.
+- The mayor managed to prevent another strike just before the elections.
+- The mayor carried on as usual despite another strike just before the elections.
+- The mayor could have won the elections if there had not been another strike.
+- The mayor should have put an end to the strike before the elections took place.
+! could have done without: olmasa daha iyi olurdu, hiç gereği yoktu (istenmeyen olay gerçekleşti). Görünüşe bakıp "onsuz yapabildi" diye çevirme.
+
+[4] Not all of those who sleep badly are necessarily ill.
+= Sleeping badly is not always a sign of illness.
+- None of those who sleep badly can be considered ill.
+- Those who are ill do not necessarily sleep badly.
+- Most of those who sleep badly will become ill.
+- People who are not ill rarely sleep badly.
+! Not all ... necessarily: hepsi ille de ... değildir (kısmi olumsuzluk). "Those who are ill do not necessarily sleep badly" yönü tersine çeviriyor: hastadan uykuya.
+
+[4] The composer would sooner destroy a score than publish one he was not satisfied with.
+= When unhappy with a score, the composer preferred getting rid of it to publishing it.
+- The composer destroyed most of his scores soon after they had been published.
+- The composer soon regretted having destroyed the scores that he was not satisfied with.
+- The composer was not satisfied with a score until it had finally been published.
+- The composer published several scores that he should have destroyed much sooner.
+! would sooner V1 than V1 = would rather (prefer Ving to Ving): -mektense -meyi yeğlemek. sooner burada zaman bildirmez; soon ve much sooner içeren cümleler bu yanılgıya oynuyor.
+
+[3] Had the villagers not been warned in time, the eruption would have cost many lives.
+= The eruption did not cost many lives because the villagers were warned in time.
+- The eruption cost many lives because the villagers were not warned in time.
+- Although the villagers were warned in time, the eruption cost many lives.
+- If the villagers are warned in time, the eruption will not cost many lives.
+- The villagers should have been warned that the eruption would cost many lives.
+! 3. tip koşul gerçeğin tersini anlatır: uyarılmasalardı ... olurdu → uyarıldılar, çok can kaybı olmadı. Koşulu gerçeğe çevirirken iki tarafın da olumlu/olumsuzunu değiştir.
+
+[5] The new ring road has, if anything, made the traffic worse.
+= Far from improving the traffic, the new ring road may have had the opposite effect.
+- The traffic would have become even worse if the new ring road had not been built.
+- The new ring road has made the traffic worse than anything else could have done.
+- If the traffic gets any worse than it already is, another new ring road will have to be built.
+- Nothing but a new ring road could have prevented the traffic from getting worse.
+! if anything: olsa olsa, hatta tam tersine. Beklenen iyileşme olmamış, belki de kötüleşmiş. anything ya da if içeren cümleler sözcük benzerliği tuzağıdır.
+
+[4] Many a skilled weaver was forced to look for other work when power looms were introduced.
+= The introduction of power looms left a large number of skilled weavers in need of a new job.
+- Only the most skilled weavers were able to keep their jobs after power looms were introduced.
+- Many weavers had to acquire new skills so that they could work with power looms.
+- A skilled weaver could easily find other work thanks to the introduction of power looms.
+- Many skilled weavers introduced power looms because they were forced to work faster.
+! many a + tekil isim + tekil fiil = many + çoğul isim. was forced to: zorunda kaldı. "Only the most skilled" ayrımı asıl cümlede yok.
+
+@type pc
+[4] Sleep is sometimes thought of as a period during which the brain simply switches off. ---- During some stages, it is almost as active as when we are awake, sorting through the experiences of the day and strengthening important memories. This helps to explain why students who stay up all night before an examination often remember less than they had hoped.
+= Its electrical activity, however, tells a very different story.
+- Most adults need between seven and nine hours of sleep every night.
+- As a result, people who sleep badly tend to feel tired during the day.
+- For this reason, many students prefer to study late in the evening.
+- Those who wake up at night often find it hard to fall asleep again.
+! "simply switches off" ↔ "almost as active as when we are awake": arada karşıtlık (however) gerekir. its ve sonraki it, brain sözcüğüne gidiyor.
+
+[4] In the decades after Gutenberg, printing spread across Europe with remarkable speed. Books that had once taken months to copy by hand could now be produced in hundreds of identical copies. ---- Scholars in distant cities could refer to the same page, compare the same diagrams and point out the same mistakes.
+= This uniformity proved to be as important as the increase in quantity.
+- Gutenberg himself, however, made little profit from his invention.
+- Many manuscripts, by contrast, were decorated with gold and bright colours.
+- Most of the first printed books were religious works written in Latin.
+- Paper had reached Europe from the Islamic world several centuries before.
+! "identical copies" → This uniformity → "the same page ... the same diagrams". this + özet isim, boşluğu öncesine bağlayan en güçlü ipucudur.
+
+[4] ---- In the 1960s, the writer Jane Jacobs argued that streets are kept safe not primarily by the police but by the people who use them. Shopkeepers, neighbours and passers-by, she wrote, act as "eyes on the street". From this point of view, an empty square with perfect lighting may be more dangerous than a crowded, untidy one.
+= What makes a city safe is not always what we expect.
+- Street lighting was first introduced in the seventeenth century.
+- The police, on the other hand, do not share this view.
+- Shops in small towns, for example, tend to close earlier.
+- She was also opposed to building a motorway through the city.
+! Giriş cümlesi genel olmalı ve sonuçtaki şaşırtıcı karşılaştırmayı hazırlamalı. on the other hand, for example, She ve also öncesinde bir şey ister, paragrafı başlatamaz.
+
+[5] In almost every sport, home teams win more often than visiting ones. The most obvious explanation is that the players are encouraged by the crowd, while their opponents are tired out by the journey. ---- When football matches had to be played in empty stadiums during the pandemic, visiting teams were given fewer yellow cards than usual, and the home advantage shrank in many leagues.
+= Yet the crowd may influence the referee as much as it does the players.
+- Some visiting teams therefore arrive in the city a day before the match.
+- Supporters usually sing even louder when their team is about to lose.
+- Basketball is played indoors, so the weather has no effect on the result.
+- Yellow cards were used for the first time at the World Cup held in 1970.
+! Sonraki kanıt "yellow cards": kartı hakem gösterir → seyircinin hakeme etkisi. Yet, "most obvious explanation"a ikinci bir açıklama ekliyor.
+
+[4] Wool and silk had been dyed blue in Europe for centuries with woad, a plant that gives only a small amount of colour. In the sixteenth century, ships began to bring indigo from India in large quantities. ---- Alarmed woad growers persuaded the authorities in several countries to ban it as "the devil's dye". The bans were widely ignored, however, and by the eighteenth century woad had lost the battle.
+= It contained the same dye in a far more concentrated form.
+- Blue is still the favourite colour of people in many countries.
+- Indigo was later used to colour the first pairs of jeans.
+- Many other plants can also be used to dye wool and silk.
+- The voyage from India to Europe took at least several months.
+! Çivitotu üreticilerini neyin telaşlandırdığı boşlukta olmalı: rakip boya çok daha güçlü. It → indigo; "only a small amount of colour" ile karşıtlık kuruyor.
+
+[5] Vaccination is, in a sense, a victim of its own success. Diseases such as polio and diphtheria, which once terrified parents, have almost disappeared from many countries. ---- A rare side effect, by contrast, is reported at once and remembered for years. It is hardly surprising, then, that some people come to fear the vaccine more than the disease.
+= As a result, few people today have any idea of how dreadful they were.
+- Polio, for instance, can be prevented by a few drops of vaccine.
+- Side effects, on the other hand, have become more frequent than ever.
+- Doctors have therefore begun to develop vaccines against other diseases.
+- In poorer countries, however, clean water is still the most urgent need.
+! "by contrast ... remembered for years" → boşlukta "unutulmuş" olan bir şey gerekir: hastalıkların korkunçluğu. they → polio and diphtheria.
+
+[4] People who are asked to sing often say that they are "tone-deaf". True tone-deafness, however, is a rare condition in which a person cannot tell one melody from another. ---- What they lack is usually not a musical ear but practice in controlling their voice.
+= Most of those who sing badly can hear that they are out of tune.
+- It tends to run in families and can hardly be improved by training.
+- People with this condition rarely take pleasure in going to concerts.
+- Even some professional musicians have suffered from this condition.
+- Singing in a choir has been shown to improve people's mood.
+! "What they lack is usually not a musical ear": they, kulağı sağlam ama kötü söyleyen kişiler. Gerçek hastalığı anlatan cümleler "not a musical ear" ile çelişir.
+
+@type irr
+[4] (I) In medieval Europe, pepper was valued so highly that it was sometimes used to pay rents and taxes. (II) It had to be carried thousands of kilometres from southern India, passing through the hands of many merchants on the way. (III) Each of them added a profit, so that the price had multiplied by the time it reached the consumer. (IV) Pepper loses much of its flavour soon after it has been ground. (V) It was partly to avoid these middlemen that the Portuguese began to search for a sea route to Asia.
+= IV
+! II merchants → III Each of them → V these middlemen: aracılar zinciri. IV karabiberin mutfaktaki özelliğine geçiyor.
+
+[4] (I) Fireflies produce light by means of a chemical reaction in their abdomen. (II) Beetles, the group to which they belong, include more species than any other group of insects. (III) Unlike an ordinary light bulb, a firefly wastes almost no energy as heat in this process. (IV) The flashes are used mainly to attract a mate, and each species has its own pattern. (V) The females of some species, however, imitate the pattern of others in order to lure the males and eat them.
+= II
+! III'teki "this process" → I'deki "chemical reaction". II böcek sınıflandırmasına geçerek bu bağı koparıyor; "they" zamiri bağ varmış izlenimi veriyor.
+
+[5] (I) When Central Park was planned in the 1850s, much of the site consisted of rock and swamp. (II) Nearly everything that looks natural there today, from the lakes to the winding streams, was carefully designed. (III) Workers moved huge quantities of earth and planted hundreds of thousands of trees and shrubs. (IV) The result was so convincing that many visitors believe they are walking through what is left of the original landscape. (V) By that time, New York had long been the largest city in the United States.
+= V
+! Konu parkın doğal görünen ama yapay olması. "The result" → II–III'teki tasarım ve çalışma. V "By that time" ile bağlı görünse de şehrin nüfusuna geçiyor.
+
+[4] (I) Some mapmakers have deliberately included places that do not exist. (II) Such traps make it possible to prove that a rival has copied their work. (III) In the 1930s, for instance, an American company placed an invented town called Agloe on its map of New York State. (IV) Many walkers still prefer paper maps because they do not depend on a battery. (V) When a shop of that name was later opened on the spot, the imaginary town became, for a while, a real one.
+= IV
+! V'teki "that name" ve "the imaginary town" → III'teki Agloe. IV kâğıt haritaların kullanışlılığından söz ederek öyküyü ikiye bölüyor.
+
+[5] (I) At the beginning of the nineteenth century, composers had no precise way of telling performers how fast a piece should be played. (II) They relied on Italian words such as allegro, which different musicians understood differently. (III) Italian opera was also extremely popular in many of the capitals of northern Europe. (IV) The metronome, patented by Maelzel in 1815, seemed to solve this problem, and Beethoven was among the first composers to use it. (V) Some of the speeds that he marked, however, are so fast that musicians still argue about whether his device was working properly.
+= III
+! IV'teki "this problem" → I–II'deki belirsiz tempo sorunu. III yalnızca "Italian" sözcüğüyle bağlı görünüyor; konu opera değil, hız.
+
+[4] (I) In April 2010, an eruption beneath a glacier in Iceland brought air traffic over much of Europe to a halt. (II) The eruption itself was not especially large. (III) Iceland obtains almost all of its electricity from water power and geothermal sources. (IV) What made it so disruptive was the fine ash that it produced, which was carried towards Europe by the wind. (V) As such particles can melt inside jet engines, airlines had no choice but to cancel around 100,000 flights.
+= III
+! II "not especially large" → IV "What made it so disruptive": zıtlık zinciri; it = the eruption. III ülkenin elektrik üretimine geçiyor.
+
+[4] (I) In the early twentieth century, goitre, a swelling of the thyroid gland, was common in the Alps and around the Great Lakes of North America. (II) Salt was for centuries one of the most heavily taxed goods in Europe. (III) The cause was a lack of iodine, which is plentiful in the sea but scarce in the soil of such regions. (IV) Instead of trying to change people's diets, health authorities had tiny amounts of it added to something that almost everyone used: table salt. (V) After iodised salt had been introduced, the condition became far less common.
+= II
+! III'teki "The cause" ve "such regions" doğrudan I'e bağlanıyor. II'deki "salt" sözcüğü IV–V'i çağrıştırdığı için tuzaktır; konu vergi değil, hastalık.

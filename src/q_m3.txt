@@ -1,0 +1,688 @@
+@set m3
+@type voc
+[3] The sudden ---- of the disease, which may strike within hours of infection, leaves doctors very little time to intervene.
+= onset
+- remedy
+- scarcity
+- immunity
+- heritage
+! onset: (hastalık, kış vb. için) başlangıç, baş gösterme. "may strike within hours" ipucu hızlı başlamayı anlatır. remedy: çare, scarcity: kıtlık, immunity: bağışıklık, heritage: miras.
+
+[4] The architect's plans were admired for their originality but rejected as ----, since no material available at the time could have supported such a wide roof.
+= unfeasible
+- unanimous
+- negligible
+- inevitable
+- contagious
+! "no material ... could have supported" → uygulanması olanaksız: unfeasible. unanimous: oy birliğiyle alınan, negligible: önemsiz, inevitable: kaçınılmaz, contagious: bulaşıcı.
+
+[5] The court ruled that the documents had been obtained illegally and therefore could not be used to ---- the charges against the accused.
+= substantiate
+- inhabit
+- evacuate
+- forfeit
+- cultivate
+! substantiate a charge/claim: bir suçlamayı ya da iddiayı kanıtla desteklemek. inhabit: ikamet etmek, evacuate: tahliye etmek, forfeit: (hakkını) kaybetmek, cultivate: yetiştirmek, geliştirmek.
+
+[4] The two dialects differ only ---- in grammar, but their vocabularies have so little in common that speakers often struggle to understand each other.
+= marginally
+- drastically
+- reluctantly
+- unanimously
+- simultaneously
+! "only" ve "but" birlikte gramer farkının küçük olduğunu gösterir: marginally (az miktarda). drastically tam tersini söyler ve "only" ile uyuşmaz; reluctantly: isteksizce, simultaneously: eş zamanlı olarak.
+
+[4] Economists were slow to ---- the idea that people often make irrational financial decisions, but most of them now accept it.
+= come round to
+- make up for
+- get away with
+- run out of
+- look down on
+! come round to an idea: başta karşı çıkılan bir fikri zamanla benimsemek. "slow to ... but now accept" ipucu verir. make up for: telafi etmek, get away with: yanına kâr kalmak, run out of: tükenmek, look down on: hor görmek.
+
+[3] Oil prices rose so sharply that many small firms were forced to ---- their plans for expansion until the market recovered.
+= put off
+- carry out
+- hand down
+- take after
+- show off
+! "until the market recovered" erteleme anlamı ister: put off. carry out: uygulamak, hand down: (nesilden nesile) aktarmak, take after: birine çekmek, show off: gösteriş yapmak.
+
+@type grm
+[4] Charles Darwin ---- his theory of natural selection for almost twenty years when a letter from Alfred Russel Wallace ---- him to make it public in 1858.
+= had been developing / prompted
+- has been developing / prompts
+- would develop / has prompted
+- was developing / had prompted
+- developed / would prompt
+! Geçmişteki bir ana (1858) kadar süregelen iş: past perfect continuous + for; o anda gerçekleşen kısa olay: past simple. "for almost twenty years when" ikilisi bu kalıbın imzasıdır.
+# tense
+
+[4] The Phoenicians ---- their alphabet entirely from scratch, for several of its letters clearly ---- signs used earlier in Egypt and Sinai.
+= cannot have invented / resemble
+- must have invented / resemble
+- need not have invented / had resembled
+- should not invent / resembled
+- may not invent / have resembled
+! Kanıta dayalı olumsuz çıkarım: cannot have V3 (icat etmiş olamazlar). Harfler bugün de incelenebildiği için "resemble". must have invented, "for" ile verilen kanıtla çelişir.
+# modal
+
+[4] The diamonds found in the region are thought ---- deep in the Earth's mantle and ---- to the surface by volcanic eruptions millions of years ago.
+= to have formed / to have been carried
+- to form / to be carried
+- having formed / having been carried
+- to be formed / to carry
+- to have been formed / to have carried
+! are thought + geçmişte olmuş iş ("millions of years ago") → perfect infinitive. Elmaslar yüzeye "taşınır" (by volcanic eruptions) → to have been carried. to be carried şimdiki/genel zamandır, geçmiş zaman ifadesiyle uyuşmaz.
+# passive
+
+[4] ---- anaesthesia, surgeons ---- able to perform the long and delicate operations that are now regarded as routine.
+= But for / would not be
+- Without / had not been
+- Despite / would not be
+- Instead of / were not
+- Owing to / will not be
+! But for + isim: -masaydı, olmasa (= If it were not for). Bugünkü duruma aykırı koşul → would not be. Without anlamca uygundur ama "had not been" koşul cümlesinin sonucunda kullanılamaz.
+# cond
+
+[4] Latin, from ---- the Romance languages developed, survives in many legal terms, the meanings of ---- are rarely obvious to people outside the profession.
+= which / which
+- that / which
+- which / whose
+- what / them
+- where / those
+! Edattan sonra "that" gelmez → from which. "the meanings of which" = whose meanings; "of whose" ise arkasından isim ister. them ve those bağlaç görevi görmez, iki cümleyi virgülle bağlayamaz.
+# rel
+
+[4] ---- by the architect Sinan in the sixteenth century, the Selimiye Mosque in Edirne has a vast dome ---- on eight massive pillars.
+= Designed / resting
+- Designing / rested
+- Having designed / to rest
+- To design / rests
+- Being designed / to be rested
+! Cami tasarlanır → pasif kısaltma: Designed. Kubbe ayakların üzerinde durur → which rests → resting. "Designing" ve "Having designed" aktif olduğundan camiyi tasarlayan kişi gibi gösterir.
+# part
+
+[3] The new law, which is aimed ---- reducing tax evasion, has met ---- fierce opposition from large corporations.
+= at / with
+- to / by
+- for / against
+- on / from
+- in / to
+! be aimed at + Ving: -i hedeflemek; meet with opposition: muhalefetle karşılaşmak. "by" ancak edilgen yapıda (has been met by) gelebilirdi.
+# prep
+
+[4] The treatment has proved effective in most patients; ----, it should not be given to pregnant women ---- its safety has been confirmed by further trials.
+= nevertheless / until
+- therefore / unless
+- moreover / once
+- for example / as soon as
+- in other words / although
+! Etkili ↔ yine de verilmemeli: nevertheless. "Güvenliği doğrulanana kadar": until. "unless" tek başına uygun görünür ama "therefore" etkili olmasından verilmemesi sonucunu çıkarır, bu mantıksızdır.
+# conn
+
+[3] ---- of the two theories explains all of the observations, so researchers are now looking for ---- that does.
+= Neither / one
+- Either / another
+- Both / ones
+- Each / it
+- None / other
+! İki şeyin ikisi de değil: neither of the two + tekil fiil. "one that does" = a theory that explains them. Either ya da Each olursa kuram zaten yeterlidir ve "so" anlamsız kalır; none ikiden fazlası için kullanılır.
+# quant
+
+[5] Only when physicians began to dissect human bodies systematically ---- how inaccurate many of the ancient descriptions of anatomy ----.
+= did they realise / were
+- they realised / had been
+- do they realise / were
+- had they realised / are
+- they did realise / would be
+! Only when + yan cümle başa gelince devriklik ANA cümlede olur: did they realise. Dolaylı soruda ise düz sıra korunur (how inaccurate ... were). "they realised" devrik olmadığı için elenir; "do they realise" zaman uyumunu bozar.
+# inv
+
+@passage clz The periodic table
+By the middle of the nineteenth century, chemists had identified around sixty elements, but they lacked a convincing way of {1} them. In 1869, the Russian chemist Dmitri Mendeleev arranged the known elements in order of increasing atomic weight and noticed that similar properties recurred {2} regular intervals. What set his table apart from earlier attempts was his willingness to leave gaps in it. {3} forcing every known element into a neat pattern, he claimed that the empty spaces belonged to substances that {4} yet, and he even predicted some of their properties. Many of his colleagues were sceptical at first. When gallium was isolated in 1875, {5}, its characteristics matched his predictions so closely that doubts about the table began to fade.
+@end
+[3] 1
+= classifying
+- imitating
+- dissolving
+- concealing
+- exhausting
+! Sonraki cümlede elementleri sıraladığı anlatılıyor → classify: sınıflandırmak. imitate: taklit etmek, dissolve: çözmek/eritmek, conceal: gizlemek, exhaust: tüketmek.
+
+[3] 2
+= at
+- on
+- from
+- among
+- towards
+! at regular intervals: düzenli aralıklarla. Kalıp olarak ezberlenmeli.
+# prep
+
+[4] 3
+= Rather than
+- Owing to
+- In addition to
+- By virtue of
+- In case of
+! Boşluk bırakmaya razı olması, her elementi zorla yerleştirmenin zıddıdır: Rather than + Ving (-mek yerine). In addition to iki çelişen işi birlikte yaptığını söylerdi; Owing to ve By virtue of neden bildirir.
+# conn
+
+[4] 4
+= had not been discovered
+- had not discovered
+- have not discovered
+- will not be discovered
+- were not discovering
+! Maddeler "keşfedilir" → passive; "claimed ... yet" o ana kadarki durumu geçmişten anlatır → past perfect. "will not be discovered" ise "yet" ile bu anlamı vermez.
+# passive
+
+[3] 5
+= however
+- therefore
+- moreover
+- otherwise
+- for instance
+! Önce kuşku, sonra tahminlerin doğru çıkması: zıtlık → however. therefore neden-sonuç, moreover ekleme bildirir.
+# conn
+
+@passage clz The bystander effect
+It seems reasonable to assume that a person in trouble is more likely to be helped when many people are present. Psychologists have found, however, that the opposite is often the {1}. The phenomenon, known as the bystander effect, attracted attention after a young woman {2} in New York in 1964 and newspapers claimed that dozens of witnesses had done nothing. These reports later {3} to be greatly exaggerated, but the question they raised was a real one. In experiments, participants who believed that they were alone reacted quickly to an emergency, {4} those who thought that others were also aware of it tended to hesitate. One explanation is that responsibility is divided among everyone present, so that each person expects someone else to act. For this reason, experts advise victims {5} directly to one individual instead of shouting for help in general.
+@end
+[3] 1
+= case
+- cause
+- excuse
+- cure
+- aim
+! the opposite is the case: durum bunun tam tersidir. cause: neden, excuse: bahane, cure: tedavi, aim: amaç; hiçbiri bu kalıba girmez.
+
+[3] 2
+= was murdered
+- had murdered
+- has been murdered
+- would be murdered
+- was murdering
+! "in 1964" belirli geçmiş → past simple; kadın eylemden etkilenen kişidir → passive. Belirli geçmiş tarihle present perfect kullanılmaz.
+# tense
+
+[4] 3
+= turned out
+- set out
+- broke out
+- carried out
+- held out
+! turn out to be: sonradan ... olduğu anlaşılmak. set out: yola koyulmak, break out: (savaş, yangın) patlak vermek, carry out: uygulamak, hold out: dayanmak.
+
+[3] 4
+= whereas
+- as though
+- so that
+- unless
+- in case
+! alone → quickly ↔ others → hesitate: iki grup karşılaştırılıyor → whereas (oysa).
+# conn
+
+[4] 5
+= to appeal
+- appealing
+- appealed
+- having appealed
+- to be appealed
+! advise + kişi + to V1. Nesne (victims) yoksa advise + Ving olur; tuzak budur. Kurban seslenen kişi olduğu için aktif kalır.
+# ger
+
+@type sc
+[4] ----, large areas of the ocean floor are less precisely mapped than the surface of Mars.
+= Although they lie on our own planet
+- Because they are visited by countless expeditions
+- As soon as more accurate instruments are designed
+- Provided that governments agree to share their data
+- So that marine life can be protected from mining
+! Kendi gezegenimizde olması ↔ Mars'tan daha az bilinmesi: beklenmedik karşıtlık → Although. "sayısız keşif gezisi" az bilinmenin nedeni olamaz; "provided that" ve "as soon as" iyileşme beklentisi yaratır, sonuçla uyuşmaz.
+
+[3] Sign languages are not simply gestures that accompany speech; ----.
+= they have grammars of their own and differ from country to country
+- they are therefore used by hearing people whenever they talk to one another
+- in other words, they consist of nothing but hand movements
+- nor were spoken languages written down until fairly recently
+- for example, some people move their hands more than others
+! "not simply X; ..." yapısından sonra onların gerçekte ne olduğu açıklanmalı: kendi dil bilgisi olan gerçek diller. "in other words" ile başlayan seçenek ilk yarıyla çelişir; el hareketlerine dair örnek ise reddedilen görüşe geri döner.
+
+[4] What made the Black Death so devastating ----.
+= was the speed at which it spread through crowded towns
+- it killed a large part of the population within a few years
+- because nobody at the time knew how it was transmitted
+- which had reached the ports of Europe on merchant ships
+- many regions needed more than a century to recover from it
+! "What made ... devastating" isim cümleciği öznedir; geriye çekimli bir ana fiil gerekir → was. Diğerleri yeni bir özne ya da bağlaçla başladığı için cümleyi yüklemsiz bırakır.
+
+[3] ---- that the patient had been given the wrong dose.
+= It was only after a second blood test that the doctors realised
+- The hospital sent the family a written apology early the next morning
+- There were not enough experienced nurses on duty that night
+- The surgeon refused to answer any questions about the operation
+- The laboratory had already examined all of the blood samples
+! "that ..." isim cümleciği nesne isteyen bir fiile bağlanmalı: realised that. Diğer seçeneklerde fiillerin nesnesi dolu ya da cümle zaten tamamlanmış.
+
+[3] Supposing that the two plates had moved gradually rather than suddenly, ----.
+= there would probably have been no major earthquake at all
+- the residents of the area are going to be evacuated without delay
+- the city has been rebuilt on exactly the same site
+- a tsunami warning will be issued along the entire coast
+- geologists had installed more sensitive instruments there
+! Supposing that = if. Past perfect → ana cümlede would have V3. Zaman uyumu olan tek seçenek budur.
+
+[4] So rarely does the volcano erupt ----.
+= that many of those living on its slopes ignore the danger
+- than scientists had predicted in their earlier reports
+- as its last eruption buried several villages under ash
+- whether the authorities have prepared a plan for evacuation
+- but tourists are not allowed to go near the crater
+! So + zarf başa gelince devriklik olur, ama kalıp aynıdır: so ... that. "than" için karşılaştırma derecesi (more rarely) gerekirdi.
+
+[4] The jury found the witness credible, ----.
+= even though parts of her account contradicted earlier statements
+- so that the judge had dismissed the case several months before
+- unless her lawyer will be able to prove that she is lying
+- in which case the trial was moved to another city in the end
+- as if the police have never asked her a single question
+! İnandırıcı bulmak ↔ çelişkili ifade: even though. unless'ten sonra will gelmez; "so that" önceki bir olayı sonuç gibi gösterir, bu da zaman mantığını bozar.
+
+[4] Just as architects must consider the ground on which they build, ----.
+= so translators must take into account the culture for which they write
+- the foundations of many medieval buildings are shallow by modern standards
+- but engineers are often better paid than their colleagues in design
+- such materials as steel and glass have become considerably cheaper
+- that the shape of a house usually depends on the needs of its owner
+! Just as X, so Y: tıpkı X gibi Y de. İki tarafta koşut bir benzetme olmalı: must consider ↔ must take into account. Zemin ve temelle ilgili seçenek sadece konu benzerliğiyle çeker, benzetme kurmaz.
+
+[3] Some memories are so vivid that we never think of doubting them; ----.
+= however, confidence is no guarantee of accuracy
+- as a result, we are seldom sure of what we saw
+- in other words, we find it difficult to recall them
+- for this reason, most of us forget our early years
+- similarly, learning a language requires repetition
+! Hiç kuşku duymamak ↔ yine de yanlış olabilmek: however. "seldom sure" ve "difficult to recall" ilk yarıyla çelişir, dolayısıyla sonuç ya da açıklama olarak bağlanamaz.
+
+[4] By the time Portuguese ships reached India at the end of the fifteenth century, ----.
+= local sailors had been making use of the monsoon winds for centuries
+- trade between the two continents will have declined quite sharply
+- the compass has become an essential tool for most navigators
+- many merchants are unwilling to share their maps with strangers
+- captains have been relying on the stars to find their position
+! By the time + past simple → ana cümle past perfect (continuous). Diğer seçenekler present ya da future yapılarla zaman uyumunu bozar.
+
+@type tr
+[4] The more closely geologists examined the rocks, the harder it became to defend the view that the Earth was only a few thousand years old.
+= Jeologlar kayaları ne kadar yakından incelediyse, Dünya'nın yalnızca birkaç bin yaşında olduğu görüşünü savunmak o kadar zorlaştı.
+- Jeologlar kayaları yakından inceledikten sonra, Dünya'nın yalnızca birkaç bin yaşında olduğu görüşünü savunmaktan vazgeçtiler.
+- Jeologlar kayaları yakından inceledikleri için, Dünya'nın yalnızca birkaç bin yaşında olduğu görüşünü savunmak artık mümkün değildi.
+- Jeologlar kayaları ne kadar yakından incelerse incelesin, Dünya'nın yalnızca birkaç bin yaşında olduğu görüşünü çürütmek zordu.
+- Dünya'nın yalnızca birkaç bin yaşında olduğu görüşünü savunmak zorlaştıkça, jeologlar kayaları daha yakından incelemeye başladı.
+! The more ..., the harder ...: ne kadar ... ise o kadar. "ne kadar ... incelerse incelesin" however closely'nin karşılığıdır; "zorlaştıkça" ile başlayan seçenek neden ile sonucun yerini değiştirir.
+
+[4] Not until the defendant's lawyer produced the original contract did the court accept that the signature had been forged.
+= Mahkeme, imzanın taklit edildiğini ancak davalının avukatı sözleşmenin aslını ibraz ettikten sonra kabul etti.
+- Davalının avukatı sözleşmenin aslını ibraz etmesine rağmen mahkeme, imzanın taklit edildiğini kabul etmedi.
+- Mahkeme, davalının avukatı sözleşmenin aslını ibraz etmeden önce imzanın taklit edildiğini kabul etmişti.
+- Mahkeme imzanın taklit edildiğini kabul edince, davalının avukatı sözleşmenin aslını ibraz etmek zorunda kaldı.
+- Davalının avukatı, imzanın taklit edildiğini mahkemeye ancak sözleşmenin aslını ibraz ederek kanıtlayabildi.
+! Not until X did Y: Y ancak X'ten sonra oldu. "kanıtlayabildi" seçeneğinde özne mahkeme değil avukattır, accept fiili de kaybolur; en güçlü tuzak odur.
+
+[3] Children seem to acquire the grammar of their native language without being taught, which suggests that the human brain may be specially equipped for this task.
+= Çocukların ana dillerinin dil bilgisini öğretilmeden ediniyor gibi görünmesi, insan beyninin bu iş için özel olarak donatılmış olabileceğini düşündürmektedir.
+- Çocukların ana dillerinin dil bilgisini kendilerine öğretilmeden edinebilmesi, insan beyninin bu iş için özel olarak donatılmış olduğunu kanıtlamaktadır.
+- İnsan beyni bu iş için özel olarak donatılmış olduğundan, çocuklar ana dillerinin dil bilgisini kendilerine öğretilmeden edinebiliyor gibi görünmektedir.
+- Çocuklar ana dillerinin dil bilgisini öğretilmeden ediniyor gibi görünse de, insan beyni bu iş için özel olarak donatılmış olmayabilir.
+- İnsan beyninin bu iş için özel olarak donatılmış olabileceği düşünülse de, çocuklar ana dillerinin dil bilgisini ancak öğretilirse edinebilmektedir.
+! seem to → gibi görünmek; ", which suggests" → önceki durumun tamamı "düşündürmektedir"; may be → olabileceği. "kanıtlamaktadır" ve "olduğundan" kesinlik ekler.
+
+[3] Okyanus tabanının büyük bir bölümü henüz ayrıntılı biçimde haritalanmadığı için, orada kaç canlı türünün yaşadığını kimse kesin olarak bilmemektedir.
+= As a large part of the ocean floor has not yet been mapped in detail, no one knows for certain how many species live there.
+- No one knows for certain how many species live on the ocean floor, although a large part of it has already been mapped in detail.
+- Until a large part of the ocean floor has been mapped in detail, no one will know for certain which species live there.
+- As no one knows for certain how many species live there, a large part of the ocean floor has yet to be mapped in detail.
+- A large part of the ocean floor has been mapped so poorly that it is impossible to know for certain whether any species live there.
+! "-madığı için" → As ... has not yet been mapped; "kaç canlı türü" → how many species. "As no one knows" ile başlayan seçenek neden ile sonucu ters çevirir.
+
+[4] Bir ilacın işe yaradığını göstermek, hastaların onu aldıktan sonra iyileştiğini gözlemlemekten çok daha fazlasını gerektirir.
+= Showing that a drug works requires far more than observing that patients recover after taking it.
+- To show that a drug works, it is usually enough to observe that patients recover after taking it.
+- Showing that a drug works requires observing far more patients than those who recover after taking it.
+- Observing that patients recover after taking a drug is far more important than showing that it works.
+- It is far more difficult to observe patients who have taken a drug than to show that the drug works.
+! "-mekten çok daha fazlasını gerektirir" → requires far more than + Ving. "far more patients" seçeneğinde fazlalık hastaların sayısına kayar; bu küçük yer değişikliği anlamı bozar.
+
+[5] Mimar, binanın çevresiyle uyumlu görünmesini istediği için yöreden çıkarılan taşları kullanmakla kalmamış, yerel ustalarla da çalışmıştır.
+= Wanting the building to look in harmony with its surroundings, the architect not only used stone quarried in the region but also worked with local craftsmen.
+- The architect wanted not only to use stone quarried in the region but also to work with local craftsmen so that the building would look in harmony with its surroundings.
+- The architect used only stone quarried in the region and worked with local craftsmen, which made the building look in harmony with its surroundings.
+- Since the building had to look in harmony with its surroundings, the architect was asked to use stone quarried in the region and to work with local craftsmen.
+- Although the architect used stone quarried in the region and worked with local craftsmen, the building did not look in harmony with its surroundings.
+! "istediği için" → Wanting ... (Because he wanted); "-makla kalmamış, ... da" → not only ... but also. İlk çeldiricide istek taş ve ustalara kayar, işlerin gerçekten yapıldığı söylenmez; "used only stone" ise "yalnızca" ekler.
+
+@passage rd When the Mediterranean dried up
+In 1970, scientists on board a drilling ship in the Mediterranean made a discovery that surprised their colleagues. Beneath the mud of the sea floor lay thick layers of salt and gypsum, minerals left behind when seawater evaporates. Since such deposits were found in widely separated parts of the basin, the researchers reached a startling conclusion: around six million years ago, the Mediterranean had been cut off from the Atlantic and had largely dried out. The idea is less strange than it sounds. Even today, the sea loses far more water through evaporation than it receives from rain and rivers, and it is mainly the constant flow through the Strait of Gibraltar that maintains its level.
+Further evidence came from the land. Far below the present bed of the Nile there is a deep canyon, cut at a time when the river had to descend to a sea much lower than today's. How completely the basin emptied is still debated: some geologists believe that only a chain of salty lakes remained, while others argue that a considerable body of water survived throughout. There is broader agreement about how the episode ended. A little over five million years ago, the barrier near Gibraltar gave way and the Atlantic poured back in. According to some estimates, most of the basin may have been refilled within a few years, in what would have been one of the greatest floods in the history of the planet.
+@end
+[3] The minerals found beneath the sea floor were important because they ----.
+= indicated that much of the sea had once evaporated
+- showed that the basin was older than the Atlantic
+- proved that an enormous flood had taken place there
+- were quite different from those found in other seas
+- revealed how the Strait of Gibraltar had been formed
+! Tuz ve jips "minerals left behind when seawater evaporates" diye tanıtılıyor ve araştırmacılar buradan denizin büyük ölçüde kuruduğu sonucuna varıyor. Sel, metnin sonunda ayrı bir konu olarak geçer; kanıtı bu mineraller değildir.
+
+[4] It can be inferred from the passage that if the Strait of Gibraltar were closed today, ----.
+= the level of the Mediterranean would gradually fall
+- the Atlantic would begin to lose much of its water
+- rivers would supply enough water to replace the flow
+- the Nile would cease to flow into the Mediterranean
+- the climate around the basin would become much wetter
+! Deniz buharlaşmayla yağmur ve nehirlerden aldığından fazlasını yitiriyor; düzeyi koruyan Cebelitarık akışı. Akış kesilirse düzey düşer. Nehirlerin yeterli olacağını söyleyen seçenek metinle doğrudan çelişir.
+
+[3] The author refers to the canyon beneath the Nile in order to ----.
+= support the claim that the sea once stood far lower
+- explain why the river carries so much mud to the sea
+- suggest that the river is older than the Mediterranean
+- question the conclusions drawn from the drilling project
+- describe the damage caused by the return of the Atlantic
+! "Further evidence came from the land" cümlesi örneğin işlevini söylüyor: önceki savı destekleyen ek kanıt. question (sorgulamak) bunun tersidir.
+
+[4] The geologists mentioned in the second paragraph disagree about ----.
+= the amount of water that was left in the basin
+- the date at which the Mediterranean was refilled
+- the reason why the salt deposits were so thick
+- the place where the Atlantic entered the basin
+- the methods that were used to drill the sea floor
+! "How completely the basin emptied is still debated": kimine göre tuzlu göller, kimine göre hatırı sayılır bir su kütlesi kaldı. Sona eriş biçiminde ise "broader agreement" var, bu yüzden dolma tarihi ve giriş yeri elenir.
+
+@passage rd A cure that was lost
+Scurvy, the disease caused by a lack of vitamin C, is thought to have killed more sailors in the age of sail than storms and battles combined. In 1747, the naval surgeon James Lind divided twelve sick sailors into pairs and gave each pair a different supposed remedy, from vinegar to seawater. Only the two who were given oranges and lemons made a rapid recovery. Yet Lind himself did not fully grasp the importance of what he had seen, and it was more than forty years before the Royal Navy began to issue lemon juice to its crews. Once it did, the disease almost vanished from its ships.
+The story should have ended there, but it did not. In the nineteenth century, the navy replaced Mediterranean lemons with limes grown in British colonies. Nobody realised that these contained far less of the vital substance, much of which was then destroyed when the juice was processed. The mistake went unnoticed because steamships had made voyages so short that sailors rarely had time to fall ill. When scurvy struck the crews of long polar expeditions, many doctors, having seen the juice fail, concluded that fruit had never been the answer and blamed spoiled meat instead. The true cause was not established until the early twentieth century. The episode is a reminder that knowing that a treatment works is not the same as knowing why it works.
+@end
+[3] It is stated in the passage that James Lind ----.
+= underestimated the significance of his own findings
+- was prevented by the navy from publishing his results
+- was the first person to identify the lack of a vitamin
+- gave all of the sick sailors the same kind of treatment
+- persuaded the navy to issue lemon juice within a few years
+! "did not fully grasp the importance of what he had seen" = kendi bulgusunun önemini yeterince kavrayamadı. Donanmanın uygulamaya geçmesi kırk yıldan uzun sürdü; engellendiğine dair bilgi yok.
+
+[4] According to the passage, the weakness of lime juice was not noticed at first because ----.
+= sailors were no longer spending long periods at sea
+- doctors had stopped treating patients with fruit juice
+- limes were cheaper and easier to obtain than lemons
+- the crews were also given large quantities of fresh meat
+- the navy kept reports of the disease secret from the public
+! "steamships had made voyages so short that sailors rarely had time to fall ill": yolculuklar kısaldığı için hastalık ortaya çıkmıyordu. Limonun ucuzluğu metinde geçmeyen bir bilgi.
+
+[4] It can be understood that the doctors who blamed spoiled meat ----.
+= rejected a correct idea on the basis of misleading evidence
+- were unaware that fruit juice had ever been used as a remedy
+- had carried out experiments on the diet of polar explorers
+- wanted to protect the reputation of the British navy
+- understood the disease better than Lind had done before them
+! Meyve suyu (aslında zayıf lime suyu) işe yaramayınca meyvenin hiç çare olmadığı sonucuna vardılar: doğru düşünceyi yanıltıcı kanıt yüzünden reddettiler. "having seen the juice fail" ifadesi, meyve suyunun kullanıldığını bildiklerini gösterir.
+
+[4] The main point the author makes by telling this story is that ----.
+= a cure can be lost if the reason for its success is not understood
+- medical discoveries are usually made by accident rather than by design
+- new technology tends to create more diseases than it helps to prevent
+- the navy was slower than other institutions to accept scientific advice
+- diseases that have disappeared once are unlikely to become a threat again
+! Son cümle ana fikri veriyor: bir tedavinin işe yaradığını bilmek, neden yaradığını bilmek değildir. Hastalığın geri dönmesi, son seçenekteki iddiayı doğrudan çürütür.
+
+@passage rd The tower that would not fall
+Work on the bell tower of Pisa Cathedral began in 1173, but the structure had started to sink on one side by the time the builders reached the third storey. The cause lay underground: the shallow foundations rested on soft clay and sand. Construction then stopped for almost a century, largely because the city was repeatedly at war. Ironically, this delay is what saved the tower. Had the builders carried on without a break, the ground would almost certainly have given way; instead, the soil had time to settle and harden under the weight. When work was resumed, the builders tried to correct the tilt by making the upper floors taller on one side than on the other, so the tower is not only leaning but also slightly curved.
+By 1990, the lean had become so alarming that the building was closed to the public. Straightening it completely was never the aim, since a vertical tower would have lost much of its appeal to visitors. After several attempts, one of which actually made matters worse, engineers found a surprisingly simple solution: they removed small amounts of soil from beneath the higher side, allowing the tower to move back by about forty-five centimetres. It reopened in 2001. The soft ground may even have a hidden benefit. Some engineers believe that it protects the tower from the vibrations of earthquakes, several of which have shaken the region without causing it serious damage.
+@end
+[3] According to the passage, the long interruption in the construction of the tower ----.
+= gave the ground time to become firm enough to bear the load
+- allowed the builders to replace the foundations with deeper ones
+- was caused by a disagreement over how to correct the tilt
+- made the tower lean more sharply than it had done before
+- was necessary because the city could not find enough workers
+! "the soil had time to settle and harden under the weight" → zemin yükü taşıyacak kadar sertleşti. Aranın nedeni savaşlardı; temelin yenilendiği hiç söylenmiyor.
+
+[3] It is clear from the passage that the slight curve of the tower is the result of ----.
+= an effort to compensate for its tilt during construction
+- the earthquakes that have shaken the region since then
+- the removal of soil from underneath its higher side
+- a decision to make the building look more attractive
+- the poor quality of the stone used in the upper floors
+! Üst katların bir tarafı daha yüksek yapıldı ("tried to correct the tilt") → bu yüzden kule hem eğik hem hafif kavisli. Toprak alınması 1990'lardaki çalışmaya aittir, kavisle ilgisi yoktur.
+
+[4] It can be inferred that the engineers who worked on the tower after 1990 ----.
+= wanted it to be safe without losing the feature that made it famous
+- hoped to make it perfectly vertical but lacked the necessary equipment
+- found a solution at the first attempt thanks to their careful research
+- believed that the medieval builders had been careless in their work
+- were asked to complete their work before the start of the tourist season
+! "Straightening it completely was never the aim": amaç güvenli hâle getirmek ama ünlü eğikliği korumaktı. "After several attempts" ifadesi ilk denemede başarı seçeneğini eler.
+
+[4] What does the author suggest about the soft ground beneath the tower?
+= It has been a source of danger but possibly also of protection.
+- It was chosen because it was known to resist earthquakes.
+- It is likely to cause the collapse of the tower in the end.
+- It has gradually been replaced with stronger material.
+- It was softer in the Middle Ages than was formerly believed.
+! Eğilmenin nedeni bu zemin; ama "may even have a hidden benefit" diyerek deprem titreşimlerinden koruyabileceği de belirtiliyor. Bilerek seçildiği söylenmiyor.
+
+@passage rd Who looks after the commons?
+In 1968, the ecologist Garrett Hardin published an essay that was to influence environmental thinking for decades. He asked his readers to imagine a pasture open to everyone. Each herder enjoys the full profit from every extra animal he adds, whereas the damage caused by overgrazing is shared by all. It therefore makes sense for each individual to keep adding animals until the pasture is ruined for everybody. Hardin argued that such resources could be saved only by state control or private ownership.
+The American political scientist Elinor Ostrom was not convinced. Rather than relying on an imaginary case, she examined how real communities managed their forests, fisheries and irrigation systems. In places as different as Switzerland, Japan and Spain, she found groups that had shared resources successfully for centuries. They had not done so by simply trusting in human goodness. They had drawn up clear rules about who could use the resource and how much they could take, they kept an eye on one another, and they punished offenders, lightly at first and more severely if the offence was repeated. Above all, those affected by the rules had a say in making them.
+In 2009, Ostrom became the first woman to receive the Nobel Prize in economics. She never claimed that local management would work everywhere; indeed, she warned against universal solutions of any kind. What she showed was that the tragedy Hardin described is a possibility, not a law of nature.
+@end
+[3] Hardin's example of the pasture is intended to show that individuals may ----.
+= act in a way that benefits themselves but harms the group
+- fail to understand how much profit they are really making
+- work together successfully when their income is threatened
+- prefer to keep fewer animals than the land can support
+- damage a resource because they are unaware of its value
+! Kâr kişinin, zarar herkesin: bireysel olarak mantıklı davranış ortak kaynağı mahvediyor. Sorun bilgisizlik değildir; "It therefore makes sense for each individual" ifadesi tam tersini söyler.
+
+[3] Ostrom's approach differed from Hardin's in that she ----.
+= based her conclusions on the study of actual communities
+- focused on resources that were owned by private companies
+- was interested in the past rather than in the present
+- believed that overgrazing had little effect on the land
+- asked her readers to imagine a different kind of society
+! "Rather than relying on an imaginary case, she examined how real communities..." → gerçek topluluklar ↔ hayalî örnek. Hayal ettirme yöntemi Hardin'e aittir, seçenek bilerek ters verilmiş.
+
+[4] It can be understood from the passage that the successful communities ----.
+= took part in creating rules and made sure that they were obeyed
+- imposed the harshest possible penalty on those who broke the rules
+- depended on the state to settle disagreements among their members
+- trusted one another so much that they did not need any supervision
+- allowed outsiders to use the resource in return for a small payment
+! Kuralları birlikte koydular, birbirlerini gözettiler, uymayanı cezalandırdılar. Ceza önce hafifti, "harshest possible" yanlış; "kept an eye on one another" ise denetime ihtiyaç duymadıkları seçeneğini eler.
+
+[5] With which of the following statements would Ostrom most probably agree?
+= The best way to manage a shared resource depends on local conditions.
+- Shared resources should be sold to those who can manage them best.
+- Every community should adopt the rules that have worked in Switzerland.
+- The situation described by Hardin could never arise in real life.
+- Governments are better at protecting forests than local people are.
+! "She warned against universal solutions of any kind" → tek reçete yok, koşullara bağlı. Hardin'in anlattığını imkânsız saymadı ("a possibility"), "could never" bu yüzden aşırı ifadedir.
+
+@passage rd The wine-dark sea
+While studying Homer in the 1850s, the British politician William Gladstone noticed something odd. The poet compared the sea to wine and described honey as green, yet he never called the sky blue. Gladstone suspected that the ancient Greeks perceived colours less clearly than modern people do. He was wrong about their eyes, but he had touched on a genuine puzzle, for several other ancient texts are similarly silent about blue.
+An important step towards an explanation came in 1969, when Brent Berlin and Paul Kay compared the vocabularies of a large number of languages. They found that languages differ in how many basic colour terms they possess, but that these terms tend to be added in a predictable order. All languages distinguish dark from light; if there is a third word, it is for red; green and yellow come next, and blue only after them.
+Does the lack of a word affect what people see? Not in any dramatic sense: speakers of languages with a single term for green and blue can still tell a leaf from the sky. More subtle influences, however, do seem to exist. Russian, for instance, has separate basic words for light and dark blue, and in experiments its speakers are slightly quicker to distinguish two shades when these fall on either side of that boundary, an advantage not found in English speakers. Language, it seems, does not determine what we can see, but it may give our perception a gentle push.
+@end
+[3] According to the passage, Gladstone was mistaken in thinking that ----.
+= the eyesight of the ancient Greeks differed from ours
+- Homer had never described the sky as being blue
+- ancient texts could tell us anything about language
+- the Greeks used the same word for honey and for wine
+- blue was rarely mentioned in the works of Homer
+! "He was wrong about their eyes": Antik Yunanların renkleri daha az net algıladığı görüşü yanlıştı. Homeros'un göğe mavi dememesi ise doğru bir gözlemdi; yanlış olan gözlem değil açıklamaydı.
+
+[3] The study carried out by Berlin and Kay showed that ----.
+= colour words tend to enter languages in a similar sequence
+- most languages have the same number of basic colour terms
+- languages borrow their colour words from their neighbours
+- the word for blue is usually older than the word for green
+- some languages do not distinguish between dark and light
+! "these terms tend to be added in a predictable order" → benzer bir sıra. Dillerin renk sözcüğü sayısı farklıdır ve mavi yeşilden sonra gelir; öbür seçenekler bunları tersine çevirir.
+
+[4] It can be inferred from the findings of Berlin and Kay that a language with a basic word for blue ----.
+= is very likely to have a basic word for red as well
+- must be spoken by people who live close to the sea
+- will probably not distinguish yellow from green
+- has separate words for light and dark shades of blue
+- is certain to be older than a language without one
+! Sıra: koyu/açık → kırmızı → yeşil ve sarı → mavi. Mavisi olan dil önceki basamakları, yani kırmızıyı da edinmiş olmalı. Açık ve koyu mavi ayrımı yalnızca Rusça örneğidir.
+
+[5] The experiments with Russian speakers are mentioned to illustrate that ----.
+= vocabulary can have a limited effect on the way we perceive colours
+- people cannot see a difference for which their language has no word
+- English speakers are generally less sensitive to colours than others
+- learning a second language improves our ability to distinguish shades
+- the number of colour words in a language increases steadily over time
+! "More subtle influences ... do seem to exist" cümlesinin örneği: etki var ama küçük ("slightly quicker", "a gentle push"). "cannot see a difference" yazarın açıkça reddettiği güçlü görüştür.
+
+@type dlg
+[3] Omar: My daughter is three, and she keeps saying "goed" instead of "went". Should I be worried?
+Helen: ----
+Omar: Really? But she has never heard any of us say it.
+Helen: That's exactly the point. She has worked out the rule for the past tense by herself and is applying it.
+= Not at all; if anything, a mistake like that is a sign of progress.
+- Perhaps a little; you should correct her every time she says it.
+- It depends on how many different languages are spoken at home.
+- I would be; children usually pick up such errors from their parents.
+- Mine used to have problems with pronunciation when he was her age.
+! Omar'ın "Really?" şaşkınlığı ve Helen'ın "She has worked out the rule by herself" açıklaması, hatanın olumlu bir işaret olduğunu söyleyen cümleyi gerektirir. Hatayı ailesinden kaptığını söyleyen seçenek son replikle çelişir.
+
+[3] Nadia: I've finally signed the contract for the new flat!
+Tom: Congratulations. I hope you read the section about ending it early.
+Nadia: ----
+Tom: Then you'd better do it tonight. Some landlords charge several months' rent if you leave before the year is over.
+= To be honest, I only looked at the rent and the starting date.
+- Yes, and I even had a lawyer explain every single line to me.
+- Of course, and the landlord agreed to remove it from the contract.
+- I did, which is why I've decided not to sign it after all.
+- The landlord seems friendly, and he lives in the same building.
+! "Then you'd better do it tonight" → Nadia o bölümü okumadığını itiraf etmiş olmalı. Ev sahibinin sevimli olduğunu söyleyen seçenek soruyu yanıtsız bırakır, "do it" ifadesi havada kalır.
+
+[4] Journalist: Professor, can you tell us when the next major earthquake will hit the city?
+Professor: No one can. We can estimate the probability over several decades, but not the day or even the year.
+Journalist: ----
+Professor: On the contrary, they tell us which buildings to strengthen first and where not to build new ones.
+= Then such estimates must be of little practical value.
+- So you would like the public to know about these estimates.
+- I suppose calculating these estimates takes a long time.
+- Do scientists in other countries make similar estimates?
+- Perhaps these estimates will be more precise in the future.
+! "On the contrary" önceki düşünceye itiraz eder; ardından tahminlerin ne işe yaradığı sayılıyor. Demek ki gazeteci onların pek yararlı olmadığını söylemiş.
+
+[3] Elif: What do you think of the glass extension they've added to the old railway station?
+George: I was strongly against it at first. I was sure it would look out of place next to a nineteenth-century building.
+Elif: ----
+George: Seeing it at night. The old façade is reflected in the glass, and each makes the other more beautiful.
+= And what was it that made you change your mind?
+- Do you happen to know who designed the original?
+- How long did it take them to finish the work?
+- Did you sign the petition against the project?
+- When will it be open to passengers, then?
+! George'un "Seeing it at night" yanıtı bir "ne?" sorusuna karşılık veriyor; "at first" de fikrinin sonradan değiştiğini haber veriyor. When sorusu seçeneği "at night" sözcüğüyle çeker ama açılış zamanı konusu değildir.
+
+[4] Maya: I've spent two years on this business idea, and every expert I've consulted says it won't work.
+Leo: Then perhaps it's time to move on to something else.
+Maya: ----
+Leo: That time is gone whatever you decide. The real question is whether you want to lose another two years.
+= But if I give up now, all that effort will have been for nothing.
+- Experts have been wrong before, and they may be wrong this time too.
+- You're right; in fact, I've already started looking for a new idea.
+- Maybe I should consult one more expert before I make a decision.
+- It would be easier if I could find someone willing to invest in it.
+! "That time is gone whatever you decide" → Maya harcadığı emeğe acıdığını söylemiş olmalı (batık maliyet yanılgısı). Uzmanların yanılabileceğini söyleyen seçenek akla yatkın ama Leo'nun "that time" göndermesini karşılamaz.
+
+@type rst
+[3] The accused cannot have signed the contract, as he was abroad on that day.
+= Since the accused was abroad on that day, it is impossible that he signed the contract.
+- The accused should not have signed the contract while he was abroad on that day.
+- The accused was not allowed to sign the contract because he was abroad on that day.
+- Had the accused not been abroad on that day, he would have signed the contract.
+- The accused may not have signed the contract even though he was in the country on that day.
+! cannot have V3: geçmişe dair kesin olumsuz çıkarım = it is impossible that he signed. should not have V3 pişmanlık/eleştiri, was not allowed izin anlatır.
+
+[5] The theory was not so much rejected as ignored by the leading geologists of the day.
+= The leading geologists of the day paid no attention to the theory rather than actually refusing to accept it.
+- The leading geologists of the day neither rejected the theory nor chose to ignore it.
+- The theory was rejected by the leading geologists of the day because it had long been ignored.
+- The leading geologists of the day rejected the theory more often than they ignored it.
+- So many leading geologists of the day rejected the theory that it was eventually ignored.
+! not so much X as Y: X'ten çok Y = Y rather than X. "more often than" seçeneği sıralamayı ters çevirir; neither ... nor ise ikisini de reddeder.
+
+[4] The drug was approved on condition that its side effects be monitored for five years.
+= The drug received approval, but its side effects had to be monitored for five years.
+- The drug was approved only after its side effects had been monitored for five years.
+- The drug was approved because no side effects had been observed for five years.
+- The drug will not be approved unless its side effects are monitored for five years.
+- Although the drug was approved, its side effects were noticed only five years later.
+! on condition that: şartıyla. İlaç onaylandı, izleme zorunluluğu onaydan SONRAKİ yükümlülüktür. "only after" sırayı ters çevirir; "will not be approved unless" ise ilacı henüz onaylanmamış gösterir.
+
+[4] Nowhere else in the world are as many languages spoken as in Papua New Guinea.
+= More languages are spoken in Papua New Guinea than in any other place in the world.
+- Papua New Guinea is one of the places in the world where a great many languages are spoken.
+- Papua New Guinea is the only place in the world where many languages are spoken.
+- As many languages are spoken in Papua New Guinea as in the rest of the world.
+- In no part of Papua New Guinea are as many languages spoken as in other places in the world.
+! Nowhere else ... as many ... as = en çok burada (more ... than any other). "one of the places" üstünlüğü zayıflatır, "the only place" ise başka yerde çok dil konuşulmadığını söyler; ikisi de anlamı kaydırır.
+
+@type pc
+[3] When Mount Tambora, in what is now Indonesia, erupted in 1815, few people in Europe heard about it. ---- Crops failed across much of the continent, snow fell in June in parts of North America, and food prices soared. It was not until the twentieth century that scientists connected these events with the ash and gases that the volcano had thrown into the atmosphere.
+= The following year, however, there was hardly any summer.
+- Indonesia has more active volcanoes than most countries.
+- News of the disaster therefore reached every capital quickly.
+- Fortunately, the eruption proved to be weaker than expected.
+- The island had long been known to merchants for its wood.
+! Sonraki cümle kötü hasadı ve haziranda yağan karı sayıyor; bunları başlatacak cümle ertesi yıl yazın gelmediğini söylemeli. "therefore" ile başlayan seçenek "few people heard" ile çelişir.
+
+[4] Linguists have long struggled to say where a dialect ends and a language begins. The obvious test is whether speakers can understand each other, but it does not always work. Norwegians and Swedes can usually hold a conversation without much difficulty, yet they are said to speak different languages. Some varieties of Chinese, by contrast, are mutually incomprehensible but are commonly called dialects. ----
+= The distinction, it seems, owes as much to politics as to linguistics.
+- Mutual understanding is therefore the most reliable test linguists have.
+- For this reason, the number of people learning Swedish is increasing.
+- Chinese characters, moreover, are difficult for foreigners to learn.
+- Dialects, on the other hand, are mostly spoken in rural areas.
+! Örnekler anlaşılabilirlik ölçütünün işlemediğini gösteriyor; sonuç cümlesi ayrımın dil dışı (siyasi) nedenlere dayandığını söylemeli. "most reliable test" örneklerin gösterdiğinin tam tersidir.
+
+[5] ---- In medieval Europe, for instance, pigs and other animals accused of harming people were sometimes brought before a court, defended by a lawyer and sentenced. To modern readers, such proceedings seem absurd. Some historians suggest, however, that they reassured communities that order could be restored after a shocking event, whoever or whatever had caused it.
+= The idea that only humans can be put on trial has not always been obvious.
+- Medieval courts were known for punishing criminals far more harshly than ours.
+- Laws protecting animals from cruelty were first passed in modern times.
+- Farm animals played an essential part in the economy of the Middle Ages.
+- Few people could afford to hire a lawyer before the nineteenth century.
+! "for instance" boşluktaki genel yargının örneğidir: yargılanan hayvanlar → yalnızca insanların yargılanabileceği düşüncesi her zaman geçerli değildi. Sert cezalardan ya da hayvanları koruyan yasalardan söz eden seçenekler konuya yakın görünür ama bu örnek onları desteklemez.
+
+[3] Most of us have walked into a room convinced that everyone was staring at a small stain on our shirt. ---- Each person in the room, after all, is at the centre of his or her own world and is probably worrying about something similar. Psychologists call this tendency to overestimate how much others notice us the "spotlight effect".
+= In reality, hardly anyone is likely to have seen it.
+- Clothes say a great deal about a person's character.
+- People tend to judge others by how tidy they look.
+- It is therefore wise to wear dark colours at work.
+- Some stains can be removed only with chemicals.
+! "after all" bir önceki savın gerekçesini verir: herkes kendiyle meşgul → lekeyi kimse fark etmemiştir. "overestimate" sözcüğü de bunu doğrular. Başkalarını görünüşüne göre yargıladığımızı söyleyen seçenek, lekenin fark edildiğini varsaydığı için ters düşer.
+
+@type irr
+[4] (I) The dome of Florence Cathedral was one of the greatest engineering puzzles of the fifteenth century. (II) The space to be covered was so wide that building a traditional wooden framework to support the dome during construction seemed impossible. (III) Filippo Brunelleschi claimed that he could do without such a framework, but at first refused to explain how. (IV) He is also credited with discovering the rules of linear perspective, which transformed the art of painting. (V) His answer was to build two shells, one inside the other, and to lay the bricks in a pattern that held them in place until the mortar had dried.
+= IV
+! IV Brunelleschi'den söz ettiği için yakın görünür ama konu resim sanatı değil, kubbenin yapımıdır. IV çıkınca III'teki "refused to explain how" doğrudan V'teki "His answer" ile bağlanıyor.
+
+[3] (I) The stethoscope owes its existence to a doctor's embarrassment. (II) Diseases of the heart are now among the leading causes of death in many countries. (III) In 1816, the French physician René Laennec felt that it would be improper to place his ear directly on the chest of a young female patient. (IV) Instead, he rolled up some sheets of paper and found that he could hear her heartbeat with surprising clarity. (V) He later replaced the paper with a wooden tube, which became the first version of the instrument.
+= II
+! I'deki "embarrassment" III'te açıklanıyor; zincir utanma → kâğıt rulo → tahta boru. II günümüzdeki ölüm nedenlerinden söz ederek bu öyküyü kesiyor.
+
+[3] (I) In 1992, a container holding thousands of plastic bath toys fell from a cargo ship into the Pacific. (II) The accident turned out to be a gift for scientists who study the oceans. (III) As the ducks, turtles and frogs were washed up on distant beaches, researchers recorded where and when they were found. (IV) This information helped them to improve their computer models of how currents move across the sea. (V) Most manufactured goods traded between continents today are transported in containers of this kind.
+= V
+! Konu, kazanın okyanus akıntılarını anlamaya katkısıdır. V yalnızca "containers" sözcüğüyle I'e bağlanıyor, ticaret taşımacılığına geçiyor.
+
+[5] (I) Writing was invented independently only a few times in human history. (II) In most other cases, people adapted the script of their neighbours or were at least inspired by the idea of writing. (III) Children usually need several years of instruction before they can read and write fluently. (IV) The script created for the Cherokee language in the early nineteenth century is a famous example of such inspiration. (V) Its inventor, Sequoyah, could not read English, but he had understood that marks on paper could represent speech.
+= III
+! IV'teki "such inspiration" II'deki "inspired by the idea of writing" ifadesine gönderme yapıyor; araya giren III (çocukların okuma yazma öğrenmesi) bu bağı koparıyor.
+
+[4] (I) The first figure mentioned in a negotiation tends to influence us more than we realise. (II) This is true even when the figure is obviously arbitrary or unrealistic. (III) Sellers who begin with a high price therefore often end up with a better deal than those who start low. (IV) Negotiators from different cultures may also interpret silence in very different ways. (V) The best defence, experts say, is to decide on a figure of your own before the discussion begins.
+= IV
+! Paragraf ilk söylenen rakamın etkisi (çapalama) üzerine; IV pazarlıkla ilgili ama kültür ve sessizlik konusuna sapıyor. V'teki "defence" ve "a figure of your own" ilk üç cümleye bağlanıyor.

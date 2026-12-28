@@ -1,0 +1,789 @@
+@set x
+@type voc
+[3] The government introduced tax cuts in an attempt to ---- the negative effects of the recession on small businesses.
+= alleviate
+- provoke
+- accumulate
+- imitate
+- presume
+! alleviate: hafifletmek (= ease, relieve, mitigate). provoke: kışkırtmak, accumulate: biriktirmek, presume: varsaymak.
+
+[4] The minister's remarks were so ---- that even his closest allies distanced themselves from him.
+= controversial
+- negligible
+- feasible
+- compatible
+- tentative
+! Müttefiklerin uzaklaşması tartışmalı/tepki çeken söz demektir. negligible: önemsiz, feasible: uygulanabilir, tentative: geçici, kesin olmayan.
+
+[3] Without written records, it is difficult to ---- exactly when the settlement was founded.
+= ascertain
+- deteriorate
+- flourish
+- withstand
+- coincide
+! ascertain: kesin olarak saptamak (= find out, determine). deteriorate: kötüleşmek, withstand: dayanmak, coincide (with): denk gelmek.
+
+[4] The new species was discovered ---- by a team that had been searching for something entirely different.
+= inadvertently
+- deliberately
+- unanimously
+- persistently
+- exclusively
+! "searching for something entirely different" → kazara, farkında olmadan: inadvertently (= accidentally). deliberately tam tersi; unanimously: oybirliğiyle.
+
+[3] The island's economy is almost entirely ---- on tourism, which makes it vulnerable to global crises.
+= dependent
+- indifferent
+- responsive
+- equivalent
+- prone
+! dependent ON. Diğerleri başka edat ister: indifferent to, responsive to, equivalent to, prone to. Edat tek başına soruyu çözüyor.
+
+[4] There is a growing ---- among economists that inequality can hold back long-term growth.
+= consensus
+- hindrance
+- fragment
+- precaution
+- reluctance
+! growing consensus among ... that: giderek güçlenen görüş birliği. hindrance: engel, precaution: önlem.
+
+[3] The drug was ---- from the market after several patients developed severe liver problems.
+= withdrawn
+- undertaken
+- overlooked
+- embraced
+- surpassed
+! withdraw from the market: piyasadan çekmek. overlook: gözden kaçırmak, surpass: aşmak, undertake: üstlenmek.
+
+[4] Although the evidence was ----, the jury found it convincing enough to reach a verdict within hours.
+= circumstantial
+- unanimous
+- simultaneous
+- indigenous
+- lucrative
+! circumstantial evidence: dolaylı (ikinci derece) kanıt. "Although" zıtlığı: dolaylı ama ikna edici. lucrative: kazançlı, indigenous: yerli.
+
+[3] The two reports are ---- in their conclusions, despite having used completely different methods.
+= consistent
+- extinct
+- reckless
+- scarce
+- obedient
+! despite: farklı yöntem ↔ tutarlı (birbiriyle uyumlu) sonuç. scarce: kıt, reckless: pervasız.
+
+[4] Early maps of the region were ---- inaccurate, with entire mountain ranges drawn in the wrong place.
+= wildly
+- narrowly
+- mildly
+- vaguely
+- scarcely
+! "entire mountain ranges ... wrong place" büyük hata → wildly inaccurate (son derece yanlış). mildly ve scarcely tam ters derecedir. Zarfı, devamındaki ayrıntının büyüklüğü belirler.
+
+[3] The organisation has decided to ---- its activities to three more countries by the end of the year.
+= extend
+- confine
+- attribute
+- reveal
+- confess
+! extend sth to: -e kadar genişletmek. confine sth to: ile sınırlamak ("three more" ile çelişir), attribute sth to: -e bağlamak.
+
+[4] In the absence of natural predators, the rabbit population ---- to such an extent that it began to threaten local crops.
+= proliferated
+- diminished
+- hesitated
+- perished
+- evacuated
+! Yırtıcı yok → hızla çoğaldı: proliferate (= multiply). diminish: azalmak, perish: yok olmak.
+
+[3] The museum's collection was ---- by a generous donation of more than two hundred paintings.
+= enriched
+- impaired
+- disguised
+- obstructed
+- condemned
+! Cömert bağış → zenginleştirildi. impair: zarar vermek, disguise: kılık değiştirmek/gizlemek, obstruct: engellemek.
+
+[4] The findings, though preliminary, have far-reaching ---- for the way we treat chronic pain.
+= implications
+- obstacles
+- ancestors
+- deficiencies
+- incentives
+! implications for: -e yönelik sonuçlar/doğurgular; far-reaching implications sabit eşdizimdir. incentive: teşvik, deficiency: eksiklik.
+
+[3] As the talks had reached a deadlock, both sides agreed to ---- a neutral mediator.
+= bring in
+- wear out
+- grow up
+- show off
+- die down
+! bring in: (dışarıdan) devreye sokmak. wear out: yıpratmak, show off: hava atmak, die down: yatışmak. deadlock: çıkmaz.
+
+[3] Because the samples had been contaminated, the scientists had to throw everything away and ---- from the very beginning.
+= start over
+- hand down
+- look up to
+- drop out of
+- keep up with
+! "throw everything away" ve "from the very beginning" → start over (yeniden başlamak; = start from scratch). hand down: kuşaktan kuşağa aktarmak, look up to: saygı duymak, keep up with: ayak uydurmak.
+
+[4] Many traditional crafts are ---- because young people are no longer interested in learning them.
+= dying out
+- setting up
+- taking on
+- catching up
+- paying off
+! die out: yok olmak, soyu tükenmek. set up: kurmak, take on: üstlenmek, pay off: karşılığını vermek.
+
+[4] The theory was so far ahead of its time that it took decades to ---- among other scientists.
+= catch on
+- pull down
+- break up
+- let down
+- put off
+! catch on: tutulmak, yaygınlaşmak. let down: hayal kırıklığına uğratmak, put off: ertelemek, pull down: yıkmak.
+
+[4] The company's profits have ---- over the past year, falling to their lowest level since it was founded.
+= plummeted
+- stabilised
+- prevailed
+- ascended
+- lingered
+! "falling to their lowest level" → sert düşmek: plummet (= plunge). prevail: galip/yaygın olmak, linger: oyalanmak, sürüp gitmek.
+
+[3] The treaty ---- both countries from testing nuclear weapons in the atmosphere.
+= prohibits
+- enforces
+- obliges
+- entitles
+- persuades
+! prohibit/ban/prevent sb FROM Ving. oblige/entitle/persuade sb TO V1 alır; edat kalıbı eler.
+
+[4] Because the original contract was ---- vague about responsibilities, neither side could be held legally accountable.
+= notoriously
+- punctually
+- generously
+- fluently
+- courageously
+! notoriously: kötü bilinen biçimde; notoriously vague/difficult eşdizimi. "Hiçbir tarafın sorumlu tutulamaması" olumsuz bir niteleme ister.
+
+[5] Bleak, violent and almost entirely without humour, the author's latest novel is a ---- departure from the light comedies that made him famous.
+= radical
+- subtle
+- trivial
+- mutual
+- gradual
+! radical/marked departure from: -den köklü kopuş. "Bleak, violent" ↔ "light comedies" karşıtlığı kopuşun büyüklüğünü gösteriyor. subtle/gradual derece bakımından zıt, mutual anlamsız.
+
+[4] The excavation had to be ---- owing to the lack of funding, and it is unclear when it will be resumed.
+= suspended
+- accelerated
+- commemorated
+- supervised
+- navigated
+! "when it will be resumed" → geçici olarak durdurulmuş: suspend. resume (yeniden başlamak) zıt ipucudur.
+
+[5] Critics argue that the reforms merely ---- the problem instead of dealing with its underlying causes.
+= mask
+- tackle
+- eradicate
+- resolve
+- anticipate
+! "instead of dealing with its underlying causes" → sorunu yalnızca örtüyor: mask. tackle/eradicate/resolve hepsi çözüm bildirir, "merely ... instead of" ile çelişir.
+
+@type grm
+[4] By 2050, the number of people over the age of sixty ---- to exceed two billion, which ---- enormous pressure on healthcare systems.
+= is projected / will put
+- has projected / would put
+- was projected / puts
+- projects / will have been put
+- had been projected / is putting
+! is projected/expected to: şimdiden yapılan öngörü (passive). Geleceğe ilişkin sonuç: will put.
+# tense
+
+[3] No sooner ---- the manuscript than doubts ---- about its authenticity.
+= had the library acquired / were raised
+- the library had acquired / raised
+- did the library acquire / have been raised
+- has the library acquired / were raising
+- the library acquired / had been raised
+! No sooner had S V3 ... than + past simple. Şüpheler "ortaya atılır" → were raised.
+# inv
+
+[4] Only after the ice ---- were scientists able to see how much the glacier ----.
+= had melted / had shrunk
+- has melted / shrinks
+- melts / has shrunk
+- would melt / is shrinking
+- was melting / will shrink
+! Only after + yan cümle (düz dizim) + ana cümle devrik (were scientists able). Ana cümle past, öncesi past perfect.
+# inv
+
+[3] The passengers ---- informed about the delay earlier; instead, they were left waiting for hours without any explanation.
+= should have been
+- must have been
+- may have been
+- would be
+- can be
+! instead + olumsuz gerçek → yapılmalıydı ama yapılmadı: should have been V3 (eleştiri). must have been "kesin yapılmıştır" çıkarımıdır.
+# modal
+
+[4] You ---- the report by hand; the software could have generated it automatically in a few seconds.
+= needn't have written
+- can't have written
+- mustn't have written
+- couldn't have written
+- might not write
+! needn't have V3: gerek yoktu ama yapıldı. İkinci cümle "boşuna yapılmış iş" anlamını veriyor.
+# modal
+
+[3] If the captain ---- the warnings seriously, the ship ---- the iceberg.
+= had taken / would not have struck
+- took / will not strike
+- has taken / would not strike
+- would take / had not struck
+- takes / would not have struck
+! 3. tip koşul: If + had V3, would have V3. Geçmişte gerçekleşmemiş durum.
+# cond
+
+[5] ---- the vaccine not been developed so quickly, the healthcare system ---- under the pressure.
+= Had / might have collapsed
+- If / would collapse
+- Should / will have collapsed
+- Were / could collapse
+- Unless / had collapsed
+! Devrik 3. tip: Had + özne + not + V3 (Hadn't ile başlanmaz). "If the vaccine not been" yapısı eksiktir.
+# cond
+
+[4] ---- you require any further information, please do not hesitate ---- our office.
+= Should / to contact
+- Were / contacting
+- Had / to have contacted
+- Would / contact
+- Could / being contacted
+! Should + özne + V1 = If you should... (1. tip devrik). hesitate to V1.
+# cond
+
+[4] The findings, most of ---- contradict earlier studies, have been met ---- scepticism.
+= which / with
+- them / by
+- that / at
+- whose / from
+- what / to
+! ", most of which": virgülden sonra bağlantı ilgi zamiriyle kurulur; "most of them" iki yüklemi bağlayamaz. be met with: ile karşılanmak.
+# rel
+
+[4] Homo floresiensis, ---- in 2003 on an Indonesian island, was a species ---- average height was only about one metre.
+= discovered / whose
+- discovering / which
+- which discovered / that
+- was discovered / of which
+- having discovered / who
+! Pasif kısaltma: which was discovered → discovered. a species whose average height: türün boyu. "of which average height" için the gerekirdi (the average height of which).
+# rel
+
+[3] The extent ---- which the climate has changed can be seen in the rate ---- which the glaciers are retreating.
+= to / at
+- by / in
+- for / on
+- from / with
+- in / by
+! to the extent, at a rate/speed: isimle birlikte gelen edat, ilgi zamirinin önüne geçer.
+# rel
+
+[3] ---- causes some people to develop allergies while others remain unaffected ---- still not fully understood.
+= What / is
+- That / has
+- Which / are
+- How / was
+- Whether / does
+! "What causes ..." özne konumunda isim cümleciği; tekil yüklem: is. That tam cümle ister (öznesi eksik kalır).
+# noun
+
+[4] There is no evidence ---- the painting was stolen, nor ---- any explanation for its disappearance.
+= that / is there
+- which / there is
+- whether / has there
+- what / are there
+- of / there has been
+! evidence that + tam cümle (sıfat cümleciği değil, isim tamamlayıcı). nor + devrik: nor is there.
+# noun
+
+[3] The committee is considering ---- the deadline, as several applicants have asked ---- more time.
+= extending / to be given
+- to extend / giving
+- extend / being given
+- having extended / to give
+- to be extended / given
+! consider + Ving. ask to be V3: kendilerine süre "verilmesini" istiyorlar → pasif infinitive.
+# ger
+
+[4] The witness denied ---- the suspect, but later admitted ---- him leave the building.
+= knowing / to having seen
+- to know / to see
+- to have known / see
+- having known / seen
+- known / seeing to
+! deny + Ving. admit (to) + Ving: buradaki to edattır; daha önce olmuş iş → having seen. see + nesne + V1 (leave).
+# ger
+
+[4] ---- as one of the finest examples of Seljuk architecture, the building has been closed to visitors while it ----.
+= Regarded / is being restored
+- Regarding / has restored
+- To regard / is restoring
+- Having regarded / restores
+- Being regarded / restored
+! which is regarded as → Regarded as (pasif kısaltma). while it is being restored: şu anda onarılıyor (present continuous passive).
+# part
+
+[4] With temperatures ---- faster than predicted, scientists are calling for measures ---- immediately.
+= rising / to be taken
+- risen / taking
+- to rise / to take
+- rise / being taken
+- having been risen / taken
+! with + isim + Ving (aktif, süren durum). call for sth to be V3: bir şeyin yapılması çağrısında bulunmak. rise geçişsizdir, pasif olmaz.
+# part
+
+[2] The river is known ---- its clear water and is home ---- several endangered species.
+= for / to
+- as / of
+- by / for
+- with / in
+- about / from
+! known for: ile ünlü (known as: ... olarak bilinen). home to: -e ev sahipliği yapan.
+# prep
+
+[3] The success of the project cannot be attributed ---- a single factor; rather, it resulted ---- close cooperation between several institutions.
+= to / from
+- for / in
+- with / of
+- on / by
+- at / with
+! attribute to; result from (neden) ↔ result in (sonuç). close cooperation neden olduğu için from.
+# prep
+
+[4] The two theories differ ---- each other ---- terms of the importance they place on environmental factors.
+= from / in
+- with / by
+- to / on
+- of / at
+- between / for
+! differ from: -den farklı olmak; in terms of: bakımından.
+# prep
+
+[3] People who are exposed ---- high levels of noise ---- long periods may suffer permanent hearing loss.
+= to / over
+- with / since
+- by / until
+- for / during
+- at / from
+! exposed to; over long periods: uzun süre boyunca. "during long periods" bu anlamda kullanılmaz (during belirli bir dönem içindir).
+# prep
+
+[3] ---- the experiment has been repeated by independent teams, its results cannot be regarded as reliable.
+= Until
+- Once
+- Because
+- So that
+- Given that
+! "Tekrarlanana kadar güvenilir sayılamaz": Until + present perfect. Once/because olumlu ana cümle isterdi; ana cümledeki "cannot"a dikkat.
+# conn
+
+[4] The island has no airport and can only be reached by boat; ----, it receives thousands of visitors every summer.
+= nonetheless
+- accordingly
+- likewise
+- namely
+- hence
+! Ulaşım zor ↔ yine de çok ziyaretçi: nonetheless (= nevertheless, even so). hence/accordingly: bu nedenle, namely: yani, şöyle ki.
+# conn
+
+[4] ---- the drug itself is inexpensive to produce, the cost of testing it runs into hundreds of millions of dollars.
+= While
+- Since
+- As long as
+- In case
+- Only if
+! ucuz ↔ pahalı: While = Although/Whereas. "while" gördüğünde her zaman zaman bağlacı sanma.
+# conn
+
+[3] Bats navigate in the dark by producing sounds ---- high ---- humans cannot hear them.
+= so / that
+- such / as
+- too / for
+- as / as
+- enough / to
+! so + sıfat + that: sounds (that are) so high that ... . such + isim ister; too high for humans to hear olurdu.
+# conn
+
+[5] ---- his reputation as a difficult man, the director was loved by those who worked ---- him.
+= For all / under
+- As for / below
+- Owing to / over
+- In view of / beneath
+- Regardless / among
+! For all + isim = Despite (her şeye rağmen); az bilinen ama 90 bandının sevdiği yapı. work under sb: birinin emrinde çalışmak. Regardless tek başına isim almaz (regardless OF).
+# conn
+
+[4] ---- the archives have been opened to the public, researchers will be able to ---- the events of that period in detail.
+= Now that / examine
+- Lest / examining
+- Even if / examined
+- As though / be examined
+- Whereas / to examine
+! Now that: artık ... -dığına göre (neden). be able to + V1.
+# conn
+
+[3] ---- the two candidates seemed suitable for the post, so the committee decided to interview ---- applicants.
+= Neither of / other
+- None of / another
+- Both / others
+- Either / the other
+- Each of / the others
+! İki kişi → neither of (none of üç ve üzeri). other + çoğul isim; others ve the others tek başına kullanılır, arkasına isim almaz.
+# quant
+
+[4] ---- information is available about the painter's early life, but ---- letters written by his sister offer some clues.
+= Little / a few
+- Few / a little
+- A little / few
+- A few / little
+- Many / much
+! information sayılamaz → little (hemen hemen hiç, olumsuz). letters sayılabilir → a few (birkaç, olumlu). "a little ... but few" anlam bakımından ters.
+# quant
+
+[3] The larger the population of a city becomes, ---- it is to provide everyone with clean water.
+= the more difficult
+- more difficult
+- the most difficult
+- as difficult
+- so difficult
+! The + comparative ..., the + comparative.
+# comp
+
+[4] The surface of Venus is ---- hotter than that of Mercury, even though it is almost twice ---- from the Sun.
+= far / as far
+- very / farther
+- more / so far
+- most / the farthest
+- quite / as farther
+! Comparative güçlendirici: far hotter. Kat ifadesi: twice as far (from).
+# comp
+
+[4] The artist had the statue ---- in bronze and got his assistants ---- it to the exhibition hall.
+= cast / to carry
+- casting / carry
+- to cast / carrying
+- be cast / carried
+- casts / to be carried
+! have sth V3 (yaptırmak): cast (V3 = cast). get sb TO V1.
+# caus
+
+[4] The suspect is reported ---- the country shortly before the police ---- at his house.
+= to have left / arrived
+- to leave / have arrived
+- leaving / had arrived
+- having left / arrive
+- to be left / were arriving
+! is reported (şimdi) + daha önce olmuş eylem → to have V3. shortly before + past simple.
+# passive
+
+[5] Were it not ---- the financial support of a private foundation, the excavation ---- to continue.
+= for / would be unable
+- to / will be unable
+- of / had been unable
+- with / would have been unable
+- by / is unable
+! Were it not for + isim: ... olmasa(ydı) (şimdiki zaman 2. tip) → would be. If it had not been for olsaydı would have been gelirdi.
+# cond
+
+[4] So ---- that the audience remained silent for several seconds after the final note.
+= moving was the performance
+- the performance was moving
+- moving the performance was
+- was the performance moving
+- did the performance move
+! So + sıfat + be + özne + that: devrik.
+# inv
+
+[3] The new regulations require that all food products ---- clearly labelled, ---- where they are produced.
+= be / regardless of
+- are / in spite
+- were / according to
+- to be / depending
+- being / in case of
+! require that + V1 (subjunctive): be labelled. regardless of where: nerede üretildiğine bakılmaksızın. "in spite" of olmadan kullanılmaz.
+# noun
+
+@passage clz Why we yawn
+Almost everyone yawns, but nobody is entirely sure why. For a long time it was assumed that yawning supplied the brain with extra oxygen, {1} experiments in the 1980s showed that people do not yawn any more often when the amount of oxygen in the air is reduced. According to a more recent hypothesis, yawning helps to cool the brain. {2} an overheated computer slows down, the brain works less efficiently when its temperature rises even slightly, and a deep intake of air may bring it back to normal. What is beyond dispute is that yawning is contagious. Seeing, hearing or even reading about a yawn {3} enough to trigger one in many people. Interestingly, children do not usually catch yawns from others until they are about four, the age {4} they begin to understand other people's feelings. This has led some psychologists to suggest that contagious yawning is linked {5} empathy.
+@end
+[3] 1
+= but
+- so
+- or
+- because
+- unless
+! Varsayım ↔ deney bunu çürüttü: but.
+# conn
+
+[4] 2
+= Just as
+- Only if
+- In case
+- Even though
+- As soon as
+! Just as ..., (so) ...: tıpkı ... gibi; bilgisayar–beyin benzetmesi.
+# conn
+
+[3] 3
+= is
+- are
+- being
+- were
+- to be
+! Özne: "Seeing, hearing or even reading about a yawn" → or ile bağlı gerund'lar tekil sayılır: is enough to.
+# tense
+
+[3] 4
+= at which
+- in that
+- for whom
+- whose
+- of what
+! at the age of four → the age at which. in that = şu bakımdan ki (isimden sonra ilgi zamiri değildir).
+# rel
+
+[2] 5
+= to
+- for
+- by
+- from
+- of
+! be linked to: ile bağlantılı.
+# prep
+
+@passage clz The accidental antibiotic
+In September 1928, Alexander Fleming returned from holiday to find that one of his laboratory dishes had been contaminated by mould. He was about to throw it away {1} he noticed something unusual: the bacteria around the mould had disappeared. Fleming realised that the mould was producing a substance that killed bacteria, and he named it penicillin. {2}, he was unable to purify it in useful quantities, and after a few years he gave up the attempt. It was a team at Oxford, led by Howard Florey and Ernst Chain, that finally turned the discovery {3} a medicine at the beginning of the 1940s. Their work saved countless lives during the war and {4} earned them, together with Fleming, the Nobel Prize in 1945. In his speech, Fleming warned that careless use of the drug might lead bacteria to become resistant, a prediction that has {5} proved to be correct.
+@end
+[3] 1
+= when
+- while
+- until
+- since
+- as if
+! be about to V1 ... when: tam ... -mek üzereyken. Sabit ikilidir.
+# conn
+
+[2] 2
+= However
+- Therefore
+- Moreover
+- In other words
+- For instance
+! Keşif ↔ saflaştıramadı: However.
+# conn
+
+[3] 3
+= into
+- over
+- off
+- up
+- down
+! turn sth into: -e dönüştürmek. turn down: reddetmek, turn off: kapatmak, turn over: çevirmek/devretmek.
+# prep
+
+[4] 4
+= eventually
+- previously
+- hardly
+- rarely
+- accidentally
+! 1940'lardaki çalışma → 1945 ödülü: sonunda, neticede (eventually). Türkçedeki "eventüel" (olası) ile karıştırma.
+
+[4] 5
+= unfortunately
+- hopefully
+- deliberately
+- cautiously
+- reluctantly
+! Direnç öngörüsünün doğru çıkması olumsuz bir sonuç: unfortunately.
+
+@passage clz The economics of queues
+Waiting in line is one of the most irritating experiences of modern life, yet research suggests that it is not the length of the wait that annoys us most but {1} we experience it. An occupied wait feels shorter than an empty one, which is {2} mirrors are often placed next to lifts. When passengers at an airport in Houston complained about waiting too long for their luggage, the managers first hired more staff. The complaints continued {3} the average wait had fallen to eight minutes. They then moved the arrival gates further away from the baggage hall, {4} passengers to walk much longer before reaching their bags. Complaints dropped almost to zero. Fairness matters, too: most people would rather {5} in a single long queue than risk watching someone who came later being served first.
+@end
+[4] 1
+= how
+- that
+- which
+- whose
+- whom
+! "not the length of the wait but how we experience it": nasıl yaşadığımız. Bekleyişi yaşama biçimi → how.
+# noun
+
+[3] 2
+= why
+- when
+- where
+- because
+- so
+! which is why: bu yüzdendir ki. "which is because" ters yönde (nedenini) anlatırdı.
+# noun
+
+[4] 3
+= even though
+- so that
+- provided that
+- as though
+- in case
+! Şikâyetler sürdü ↔ bekleme süresi kısalmıştı: even though.
+# conn
+
+[3] 4
+= forcing
+- forced
+- to be forced
+- forces
+- being forced
+! ", which forced passengers to walk" → ", forcing passengers to ...": önceki eylemin sonucu.
+# part
+
+[3] 5
+= wait
+- to wait
+- waiting
+- waited
+- have waited
+! would rather + V1 + than + V1.
+# modal
+
+@type sc
+[4] ----, the medieval builders who constructed the great cathedrals relied on experience and simple geometry.
+= Lacking any scientific theory of how forces act on a structure
+- Unless they had access to modern measuring instruments
+- So that their buildings would collapse during construction
+- Whether they were paid regularly by the Church or not
+- By the time engineers are able to calculate loads precisely
+! Kısaltılmış neden cümlesi: As they lacked ... → Lacking. Özne (builders) uyumlu.
+
+[4] Hardly had the first settlers arrived on the island ----.
+= when they realised that there was no source of fresh water
+- than they had realised that there was no fresh water
+- since they were looking for a source of fresh water
+- until they have found a source of fresh water
+- although there was a source of fresh water nearby
+! Hardly/Scarcely had ... WHEN; No sooner had ... THAN. İkisini karıştırmak klasik hatadır.
+
+[4] ----, the pyramids of Giza continue to raise questions that archaeologists cannot answer.
+= Thoroughly as they have been studied
+- So thoroughly have they been studied
+- As they have been studied thoroughly by experts
+- However they have been thoroughly studied
+- No matter they have been studied thoroughly
+! Zarf + as + özne + yüklem = Although they have been thoroughly studied. However zarfa bitişik olmalıydı (However thoroughly).
+
+[3] Scientists have discovered that elephants can recognise themselves in a mirror, ----.
+= an ability once thought to be limited to humans and great apes
+- which they had never seen a mirror in the wild
+- so that their memory is known to be excellent
+- in case they live in large family groups
+- unless they were trained by researchers beforehand
+! Apozisyon (açıklayıcı isim öbeği): ", an ability (that was) once thought to be ...". Tam cümlenin virgülle isme bağlanması.
+
+[4] The question is not whether sea levels will rise ----.
+= but how quickly they will do so
+- so that coastal cities can be protected
+- because the ice sheets are melting rapidly
+- than how much damage they will cause
+- or else millions of people live near the coast
+! not whether X but how Y: paralel yapı. not ... but kalıbını "değil, ..." diye oku.
+
+[3] As antibiotics have no effect whatsoever on viruses, ----.
+= doctors should not prescribe them for the common cold
+- they have saved millions of lives since the 1940s
+- viruses are generally much smaller than bacteria
+- some bacteria have developed resistance to them
+- they were discovered by Alexander Fleming by chance
+! As = -dığı için. Mantıksal sonuç: soğuk algınlığı viral → antibiyotik yazılmamalı. Diğerleri doğru bilgi ama sonuç değil.
+
+[4] ----; the same cannot be said of its predecessor, which was withdrawn after only two years.
+= The new model has proved to be both safe and reliable
+- Engineers worked on the new model for several years
+- The company was founded at the end of the nineteenth century
+- The previous model had cost far less to produce
+- It is not known when the new model will be released
+! "the same cannot be said of" (aynı şey ... için söylenemez) → önceki cümle olumlu bir nitelik söylemeli.
+
+[4] Much as the public admires athletes for their physical abilities, ----.
+= it often underestimates the mental strength that competition requires
+- they train for several hours every day throughout the year
+- the Olympic Games are watched by billions of people
+- athletes have to follow a strict diet before a competition
+- so they earn far more money than ordinary people
+! Much as = Although (her ne kadar). admire ↔ underestimate zıtlığı; özne de tekil "it" (the public) ile sürüyor.
+
+[3] It is not known for certain ----, but most experts date it to the third century BC.
+= when the temple was built
+- that the temple was built by the Romans
+- whichever temple was the largest in the region
+- because the temple has been restored several times
+- what the temple was dedicated to a local goddess
+! "but most experts date it" → bilinmeyen şey tarih: when. what + tam cümle olmaz.
+
+[5] Far from solving the city's traffic problem, ----.
+= the new motorway has encouraged even more people to drive
+- drivers have been complaining about the new motorway
+- it took five years to complete the new motorway
+- there are more cars on the new motorway than ever
+- there are plans to build a new motorway in the north
+! Far from + Ving: ... şöyle dursun, tam tersine. Ving'in öznesi (sorunu çözmesi beklenen) = the new motorway.
+
+[4] The painting was sold for a record sum last year, ----.
+= only for experts to declare it a fake a few months later
+- so as not to be displayed in a private collection
+- having been declared a fake by experts since then
+- in order that it had been painted by Leonardo
+- by the time its artist becomes famous all over the world
+! only to / only for sb to V1: ... -di ama ne yazık ki (beklenmedik kötü sonuç). 90 bandında sık çıkan ince yapı.
+
+[3] Were governments to invest more in preventive medicine, ----.
+= they would spend far less on treating chronic diseases
+- fewer people had suffered from chronic diseases
+- chronic diseases are among the leading causes of death
+- hospitals will have been less crowded than today
+- they have reduced the cost of healthcare considerably
+! Were S to V1 = If S were to V1 (2. tip) → would V1.
+
+[4] ---- that many people carry the virus without showing any symptoms.
+= What makes the disease so difficult to control is
+- The reason why the disease spreads so easily it is
+- Patients should be isolated for at least a week
+- The virus was first identified by a team of researchers
+- Because the disease is so difficult to control
+! What ... is that ...: What cümleciği özne, is yüklem. İkinci seçenekte fazladan "it" var.
+
+[3] Some birds build elaborate nests that take weeks to complete, ----.
+= while others simply lay their eggs on bare ground
+- another lays its eggs directly on bare ground
+- because the others prefer to live in colonies
+- so others have never been observed building one
+- as long as the other steals the nests of smaller birds
+! Some ..., while others ...: karşılaştırma çifti. "another lays" bağlaçsız iki cümleyi virgülle birleştirir (hata).
+
+[4] Given the enormous distances involved, ----.
+= it is unlikely that humans will ever travel to another star system
+- the nearest star system was discovered in the nineteenth century
+- many stars are considerably larger than our own Sun
+- astronomers have been studying stars since ancient times
+- several countries are cooperating in space research
+! Given + isim: göz önüne alındığında. Uzaklık verisi → yolculuğun olası olmaması.
+
+[5] Researchers found no link between the vaccine and the disease; ----.
+= nor did they find any evidence that it caused other side effects
+- neither they found evidence of any other side effects
+- so did they find any evidence of other side effects
+- either did they find that it caused other side effects
+- not only did they find evidence of other side effects
+! Olumsuz cümleden sonra nor + devrik (nor did they find). neither ile kurulsaydı da devrik olurdu: neither did they.

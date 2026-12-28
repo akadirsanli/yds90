@@ -1,0 +1,142 @@
+## tense|Zaman uyumu (Tenses)
+> Seçeneklere bakmadan önce zaman ifadesini bul; YDS'de zaman sorusunun cevabı çoğunlukla cümlenin öbür ucundadır.
+- since + V2, ana cümle have/has V3 || Since the law came into force, crime has fallen.
+- By the time + V2 → had V3; By the time + V1 → will have V3 || By the time help arrived, the ship had sunk.
+- for centuries / for years + geçmiş bağlam → had been Ving || Scholars had been trying to read the script for centuries.
+- so far, to date, over the past decade, recently → present perfect || Prices have doubled over the past decade.
+- Belirli geçmiş tarih (in 1928, in the eighth century) → yalnızca past simple || Paper-making reached Baghdad in the eighth century.
+- Zaman bağlaçlarından sonra will/would gelmez || We will know more once the data are analysed.
+- is expected / projected / likely to V1: geleceğe ilişkin öngörü || The population is projected to exceed nine billion.
+! Ölmüş kişiler için present perfect kullanılmaz: "Picasso has painted..." yanlış.
+! It is (high) time + V2, would rather + özne + V2: biçim past, anlam şimdi.
+! Özne uzunsa yüklemi özneyle eşleştir: The number of ... is; A number of ... are.
+## modal|Modals ve çıkarım
+> Çoğu modal sorusu iki şeyi ölçer: kanıta dayalı çıkarım mı, eleştiri/pişmanlık mı?
+- must have V3: kesin olumlu geçmiş çıkarım || The ground is wet; it must have rained.
+- can't / couldn't have V3: kesin olumsuz geçmiş çıkarım || They can't have built it without iron tools.
+- may / might / could have V3: belirsiz geçmiş olasılık || The city may have been abandoned after a drought.
+- should / ought to have V3: yapılmalıydı, yapılmadı || The patients should have been informed.
+- needn't have V3: gerek yoktu ama yapıldı || You needn't have waited.
+- didn't need to V1: gerek yoktu (yapılıp yapılmadığı belirsiz) || We didn't need to wait, so we left.
+- would rather V1 than V1; had better V1; may as well V1 || She would rather resign than apologise.
+- used to V1 (artık yapmıyor) ↔ be used to Ving (alışkın) || They are used to working at night.
+! must'ın olumsuz çıkarımı mustn't değil can't'tir.
+! Judging by, no doubt, there is evidence that → çıkarım; instead, but nobody did → should have.
+## passive|Edilgen ve ettirgen
+> Boşluktan sonra nesne yoksa ve fiil geçişliyse ilk şüphen passive olsun.
+- is said / believed / thought / reported to V1 (aynı zaman) || He is believed to live in Rome.
+- is said / believed to have V3 (daha önce) || She is believed to have written the letters.
+- have sth V3 = get sth V3 (yaptırmak) || They had the statue restored.
+- have sb V1 ↔ get sb to V1 || They got the assistant to carry the box.
+- modal + be V3 / have been V3 || The error could have been avoided.
+- need / require / deserve + Ving = to be V3 || The roof needs repairing.
+! Geçişsiz fiiller passive olmaz: occur, happen, rise, emerge, consist of, belong to, disappear, result in, lack.
+! make/see/hear/let: aktifte V1, passive'de make/see/hear + to V1 (He was made to leave).
+## cond|Koşul cümleleri
+> Önce "gerçek mi, varsayım mı", sonra "ne zaman" sorusunu sor.
+- Tip 1: If + V1, will V1 || If the ice melts, sea levels will rise.
+- Tip 2: If + V2, would V1 || If the Moon disappeared, the tides would weaken.
+- Tip 3: If + had V3, would have V3 || If they had left earlier, they would have survived.
+- Karma: If + had V3 (geçmiş), would V1 (şimdi) || If it had been insured, the owners would be rich today.
+- Devrik: Had S V3 / Were S (to V1) / Should S V1 || Had it not rained, the fire would have spread.
+- Were it not for (şimdi) ↔ Had it not been for (geçmiş) + isim || Were it not for bees, many crops would vanish.
+- But for / Without + isim = olmasa(ydı) || But for his help, we would have failed.
+! Devrik yapıda olumsuzluk ayrı yazılır: Had it not been... (Hadn't it been değil).
+! "today, now" + "had V3" birlikteyse karma koşuldur.
+! unless = if ... not; unless'li cümlede ikinci bir not'a dikkat et.
+## rel|Sıfat cümlecikleri (Relative)
+> Boşluktan sonrasına bak: yüklem mi geliyor, tam cümle mi, isim mi?
+- + yüklem → who / which / that || The team that made the discovery
+- + eksik (nesnesiz) cümle → who(m) / which / that / Ø || The theory (which) he proposed
+- + tam cümle → where / when / why / in which || The laboratory in which it was produced
+- + isim + yüklem → whose || Animals whose habitat is shrinking
+- Sayı/miktar + of + which/whom || Three studies, two of which were inconclusive, ...
+- Önceki cümlenin tamamı → , which || Prices fell, which surprised economists.
+- Kısaltma: aktif Ving, pasif V3, the first/only/last to V1 || the only species to survive
+! Virgülden sonra that gelmez.
+! Edattan sonra that/who gelmez: with whom, in which, to what extent.
+! what = the thing(s) which; önünde isim varsa what gelmez.
+## noun|İsim cümlecikleri
+> Cümlenin öznesi ya da nesnesi bir cümle olabilir; eksik öge varsa what/who/which, eksik yoksa that/whether/how/why.
+- that + tam cümle || It is clear that the climate is changing.
+- what + eksik cümle || What surprised them was the size of the skull.
+- whether (or not) + tam cümle; edattan ve to'dan önce if gelmez || It depends on whether the funding is approved.
+- the fact / idea / evidence / claim that + tam cümle || There is no evidence that it works.
+- whoever / whatever / whichever || Whoever breaks the rule will be fined.
+- suggest, recommend, insist, demand, require, essential, vital that + S + V1 || It is vital that every child be vaccinated.
+! "The fact that ..." koca bir öznedir; sonra yüklem ara (is, does not mean).
+! suggest "öne sürmek, göstermek" anlamındaysa normal zaman kullanılır: The data suggest that it is safe.
+## ger|Gerund ve infinitive
+> Fiilden sonra ne geldiğini liste hâlinde bilmek gerekiyor; anlam değişen fiiller en sevilen sorudur.
+- + Ving: avoid, consider, deny, admit, risk, postpone, suggest, involve, resent, practise || They considered moving the capital.
+- + to V1: decide, refuse, manage, tend, afford, fail, claim, hesitate, attempt || The team failed to replicate the result.
+- Edat + Ving; "to"nun edat olduğu kalıplar: look forward to, object to, be used to, in addition to, contribute to, with a view to || He objected to being photographed.
+- remember / forget / regret + Ving (geçmiş) ↔ + to V1 (yapılacak) || He regretted selling the painting.
+- stop Ving (bırakmak) ↔ stop to V1 (yapmak için durmak) || She stopped to read the sign.
+- Önce olmuş: having V3 / to have V3 || He denied having met her.
+- Pasif: being V3 / to be V3 || The tribe avoided being discovered.
+! There is no point in, it is no use, it is worth, can't help + Ving.
+! help sb (to) V1; make/let sb V1; allow/enable/encourage sb to V1.
+## part|Participle (kısaltmalar)
+> Kısaltmanın öznesi, virgülden sonraki ana cümlenin öznesi olmalıdır. İlk kontrol hep bu.
+- Ving: aktif, aynı anda || Working at night, the team avoided the heat.
+- V3: pasif || Built in 1889, the tower was meant to be temporary.
+- Having V3: aktif, daha önce || Having failed twice, she tried a new method.
+- Having been V3: pasif, daha önce || Having been buried for centuries, the city was well preserved.
+- , Ving: önceki cümlenin sonucu (= , which + yüklem) || The dam broke, flooding the valley.
+- with + isim + Ving/V3 || With prices rising, families are saving less.
+- Bağlaç + Ving/V3: when used, if left, while working, although written || If left untreated, the infection spreads.
+! Dangling participle: "Walking home, the rain started" yanlış; yürüyen yağmur değil.
+! Not olumsuzluk eki başa gelir: Not knowing what to do, ...
+## conn|Bağlaçlar ve geçiş ifadeleri
+> İki soru sor: (1) Boşluktan sonra cümle mi, isim mi geliyor? (2) İki taraf aynı yönde mi, zıt yönde mi?
+- + cümle: although, whereas, since, now that, provided that, lest, so that || Now that the ice has melted, ships can pass.
+- + isim/Ving: despite, owing to, given, regardless of, in view of, notwithstanding || Given the evidence, the verdict was no surprise.
+- Geçiş zarfı (iki ayrı cümle; ; ya da . ile): however, therefore, moreover, nonetheless || It was cheap; nonetheless, nobody bought it.
+- in case (olur da diye) ↔ in case of (durumunda) || Take water in case the well is dry.
+- so ... that / such ... that; too ... to; enough to || It was such a success that it was repeated.
+- not only ... but also, either ... or, neither ... nor, both ... and, not so much ... as || It is not so much a theory as a guess.
+! while ve since'in iki anlamı var: while (iken / oysa), since (-den beri / -dığı için).
+! otherwise = yoksa; on the contrary = tam tersine (önceki ifade olumsuzdur); by contrast = buna karşılık (iki farklı şey).
+! lest'ten sonra V1 ya da should V1 gelir ve olumsuzluk eklenmez.
+## prep|Edatlar
+> Edat sorusu ya bir eşdizimdir (rely on) ya da anlam/zaman-yer mantığıdır. Edatlı eşdizim destesi bu konunun ana malzemesi.
+- from → to, between → and, by (en geç) ↔ until (-e kadar sürekli) || The work must be finished by Friday.
+- in terms of, on account of, on behalf of, by means of, in favour of, with regard to || He spoke on behalf of the victims.
+- among (ikiden çok) ↔ between (iki ya da tek tek) || The custom survives among shepherds.
+- over the past decade, throughout the year, within a week, during the war || It changed within a generation.
+- increase / rise / decline / reduction IN; effect / impact / influence ON; need / demand / reason FOR; solution / access / threat TO || a decline in biodiversity
+! result in (sonucu doğurmak) ↔ result from (kaynaklanmak).
+! during + isim, while + cümle, for + süre.
+! despite of diye bir şey yok; in spite of var.
+## quant|Miktar belirteçleri
+> Üç şeye bak: sayılabilir mi, olumlu mu, kaç kişi/şey var?
+- few / little (yok denecek kadar az, olumsuz) ↔ a few / a little (biraz, olumlu) || Few people survived, but a little food was found.
+- both / either / neither (iki) ↔ all / any / none (üç ve üzeri) || Neither of the two theories is convincing.
+- each / every + tekil; each of / one of + çoğul isim + tekil yüklem || Each of the samples was tested.
+- another + tekil; other + çoğul/sayılamayan; others tek başına; the other iki şeyin diğeri || one brother in Rome, the other in Milan
+- a great deal of / an amount of + sayılamayan; a large number of + çoğul || a great deal of evidence
+- hardly any = almost no; quite a few = epey çok || Quite a few scientists disagree.
+! the number of + çoğul isim + TEKİL yüklem.
+! much ve any olumlu düz cümlede şüpheli seçeneklerdir.
+## comp|Karşılaştırma
+> Boşluğun yanında than varsa comparative, as varsa as...as, the ve of/in varsa superlative.
+- Güçlendirici: much, far, a lot, considerably, even, slightly + comparative || far more complex than
+- Kat: twice / three times as ... as || twice as large as France
+- The + comparative, the + comparative || The deeper they dug, the older the finds became.
+- as ... as; not so ... as; the same ... as || as reliable as the original
+- Tekrardan kaçınma: that of (tekil), those of (çoğul) || The climate is like that of Spain.
+- no more ... than, no less ... than, by far the + superlative || by far the oldest building
+! very, so, too comparative ile kullanılmaz.
+! superior, inferior, senior, prior, preferable + TO (than değil).
+## inv|Devrik yapı ve vurgu
+> Cümle olumsuz ya da kısıtlayıcı bir ifadeyle başlıyorsa yardımcı fiili öznenin önünde ara.
+- Never, Rarely, Seldom, Hardly, Little + yardımcı fiil + özne || Rarely has a book caused such debate.
+- Hardly / Scarcely had S V3 when ...; No sooner had S V3 than ... || No sooner had it opened than it closed.
+- Only then / Only after ... / Not until ... + ana cümle devrik || Only after the war did the truth emerge.
+- Under no circumstances, On no account, At no time + devrik || On no account must the door be opened.
+- So + sıfat + be + S + that; Such + be + S + that || So great was the damage that it was demolished.
+- nor / neither + yardımcı fiil + S || nor is there any evidence
+- It is/was X that ...: vurgulu yapı || It was a clockmaker that solved the problem.
+! Not until ve Only after'dan hemen sonraki yan cümle düz dizilir; devriklik ana cümlededir.
+! Sıfat/zarf + as + S + V = Although: Strange as it may seem, ...

@@ -1,0 +1,480 @@
+@set x
+@type tr
+[4] No matter how sophisticated a computer model may be, its predictions are only as reliable as the data on which it is based.
+= Bir bilgisayar modeli ne kadar gelişmiş olursa olsun, öngörüleri ancak dayandığı veriler kadar güvenilirdir.
+- Bir bilgisayar modeli ne kadar gelişmişse, dayandığı veriler ve yaptığı öngörüler de o kadar güvenilirdir.
+- Bir bilgisayar modelinin öngörüleri, dayandığı veriler güvenilir olduğu sürece gelişmiş sayılabilir.
+- Gelişmiş bilgisayar modelleri bile, dayandıkları verilerin güvenilir olup olmadığını öngöremez.
+- Dayandığı veriler ne kadar güvenilir olursa olsun, bir bilgisayar modelinin öngörüleri her zaman doğru çıkmaz.
+! No matter how + sıfat: ne kadar ... olursa olsun; only as reliable as: ancak ... kadar güvenilir. "ne kadarsa o kadar" the more..., the more... yapısının karşılığıdır.
+
+[4] Contrary to popular belief, the Great Wall of China is not visible to the naked eye from the Moon, nor is it a single continuous structure.
+= Yaygın kanının aksine, Çin Seddi Ay'dan çıplak gözle görülemez; ayrıca kesintisiz tek bir yapı da değildir.
+- Yaygın kanıya göre Çin Seddi, kesintisiz tek bir yapı olmadığı için Ay'dan çıplak gözle görülemez.
+- Yaygın kanının aksine, Çin Seddi kesintisiz bir yapı değildir, ancak Ay'dan çıplak gözle görülebilir.
+- Çin Seddi'nin Ay'dan çıplak gözle görülebildiği ve kesintisiz tek bir yapı olduğu yaygın bir kanıdır.
+- Çin Seddi'nin Ay'dan çıplak gözle görülemediği bilinse de, kesintisiz tek bir yapı olmadığı pek bilinmez.
+! Contrary to popular belief: yaygın kanının aksine. nor is it: ... da değildir (olumsuzluğu sürdürür). Neden ilişkisi (olmadığı için) yoktur.
+
+[4] The archaeologist argued that the city had been abandoned not because of a sudden disaster but as a result of a gradual decline in trade.
+= Arkeolog, kentin ani bir felaket yüzünden değil, ticaretin kademeli olarak gerilemesi sonucunda terk edildiğini savundu.
+- Arkeolog, kentin hem ani bir felaket hem de ticaretin kademeli olarak gerilemesi yüzünden terk edildiğini savundu.
+- Arkeoloğa göre, ani bir felaketin ardından ticaret kademeli olarak gerilemiş ve bunun sonucunda kent terk edilmiştir.
+- Arkeolog, kentin terk edilmesinin ticarette ani bir gerilemeye yol açtığını savundu.
+- Arkeolog, ticaretin gerilemesinin kentin terk edilmesinden çok ani bir felaketle ilgili olduğunu savundu.
+! not because of X but as a result of Y: X yüzünden değil, Y sonucunda.
+
+[5] It would be naive to assume that technological progress will automatically translate into greater well-being for all.
+= Teknolojik ilerlemenin kendiliğinden herkes için daha fazla refaha dönüşeceğini varsaymak saflık olur.
+- Teknolojik ilerlemenin herkes için daha fazla refah sağlamayacağını düşünmek saflıktır.
+- Teknolojik ilerlemenin kendiliğinden gerçekleşeceğini ve herkesin refahını artıracağını varsaymak yanlış olmuştur.
+- Teknolojik ilerlemenin herkesin refahına eşit ölçüde katkıda bulunması kendiliğinden gerçekleşebilecek bir şey değildir.
+- Herkes için daha fazla refahın ancak teknolojik ilerlemeyle sağlanabileceğini varsaymak saflık olur.
+! It would be naive to: ... saflık olur. translate into burada "çevirmek" değil "dönüşmek, sonuç vermek". automatically → kendiliğinden; ikinci ifade olumsuzluk ekleyerek anlamı ters çeviriyor.
+
+[4] Scientists are now able to edit genes with such precision that hereditary diseases once considered incurable may soon be treated.
+= Bilim insanları artık genleri öyle bir hassasiyetle düzenleyebilmektedir ki bir zamanlar tedavi edilemez sayılan kalıtsal hastalıklar yakında tedavi edilebilir.
+- Bilim insanları genleri hassasiyetle düzenleyebildikleri için, tedavi edilemez sayılan kalıtsal hastalıklar artık tedavi edilmektedir.
+- Bilim insanları, tedavi edilemez sayılan kalıtsal hastalıkları tedavi edebilmek için genleri hassasiyetle düzenlemeye çalışmaktadır.
+- Bilim insanlarının genleri hassasiyetle düzenleyebilmesi hâlinde, kalıtsal hastalıkların çoğu yakında tedavi edilebilecektir.
+- Artık genler o kadar hassas biçimde düzenlenebilmektedir ki kalıtsal hastalıkların tümü tedavi edilebilir sayılmaktadır.
+! such precision that: öyle bir hassasiyetle ... ki. once considered incurable: bir zamanlar tedavi edilemez sayılan. may soon: olasılık.
+
+[4] Hardly any country has managed to reduce poverty without investing in the education of girls.
+= Kız çocuklarının eğitimine yatırım yapmadan yoksulluğu azaltmayı başarabilen ülke yok denecek kadar azdır.
+- Kız çocuklarının eğitimine yatırım yapan ülkelerin hiçbiri yoksulluğu azaltmakta zorlanmamıştır.
+- Hiçbir ülke, kız çocuklarının eğitimine yatırım yapmadıkça yoksulluğu tamamen ortadan kaldıramaz.
+- Yoksulluğu azaltmakta zorlanan ülkeler, kız çocuklarının eğitimine çok az yatırım yapanlardır.
+- Bazı ülkeler, kız çocuklarının eğitimine yatırım yapmadan da yoksulluğu azaltmayı başarmıştır.
+! hardly any: neredeyse hiç, yok denecek kadar az. "Hiçbir" mutlak olumsuzdur; reduce (azaltmak) ≠ ortadan kaldırmak.
+
+[4] Bilim insanları, balinaların iletişim kurmak için kullandıkları seslerin sanılandan çok daha karmaşık bir yapıya sahip olduğunu keşfetmiştir.
+= Scientists have discovered that the sounds whales use to communicate have a far more complex structure than previously thought.
+- Scientists have discovered that whales use far more complex sounds to communicate than any other animal.
+- Scientists previously thought that the sounds whales use to communicate had a very complex structure.
+- The complex structure of the sounds that whales use to communicate has only recently been studied by scientists.
+- Scientists have discovered how whales communicate by using sounds that have a more complex structure than thought.
+! sanılandan çok daha → far more ... than previously thought. "yapıya sahip" → have a structure. Beşincide "how" ek anlam getiriyor.
+
+[4] Bir toplumun gelişmişlik düzeyi, sahip olduğu doğal kaynaklardan çok, bu kaynakları nasıl kullandığıyla ölçülmelidir.
+= The level of development of a society should be measured not so much by the natural resources it has as by how it uses them.
+- The level of development of a society should be measured both by the natural resources it has and by how it uses them.
+- A society that has many natural resources should be able to use them to raise its level of development.
+- How a society uses its natural resources depends on its level of development rather than on how many it has.
+- The more natural resources a society has, the more its level of development depends on how it uses them.
+! -den çok ...-yla → not so much by X as by Y (= by Y rather than X). ölçülmelidir → should be measured.
+
+[5] Söz konusu ilaç piyasaya sürülmeden önce daha kapsamlı biçimde test edilmiş olsaydı, bu kadar çok hastanın zarar görmesi önlenebilirdi.
+= Had the drug in question been tested more thoroughly before it was put on the market, harm to so many patients could have been prevented.
+- If the drug in question is tested more thoroughly before being put on the market, harm to many patients can be prevented.
+- The drug in question should have been tested more thoroughly so that it would not harm so many patients on the market.
+- Since the drug in question was not tested thoroughly before it was put on the market, many patients were harmed by it.
+- Had the drug in question not been put on the market, so many patients would not have been harmed without being tested.
+! test edilmiş olsaydı ... önlenebilirdi → Had it been tested ... could have been prevented. "Since ... not tested" aynı olayı anlatır ama koşul yapısını nedene çevirir.
+
+[4] Ne kadar deneyimli olurlarsa olsunlar, dağcılar hava koşullarını hafife almamalıdır.
+= However experienced they may be, mountaineers should not underestimate weather conditions.
+- Since they are so experienced, mountaineers do not underestimate weather conditions.
+- The more experienced mountaineers are, the less they underestimate weather conditions.
+- Mountaineers should be experienced enough not to underestimate weather conditions.
+- Although they are experienced, most mountaineers tend to underestimate weather conditions.
+! Ne kadar ... olursa olsun → However + sıfat + S may be. hafife almak → underestimate.
+
+[4] Yazarın son romanının eleştirmenlerce bu denli beğenilmesinin nedeni, alışılmış anlatı kalıplarını reddetmesidir.
+= The reason why the author's latest novel has been so highly praised by critics is that it rejects conventional narrative patterns.
+- Because critics reject conventional narrative patterns, they have highly praised the author's latest novel.
+- The author's latest novel has been highly praised by critics even though it rejects conventional narrative patterns.
+- Critics have praised the author's latest novel more highly than his earlier works, which followed conventional narrative patterns.
+- What critics expected of the author's latest novel was that it should reject conventional narrative patterns.
+! ...-sının nedeni ...-sıdır → The reason why ... is that ... . Kalıpları reddeden roman, eleştirmenler değil.
+
+[5] Sorun, elimizde yeterli bilgi olmaması değil, bu bilgiyi politikaya dönüştürecek iradenin bulunmamasıdır.
+= The problem is not that we do not have enough information but that the will to turn it into policy is lacking.
+- The problem is that we have neither enough information nor the will to turn it into policy.
+- We have enough information, so it should not be a problem to turn it into policy.
+- The problem is not only that we lack information but also that we lack the will to turn it into policy.
+- Unless we have enough information, the lack of will to turn it into policy will not be a problem.
+! X değil, Y → not that ... but that ... . neither/nor ve not only/but also iki eksikliği de kabul eder; Türkçe cümle birincisini reddediyor.
+
+@passage rd The language of whistles
+On the island of La Gomera in the Canaries, shepherds have for centuries spoken to one another across deep valleys without raising their voices. They whistle. Silbo Gomero is not a simple code of agreed signals, like the whistles used to train dogs, but a full substitute for spoken Spanish: the vowels and consonants are converted into a small set of whistled sounds that differ in pitch and continuity. A skilled whistler can be understood at a distance of several kilometres, far beyond the reach of a shout.
+By the second half of the twentieth century, the practice was in danger of vanishing. Emigration, roads and, above all, the telephone had made it largely unnecessary, and many parents associated it with poverty. In 1999, however, the local government made it a compulsory subject in schools, and ten years later UNESCO added it to its list of intangible cultural heritage. Today practically every child on the island can understand it.
+Silbo has also attracted the attention of neuroscientists. Brain scans have shown that in people who know it, whistled sentences activate the same regions as spoken language, whereas in other listeners they are processed merely as sounds. The finding suggests that the human brain is remarkably flexible about the form that a language may take.
+@end
+[3] The author compares Silbo with the whistles used to train dogs in order to ----.
+= stress that Silbo can express anything that can be said in Spanish
+- show that both of them are understood over long distances
+- explain how the shepherds of La Gomera control their animals
+- suggest that Silbo developed from a system used with animals
+- point out that Silbo is more difficult to learn than it seems
+! "not a simple code of agreed signals ... but a full substitute for spoken Spanish": tam ikame → her şeyi ifade edebilir.
+
+[3] According to the passage, the main cause of the decline of Silbo was ----.
+= the spread of a modern means of communication
+- the decision of schools to stop teaching it
+- the difficulty of understanding it from far away
+- the arrival of people who did not speak Spanish
+- the negative attitude of the local government
+! "above all, the telephone": above all = her şeyden önce → ana neden. Yol ve göç de var ama "main" sorulmuş.
+
+[4] It can be inferred from the passage that parents on the island ----.
+= once regarded the whistled language as a sign of low social status
+- were opposed to the law that made Silbo compulsory
+- have always taught their children how to whistle at home
+- used Silbo mainly to talk to relatives who had emigrated
+- could not understand the whistles used by shepherds
+! "many parents associated it with poverty" → düşük toplumsal statüyle özdeşleştirme.
+
+[4] What do the brain scans mentioned in the last paragraph reveal?
+= Whistles are treated as language only by those who have learned the system.
+- People who know Silbo have better hearing than other people.
+- Whistled language activates more regions of the brain than speech does.
+- The brain needs more time to process whistles than spoken words.
+- Children learn whistled languages more easily than adults do.
+! Bilenlerde konuşma bölgeleri etkin; diğerlerinde "merely as sounds". only by those who have learned eşdeğeri.
+
+@passage rd The price of being watched
+In the 1920s and early 1930s, researchers at the Hawthorne Works, a factory near Chicago, carried out a series of experiments to find out how working conditions affected productivity. In one of them, the lighting was improved, and output rose. When the lighting was made worse again, however, output appeared to rise once more. The workers, it was concluded, were responding not to the light but to the attention they were receiving. The idea that people change their behaviour when they know that they are being observed became famous as the "Hawthorne effect" and is still mentioned in almost every introductory textbook on management.
+It is a good story, and that may be part of the problem. When economists re-examined the surviving data in 2011, they found that the supposed effect was far weaker than had been claimed: some of the increases could be explained by the fact that the lighting was usually changed on Sundays, so that the first measurements were taken on Mondays, when output was higher anyway.
+None of this means that observation has no influence on people. Doctors, for instance, have been shown to wash their hands more frequently when they are aware of an observer. The lesson of Hawthorne is rather that a finding can be repeated so often that nobody thinks of checking it.
+@end
+[3] The original researchers believed that productivity increased because workers ----.
+= were aware that someone was interested in what they were doing
+- were able to see better as a result of improved lighting
+- had been promised higher wages if they worked harder
+- wanted to finish the experiment as soon as possible
+- were afraid of losing their jobs during the economic crisis
+! "responding not to the light but to the attention they were receiving".
+
+[4] The re-examination of the data in 2011 showed that ----.
+= the timing of the changes had influenced the results
+- the original researchers had deliberately changed the figures
+- the workers had been informed about the aim of the study
+- lighting had a stronger effect than had been assumed
+- output was usually lower at the beginning of the week
+! Pazar değişiklik → pazartesi ölçüm → üretim zaten yüksek: zamanlama sonucu etkilemiş. Son seçenek bunun tersi (Mondays: higher).
+
+[4] The author mentions doctors in order to ----.
+= make it clear that being observed can indeed affect behaviour
+- criticise the lack of hygiene in modern hospitals
+- prove that the Hawthorne experiments were reliable
+- compare working conditions in hospitals and factories
+- suggest that doctors should be observed more often
+! "None of this means that observation has no influence" iddiasına örnek: çift olumsuz = etkisi vardır.
+
+[5] The main point made by the author in the passage is that ----.
+= a widely accepted finding may rest on weaker evidence than people assume
+- economists are better at analysing data than psychologists
+- textbooks on management should not include old experiments
+- people work harder when their working conditions are improved
+- experiments carried out in factories can never be trusted
+! Son cümle ana fikri verir: tekrar edildiği için kimse denetlemiyor. never / should not gibi mutlak ifadeler metni aşıyor.
+
+@passage rd The seed vault
+Deep inside a frozen mountain on the Norwegian island of Spitsbergen, some 1,300 kilometres from the North Pole, lies one of the most important rooms in the world. The Svalbard Global Seed Vault, opened in 2008, holds more than a million samples of seeds from almost every country, kept at minus eighteen degrees Celsius. It is often called a "doomsday vault", but its everyday purpose is less dramatic. There are well over a thousand seed banks around the globe, and many are vulnerable to war, flooding, power cuts or simple lack of money. Svalbard stores copies of their collections, much as one might keep a second copy of important files.
+The first withdrawal came sooner than expected. In 2015, scientists who had been forced to leave their seed bank near Aleppo because of the war in Syria asked for some of their samples back. The seeds were planted in Lebanon and Morocco, and new copies were later returned to the vault.
+Why go to so much trouble? Modern agriculture relies on a small number of highly productive varieties, which makes it efficient but fragile: a single new disease could devastate an entire crop. Old and neglected varieties may contain precisely the genes needed to resist it. Losing them would be like burning a library of books that nobody has yet read.
+@end
+[3] According to the passage, the main function of the Svalbard vault is to ----.
+= serve as a backup for other seed collections
+- provide farmers with seeds that are more productive
+- protect the plants that grow in the Arctic region
+- replace seed banks that can no longer be financed
+- supply food after a global nuclear disaster
+! "stores copies of their collections, much as one might keep a second copy of important files" = yedek (backup).
+
+[3] The case of the seed bank near Aleppo illustrates ----.
+= how the vault can be useful in practice
+- why seeds should not be stored in hot countries
+- how difficult it is to transport seeds abroad
+- why some countries refused to send samples
+- how quickly seeds lose their ability to grow
+! İlk geri çekme örneği, sistemin gerçekten işe yaradığını gösteriyor.
+
+[4] According to the passage, modern agriculture is "fragile" because it ----.
+= depends on a very limited range of plant varieties
+- requires more water than traditional farming
+- produces less food than the population needs
+- uses seeds that cannot be stored for a long time
+- is practised mostly in regions affected by war
+! "relies on a small number of highly productive varieties, which makes it efficient but fragile".
+
+[5] By comparing old varieties to books that nobody has yet read, the author implies that ----.
+= their potential value has not been fully discovered
+- they are of interest only to historians and librarians
+- scientists are unwilling to spend time studying them
+- they contain information that is no longer up to date
+- they should be described in books before they disappear
+! Okunmamış kitap = içeriği (genleri) henüz bilinmeyen kaynak → gizli değer.
+
+@passage rd Do we need boredom?
+Boredom has a bad reputation. We think of it as a waste of time, a sign of laziness or, in children, a warning that trouble is about to begin. With a smartphone in every pocket, it has also become remarkably easy to avoid. Yet a number of psychologists suspect that in eliminating boredom we may be losing something valuable.
+In one British study, participants were first asked to copy numbers from a telephone directory and then to think of as many uses as possible for a pair of plastic cups. They came up with more ideas, and more original ones, than a group that had gone straight to the cups. In a follow-up experiment, those who had merely read the numbers, an even duller task, did better still on some of the tests. The researchers believe that when the outside world offers too little stimulation, the mind begins to look for it elsewhere, by daydreaming and making unusual connections.
+This does not mean that every kind of boredom is beneficial. People who are easily and frequently bored are more likely to suffer from depression and to take dangerous risks. What matters, it seems, is what we do with the feeling: whether we treat it as an itch to be scratched at once or as a signal that our present activity no longer satisfies us and that something else might.
+@end
+[3] The first paragraph suggests that nowadays people ----.
+= can escape boredom with little effort
+- are bored more often than in the past
+- consider boredom to be useful for children
+- use smartphones because they are lazy
+- have become more tolerant of boredom
+! "With a smartphone in every pocket, it has also become remarkably easy to avoid."
+
+[4] It is understood from the passage that on some of the tests, the participants who performed best were those who ----.
+= carried out the most boring task beforehand
+- were allowed to start with the cups immediately
+- copied the numbers more quickly than the others
+- were given more time to think about the cups
+- had used plastic cups in unusual ways before
+! "those who had merely read the numbers, an even duller task, did better still": still + comparative = daha da iyi.
+
+[4] The researchers explain the results by claiming that boredom ----.
+= encourages the mind to create its own stimulation
+- helps people to concentrate on a single task
+- makes people more interested in the outside world
+- improves memory by giving the brain time to rest
+- reduces the fear of giving a wrong answer
+! "the mind begins to look for it (stimulation) elsewhere, by daydreaming".
+
+[5] Which of the following would the author most likely agree with?
+= Boredom can be a helpful signal if we respond to it wisely.
+- Children should be protected from boredom at school.
+- People who are never bored are the most creative ones.
+- Smartphones should be banned in order to increase creativity.
+- Boredom is harmful regardless of how people react to it.
+! Son cümle: önemli olan duyguyla ne yaptığımız. "most likely agree" sorularında ılımlı (can, if) ifadeler genellikle doğru, mutlak ifadeler yanlıştır.
+
+@type dlg
+[3] Reporter: There are rumours that the dig will be stopped this summer. Are they true?
+Archaeologist: ----
+Reporter: How much would you need to continue until the end of the season?
+Archaeologist: Around fifty thousand euros, which isn't a great deal for a site of this importance.
+= They will be, I'm afraid, unless we find a new sponsor soon.
+- No, we've already found everything we were looking for.
+- I'd rather not comment until the results have been published.
+- Yes, because the weather has been too hot for the workers.
+- That depends on whether the local museum reopens in time.
+! "How much would you need to continue" → sorun para. They will be (true) = söylenti doğru çıkacak.
+
+[4] Kate: Did you hear that Ian resigned yesterday?
+Burak: You must be joking! He was promoted only last month.
+Kate: ----
+Burak: Well, in that case I can hardly blame him. No title is worth that.
+= Apparently he'd been working seventy hours a week ever since.
+- I know, and he said he had never been happier.
+- He'll probably apply for the same position again.
+- Yes, they are already looking for someone to replace him.
+- I'm not sure, but I think he joined the company in May.
+! "I can hardly blame him. No title is worth that" → olumsuz bir bedel (aşırı çalışma) söylenmiş. hardly blame = pek suçlayamam.
+
+[4] Student: Professor, why do we still read Freud if so many of his theories have been rejected?
+Professor: ----
+Student: So you mean we study him for his influence rather than for his accuracy?
+Professor: That's a good way of putting it.
+= Because it's impossible to understand modern thought without knowing the questions he raised.
+- Because most of his theories have recently been confirmed by brain scans.
+- Because he wrote in German, and translations are not always reliable.
+- In fact, I don't think that any of his theories have been rejected.
+- If you find him difficult, you may choose another author for your essay.
+! Öğrencinin özeti: doğruluğu için değil etkisi için. Profesör etkiyi anlatmış olmalı.
+
+[3] Can: We should book the earlier flight; it's almost half the price.
+Julia: ----
+Can: I hadn't thought of that. A taxi at three in the morning would cost more than we'd save.
+Julia: Exactly. Let's take the one at noon.
+= But how are we going to get to the airport at that hour?
+- Then we can spend the money we save on a better hotel.
+- I've already told my boss that I'll be away next week.
+- Do you know how much luggage we're allowed to take?
+- I'd prefer to sit next to the window if it's possible.
+! "I hadn't thought of that. A taxi at three in the morning..." → ulaşım sorunu hatırlatılmış.
+
+[5] Editor: I've read your article, and the argument is convincing. The opening paragraph, though, needs some work.
+Writer: Is it too long?
+Editor: ----
+Writer: I see. So I should start with the discovery itself and leave the background for later.
+= It's not the length; readers have to wait too long to find out what the piece is about.
+- Yes, you should cut it down to two or three sentences at most.
+- Not at all; I think it is the strongest part of the whole article.
+- Perhaps, but the conclusion is the part that really worries me.
+- I would check the figures again before sending it to the printer.
+! Yazarın sonucu "keşifle başlayıp arka planı sonraya bırakmalıyım" → sorun uzunluk değil, konunun geç gelmesi.
+
+@type rst
+[4] There is little point in setting ambitious targets unless they are backed by sufficient funding.
+= Setting ambitious targets is of hardly any use if there is not enough money to support them.
+- Ambitious targets should be set only when all other sources of funding have failed.
+- Sufficient funding is of little use when the targets are not ambitious enough.
+- Although the targets are ambitious, there is sufficient funding to support them.
+- It is pointless to provide funding for targets that are too ambitious to be reached.
+! There is little point in Ving = of hardly any use. unless + olumlu = if ... not.
+
+[5] The minister stopped short of admitting that the policy had failed.
+= The minister came close to saying that the policy had been unsuccessful, but did not actually do so.
+- The minister admitted briefly that the policy had not been successful.
+- The minister put an end to the policy as soon as it was clear that it had failed.
+- The minister refused to answer any questions about why the policy had failed.
+- The minister regretted having admitted that the policy had been a failure.
+! stop short of Ving: -mek noktasına gelip yapmamak. stop + short görünüşü "kısaca" ya da "son verdi" çeldiricilerini doğurur.
+
+[4] The museum owes much of its popularity to its unusual architecture.
+= The museum is popular largely because of its unusual architecture.
+- The museum has spent a great deal of money on its unusual architecture.
+- The museum would be more popular if its architecture were less unusual.
+- The museum is popular in spite of the fact that its architecture is unusual.
+- The museum is as famous for its collection as for its unusual architecture.
+! owe sth to: -e borçlu olmak → largely because of. "much of" → largely.
+
+[4] You can't possibly understand the novel without some knowledge of the period in which it is set.
+= Knowing something about the period in which the novel takes place is essential to understanding it.
+- It is possible to understand the novel even if you know nothing about the period in which it is set.
+- You may not understand the novel if you do not know when the author wrote it.
+- Reading the novel is the best way to learn about the period in which it is set.
+- Unless the novel had been set in a different period, you could not have understood it.
+! can't possibly ... without X = X is essential. set in: ... döneminde geçmek. "when the author wrote it" farklı bilgidir.
+
+[4] Under no circumstances should the samples be exposed to direct sunlight.
+= The samples must be kept away from direct sunlight at all times.
+- The samples should be exposed to direct sunlight only in certain circumstances.
+- There is no need to protect the samples from direct sunlight.
+- The samples cannot be damaged by direct sunlight in any circumstances.
+- It does not matter whether the samples are exposed to direct sunlight.
+! Under no circumstances + devrik: hiçbir koşulda ... -mamalı = must be kept away at all times.
+
+[5] The new drug is no more effective than the one it is intended to replace.
+= At best, the new drug is only as effective as the one that it is supposed to replace.
+- The new drug is much less effective than the one that it is supposed to replace.
+- The new drug is not as effective as it was intended to be.
+- The new drug is more effective than the old one, but not by much.
+- The new drug will no longer be used, as it is not effective enough.
+! no more ... than: -den daha ... değil (en iyi ihtimalle aynı düzeyde). "much less" farkı abartır; "no longer" ile no more'u karıştırma.
+
+[4] Much to the surprise of the doctors, the patient recovered without any treatment.
+= The doctors had not expected the patient to get better without being treated.
+- The doctors were surprised that the patient had refused any treatment.
+- The doctors were surprised at how much treatment the patient needed to recover.
+- The patient was surprised that the doctors had not offered any treatment.
+- The patient would not have recovered if the doctors had treated him differently.
+! Much to the surprise of X: X'i çok şaşırtarak = X beklemiyordu.
+
+[4] It is high time that the building was brought into line with modern safety regulations.
+= The building should already have been made to comply with modern safety regulations.
+- The building was brought into line with modern safety regulations a long time ago.
+- It will take a long time to make the building comply with modern safety regulations.
+- Modern safety regulations are too strict to be applied to the building in time.
+- The building will soon be the first to comply with modern safety regulations.
+! It is high time + V2: ... -in zamanı geldi de geçiyor (yapılmadı). V2 biçimi geçmiş anlamı taşımaz; ilk çeldirici bunu kullanıyor.
+
+[3] The painting turned out to be a copy, albeit an extremely good one.
+= It was discovered that the painting was not an original, although it was an excellent imitation.
+- The painting was such a good copy that nobody discovered that it was not an original.
+- The painting was thought to be a copy, but it turned out to be an extremely good original.
+- An extremely good copy of the painting was made after the original had disappeared.
+- Because the painting was an extremely good copy, it was worth as much as the original.
+! turn out to be: ... olduğu ortaya çıkmak; albeit = although (her ne kadar ... olsa da).
+
+[5] The committee's decision was met with anything but enthusiasm.
+= The committee's decision was not welcomed at all.
+- The committee's decision was met with great enthusiasm by almost everyone.
+- Nothing except the committee's decision was greeted with enthusiasm.
+- The committee made its decision without showing any enthusiasm.
+- The committee's decision was welcomed, but with little enthusiasm.
+! anything but: hiç de ... değil. nothing but (sadece) tam tersidir; ikisini karıştırma.
+
+@type pc
+[4] Languages disappear for many reasons, but rarely because their speakers die out. More often, parents decide that their children will have better opportunities if they grow up speaking a more powerful language. ---- Within two or three generations, a language that was once used by a whole community may survive only in the memory of a few elderly people.
+= The decision is understandable, but its effects are difficult to reverse.
+- Linguists estimate that there are around seven thousand languages in the world.
+- Some governments, on the other hand, have only one official language.
+- Such children usually learn a third language when they start school.
+- Learning a new language is much easier for children than for adults.
+! "The decision" ← "parents decide"; "effects" → "Within two or three generations ...". İki yöne de bağlanan tek cümle.
+
+[4] Everyone knows that exercise is good for the heart. What is less well known is its effect on the brain. ---- In one study, elderly people who walked for forty minutes three times a week for a year were found to have a larger hippocampus, the region responsible for forming new memories, than those who only did stretching exercises.
+= Regular physical activity seems not only to protect brain cells but even to encourage the growth of new ones.
+- Heart disease is still the most common cause of death in industrialised countries.
+- Many people give up exercising because they do not have enough free time.
+- However, stretching exercises are recommended for people with back pain.
+- The brain consumes about a fifth of the energy that the body uses.
+! "its effect on the brain" → boşluk → örnek çalışma. Boşluk etkinin ne olduğunu genel olarak söylemeli; "In one study" onu örnekliyor.
+
+[4] When it opened in 1889, the Eiffel Tower was the tallest structure in the world, and many Parisians hated it. Even before it was finished, a group of famous artists and writers had published a letter describing it as useless and monstrous. ---- What saved it was not its beauty but its height, which made it an ideal place for a radio antenna.
+= The tower was in any case supposed to be taken down after twenty years.
+- Gustave Eiffel also designed the internal structure of the Statue of Liberty.
+- Nevertheless, millions of tourists climb the tower every year.
+- As a result, the artists decided to leave Paris and live elsewhere.
+- It was built for a world's fair and took just over two years to complete.
+! "What saved it" → bir tehlike (sökülme planı) boşlukta olmalı. Son seçenek doğru bilgi ama tehlikeyi vermiyor.
+
+[4] ---- A mirage, for example, is not a product of the imagination: the light really does reach the eye from a direction in which there is nothing to see. The brain simply interprets the signal in the most probable way, and in this case the most probable interpretation happens to be wrong.
+= Some illusions have more to do with physics than with psychology.
+- Travellers in the desert should always carry enough water with them.
+- The human eye is often compared to a camera, but it is far more complex.
+- Mirages are most frequently seen on hot days, especially on asphalt roads.
+- Psychologists have been studying the imagination for more than a century.
+! "for example" → önceki cümle mirage'ı kapsayan genel bir iddia olmalı: bazı yanılsamalar fizikseldir ("light really does reach the eye").
+
+[5] When people are asked to estimate how long a task will take, they are almost always too optimistic. The Sydney Opera House, which was expected to be finished in 1963, opened ten years late and cost fourteen times as much as planned. ---- One way of avoiding this is to ignore the details of the project and simply ask how long similar projects have taken in the past.
+= Even those who know from experience that they tend to underestimate continue to make the same mistake.
+- Its unusual design has made it one of the most photographed buildings in the world.
+- The architect resigned before the building was completed and never saw it.
+- Large projects therefore create employment for thousands of people for many years.
+- Similar opera houses have since been built in several other countries.
+! "avoiding this" → boşluk genel hatayı (mistake) yeniden gündeme getirmeli. Opera binası ayrıntıları "this" için uygun öncül değildir.
+
+[4] Salt is so cheap today that we hardly notice it. For most of human history, however, it was a precious substance, since it was one of the few reliable means of preserving food. Cities grew rich by controlling its trade, and governments taxed it heavily. ---- In 1930, for instance, Gandhi walked almost 400 kilometres to the sea to make salt in defiance of British law.
+= It could even become a symbol of political resistance.
+- Too much salt in the diet is known to raise blood pressure.
+- Refrigerators gradually replaced salt in the twentieth century.
+- Salt can be obtained either from mines or from sea water.
+- Such taxes were abolished in most European countries.
+! "for instance ... in defiance of British law" → önceki cümle siyasi direniş genellemesi olmalı.
+
+[5] It is tempting to believe that more choice always makes us happier. In a famous experiment, however, shoppers who were offered twenty-four kinds of jam were far less likely to buy any than those who were offered only six. ---- Having too many options, it seems, makes us afraid of choosing the wrong one.
+= Later attempts to repeat the experiment have had mixed results, but the basic intuition is familiar to anyone who has stood in front of a crowded shelf.
+- The jam was made from fruit that had been grown by local farmers without the use of any chemicals.
+- Supermarkets have therefore begun to offer their customers a wider range of products than ever before.
+- Most of the shoppers who took part in the experiment were women between the ages of thirty and fifty.
+- Those who bought the jam were asked to come back the following week and complete a questionnaire.
+! Boşluk deneyin bulgusunu yorumlayıp son cümledeki genellemeye bağlamalı: "the basic intuition" → "Having too many options, it seems...".
+
+[4] Cats have a reputation for being indifferent to their owners. Recent experiments, however, tell a different story. ---- In other words, the cat that ignores you when you call has very probably heard and understood; it has simply decided not to come.
+= They show that cats can distinguish their own names and their owners' voices from others.
+- Dogs, on the other hand, have lived with humans for a much longer period.
+- Cats were probably first attracted to human settlements by mice and rats.
+- Most cat owners say that they regard their pets as members of the family.
+- Such experiments are difficult to carry out because cats dislike new places.
+! "In other words ... has very probably heard and understood" → boşluk: isim ve sesi ayırt edebiliyorlar. They = experiments.
+
+@type irr
+[4] (I) The potato, brought to Europe from South America in the sixteenth century, was at first viewed with suspicion. (II) Some people believed that it caused disease because it was not mentioned in the Bible. (III) Potatoes contain a considerable amount of vitamin C, most of which is lost when they are boiled for too long. (IV) In France, the scientist Parmentier is said to have changed public opinion by having his potato fields guarded by soldiers during the day. (V) Convinced that anything guarded must be valuable, local people stole the plants at night and began to grow them.
+= III
+! Paragraf patatesin Avrupa'da kabul edilme öyküsü; III besin değeri. I–II güvensizlik, IV–V güvensizliğin kırılması.
+
+[4] (I) Most desert animals avoid the heat by sleeping during the day and hunting at night. (II) The Saharan silver ant does exactly the opposite. (III) It leaves its nest at the hottest time of the day, when its predators have been forced to take shelter. (IV) Ants of many species communicate with one another by means of chemical signals. (V) Its silvery hairs reflect sunlight so effectively that it can survive in temperatures that would kill almost any other insect.
+= IV
+! III ve V'teki It/Its aynı türü (silver ant) anlatıyor; IV genel olarak karınca iletişimine geçerek zinciri kırıyor.
+
+[4] (I) Paper money was first used on a large scale in China around a thousand years ago. (II) Merchants, tired of carrying heavy strings of coins, began to leave them with trusted agents in exchange for written receipts. (III) These receipts gradually started to be used as a means of payment in themselves. (IV) The state eventually took over the system and issued its own notes. (V) Collectors today are willing to pay large sums of money for rare coins.
+= V
+! II merchants → III these receipts → IV the state took over: kronolojik zincir. V bugünkü koleksiyoncular.
+
+[5] (I) Reading fiction may do more than simply entertain us. (II) In several experiments, people who read short literary stories became slightly better at recognising emotions in photographs of faces. (III) Novels became widely available only after printing and paper had become cheaper. (IV) Psychologists suggest that following the thoughts of invented characters gives us practice in understanding real people. (V) Not all attempts to repeat these results have succeeded, however, so the claim should be treated with caution.
+= III
+! II deney → IV yorum → V "these results" sınaması. III romanların yaygınlaşma tarihi; "fiction/novel" sözcük benzerliği tuzaktır.
+
+[4] (I) The Vikings are usually imagined wearing helmets with horns. (II) There is, however, no evidence that they ever did so. (III) Viking ships were light enough to be carried over land when necessary. (IV) The image goes back to the nineteenth century, when a costume designer created such helmets for an opera by Wagner. (V) It proved so powerful that it has survived in films and advertisements ever since.
+= III
+! Konu boynuzlu miğfer efsanesi: IV "The image", V "It proved". III gemilere kayıyor.
+
+[5] (I) In order to save energy, the human brain relies on mental shortcuts. (II) The brain of an adult weighs about 1.4 kilograms on average. (III) One of these is to judge how likely something is by how easily examples of it come to mind. (IV) This is why people tend to fear plane crashes, which receive a great deal of media coverage, more than car accidents. (V) The shortcut is useful in everyday life, but it can lead to serious errors when we have to evaluate risks.
+= II
+! III'teki "One of these" → I'deki "mental shortcuts". II beynin ağırlığını vererek bu göndermeyi koparıyor.
+
+[4] (I) For centuries, blue was one of the most expensive colours a painter could use. (II) The best pigment was made from lapis lazuli, a stone that had to be brought to Europe from Afghanistan. (III) Patrons therefore specified in contracts exactly how much of it an artist was allowed to use. (IV) It was usually reserved for the most important figure in the painting, such as the Virgin Mary. (V) Painters often began their training as assistants in the workshop of a master at a very early age.
+= V
+! I–IV mavi pigmentin değeri; V ressamların eğitimi. "Painters" sözcüğü bağ varmış gibi gösteriyor.
+
+[5] (I) Glaciers preserve an extraordinary record of the past. (II) Each year's snowfall forms a separate layer, trapping tiny bubbles of air as it turns into ice. (III) By drilling deep into the ice and analysing these bubbles, scientists can measure the composition of ancient atmospheres. (IV) Around seventy per cent of the world's fresh water is stored in glaciers and ice sheets. (V) One continuous record obtained in this way goes back some 800,000 years.
+= IV
+! V'teki "in this way" → III'teki sondaj ve analiz yöntemi. IV doğru ve konuya yakın ama "kayıt/arşiv" fikriyle ilgisiz.
