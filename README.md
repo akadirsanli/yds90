@@ -1,5 +1,7 @@
 # YDS 90 çalışma masası
 
+**Siteyi aç: https://akadirsanli.github.io/yds90/**
+
 YDS'ye gün gün hazırlanmak için tek kişilik çalışma uygulaması. Sayfa parolayla şifrelenip GitHub Pages'e çıkar; ilerleme yalnız açtığın tarayıcıda saklanır.
 
 ## Kurulum (bir kez)
